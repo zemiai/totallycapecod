@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-23T21:58:31Z",
+  "updated_at": "2026-11-30T23:14:40Z",
   "enriched": true,
   "count": 79,
   "eats": [
@@ -22,10 +22,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJodQ3d3yn_IkRaL3U202uvJ0",
       "photo": "data/eats-photos/the-lobster-pot.jpg",
-      "reviews": 11076,
+      "reviews": 11077,
       "website": "http://www.ptownlobsterpot.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2343733837063219921",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:29Z",
+      "enriched_at": "2026-11-30T23:13:47Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 487-0842",
@@ -145,7 +145,7 @@
       "reviews": 814,
       "website": "http://mewsptown.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:30Z",
+      "enriched_at": "2026-11-30T23:13:47Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 487-1500",
@@ -239,7 +239,7 @@
       "reviews": 792,
       "website": "http://theredinn.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:31Z",
+      "enriched_at": "2026-11-30T23:13:48Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 487-7334",
@@ -358,10 +358,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJy0gAcH6n_IkR2t0LvOv8TYE",
       "photo": "data/eats-photos/the-canteen.jpg",
-      "reviews": 2470,
+      "reviews": 2472,
       "website": "http://www.thecanteenptown.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:32Z",
+      "enriched_at": "2026-11-30T23:13:49Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 487-3800",
@@ -479,10 +479,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJESmjOn6n_IkRqfSl9ckjvJI",
       "photo": "data/eats-photos/spiritus-pizza.jpg",
-      "reviews": 1217,
+      "reviews": 1218,
       "website": "http://spirituspizza.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:32Z",
+      "enriched_at": "2026-11-30T23:13:49Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 487-2808",
@@ -494,56 +494,8 @@
             "minute": 30
           },
           "close": {
-            "day": 1,
-            "hour": 2,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 11,
-            "minute": 30
-          },
-          "close": {
-            "day": 2,
-            "hour": 2,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 11,
-            "minute": 30
-          },
-          "close": {
-            "day": 3,
-            "hour": 2,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 11,
-            "minute": 30
-          },
-          "close": {
-            "day": 4,
-            "hour": 2,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 11,
-            "minute": 30
-          },
-          "close": {
-            "day": 5,
-            "hour": 2,
+            "day": 0,
+            "hour": 21,
             "minute": 0
           }
         },
@@ -573,13 +525,13 @@
         }
       ],
       "hours_text": [
-        "Monday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM",
-        "Tuesday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM",
-        "Wednesday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM",
-        "Thursday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM",
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: Closed",
         "Friday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM",
         "Saturday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM",
-        "Sunday: 11:30\u202fAM\u2009\u2013\u20092:00\u202fAM"
+        "Sunday: 11:30\u202fAM\u2009\u2013\u20099:00\u202fPM"
       ]
     },
     {
@@ -603,7 +555,7 @@
       "reviews": 625,
       "website": "http://www.farlandprovisions.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:33Z",
+      "enriched_at": "2026-11-30T23:13:50Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 487-0045",
@@ -720,10 +672,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJ8RlHtHWg_IkRBxpMWI8Z82w",
       "photo": "data/eats-photos/truro-vineyards.jpg",
-      "reviews": 643,
+      "reviews": 644,
       "website": "http://www.trurovineyardsofcapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:34Z",
+      "enriched_at": "2026-11-30T23:13:51Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 487-6200",
@@ -843,7 +795,7 @@
       "reviews": 276,
       "website": "https://www.blackfishtruro.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:35Z",
+      "enriched_at": "2026-11-30T23:13:51Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 349-3399",
@@ -937,10 +889,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJASNnJmKg_IkRhAUJwk7L1jU",
       "photo": "data/eats-photos/montanos.jpg",
-      "reviews": 1028,
+      "reviews": 1027,
       "website": "http://www.montanos.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:36Z",
+      "enriched_at": "2026-11-30T23:13:52Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 487-2026",
@@ -1036,7 +988,7 @@
       "reviews": 1343,
       "website": "http://www.macsseafood.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:37Z",
+      "enriched_at": "2026-11-30T23:13:53Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 349-6333",
@@ -1158,7 +1110,7 @@
       "reviews": 981,
       "website": "http://www.macsseafood.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:38Z",
+      "enriched_at": "2026-11-30T23:13:53Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 349-9611",
@@ -1277,7 +1229,7 @@
       "reviews": 1485,
       "website": "https://pbboulangeriebistro.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:38Z",
+      "enriched_at": "2026-11-30T23:13:54Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 349-1600",
@@ -1285,37 +1237,37 @@
         {
           "open": {
             "day": 0,
-            "hour": 17,
+            "hour": 10,
             "minute": 0
           },
           "close": {
             "day": 0,
-            "hour": 20,
-            "minute": 0
+            "hour": 14,
+            "minute": 30
           }
         },
         {
           "open": {
             "day": 5,
-            "hour": 17,
+            "hour": 12,
             "minute": 0
           },
           "close": {
             "day": 5,
-            "hour": 20,
-            "minute": 0
+            "hour": 17,
+            "minute": 30
           }
         },
         {
           "open": {
             "day": 6,
-            "hour": 17,
+            "hour": 12,
             "minute": 0
           },
           "close": {
             "day": 6,
-            "hour": 20,
-            "minute": 0
+            "hour": 17,
+            "minute": 30
           }
         }
       ],
@@ -1324,9 +1276,9 @@
         "Tuesday: Closed",
         "Wednesday: Closed",
         "Thursday: Closed",
-        "Friday: 5:00\u2009\u2013\u20098:00\u202fPM",
-        "Saturday: 5:00\u2009\u2013\u20098:00\u202fPM",
-        "Sunday: 5:00\u2009\u2013\u20098:00\u202fPM"
+        "Friday: 12:00\u2009\u2013\u20095:30\u202fPM",
+        "Saturday: 12:00\u2009\u2013\u20095:30\u202fPM",
+        "Sunday: 10:00\u202fAM\u2009\u2013\u20092:30\u202fPM"
       ]
     },
     {
@@ -1350,7 +1302,7 @@
       "reviews": 1328,
       "website": "http://www.wellfleetoyster.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:39Z",
+      "enriched_at": "2026-11-30T23:13:55Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 349-3154",
@@ -1448,7 +1400,7 @@
       "reviews": 1532,
       "website": "http://www.thebeachcomber.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:40Z",
+      "enriched_at": "2026-11-30T23:13:56Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 349-6055"
@@ -1471,7 +1423,7 @@
       "reviews": 524,
       "website": "http://www.winslowstavern.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:41Z",
+      "enriched_at": "2026-11-30T23:13:56Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 349-6450",
@@ -1581,7 +1533,7 @@
       "reviews": 2174,
       "website": "http://www.arnoldsrestaurant.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:42Z",
+      "enriched_at": "2026-11-30T23:13:57Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 255-2575",
@@ -1680,7 +1632,7 @@
       "reviews": 14,
       "website": "https://pjscapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:43Z",
+      "enriched_at": "2026-11-30T23:13:57Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 255-6770",
@@ -1790,7 +1742,7 @@
       "reviews": 710,
       "website": "https://www.theholecapecod.com/eastham-bakery",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:43Z",
+      "enriched_at": "2026-11-30T23:13:58Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 255-9446",
@@ -1912,7 +1864,7 @@
       "reviews": 800,
       "website": "https://www.fairwaycapecod.com/?utm_source=gmb&utm_medium=organic&utm_campaign=listing",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:44Z",
+      "enriched_at": "2026-11-30T23:13:59Z",
       "deal": "Weekly breakfast & dinner specials",
       "deal_source": "https://www.fairwaycapecod.com/weekly-specials",
       "deal_checked": "2026-11-08",
@@ -2116,10 +2068,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJlTr32Wtp-4kRCvibwRfSGS0",
       "photo": "data/eats-photos/the-knack.jpg",
-      "reviews": 1583,
+      "reviews": 1586,
       "website": "https://www.theknackcapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:45Z",
+      "enriched_at": "2026-11-30T23:13:59Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(774) 316-4595",
@@ -2238,10 +2190,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJK9c7g3xp-4kRDsUKuAzChYk",
       "photo": "data/eats-photos/hot-chocolate-sparrow.jpg",
-      "reviews": 1847,
+      "reviews": 1848,
       "website": "https://hotchocolatesparrow.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:46Z",
+      "enriched_at": "2026-11-30T23:14:00Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 240-2230",
@@ -2359,10 +2311,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJ36GSqHxp-4kR718dguVV9VA",
       "photo": "data/eats-photos/land-ho.jpg",
-      "reviews": 1256,
+      "reviews": 1258,
       "website": "http://www.land-ho.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:47Z",
+      "enriched_at": "2026-11-30T23:14:01Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 255-5165",
@@ -2470,7 +2422,7 @@
       "reviews": 475,
       "website": "http://mahoneysatlantic.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:48Z",
+      "enriched_at": "2026-11-30T23:14:02Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(774) 207-7921",
@@ -2578,7 +2530,7 @@
       "reviews": 508,
       "website": "http://www.brewsterfishhousecapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:49Z",
+      "enriched_at": "2026-11-30T23:14:02Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 896-7867",
@@ -2676,7 +2628,7 @@
       "reviews": 950,
       "website": "https://cobies.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:49Z",
+      "enriched_at": "2026-11-30T23:14:03Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 896-7021",
@@ -2798,7 +2750,7 @@
       "reviews": 941,
       "website": "http://www.jt-seafood.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:50Z",
+      "enriched_at": "2026-11-30T23:14:04Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 896-3355",
@@ -2916,7 +2868,7 @@
       "reviews": 174,
       "website": "http://www.chillingsworth.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:51Z",
+      "enriched_at": "2026-11-30T23:14:04Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 896-3640",
@@ -2986,10 +2938,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJi4mIeNBB-4kRDjHIj-LlGfI",
       "photo": "data/eats-photos/snowy-owl-coffee-roasters.jpg",
-      "reviews": 1013,
+      "reviews": 1018,
       "website": "https://socoffee.co/pages/coffee-house-in-brewster?utm_source=gmb_brewster&utm_medium=organic&utm_campaign=listing",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:52Z",
+      "enriched_at": "2026-11-30T23:14:05Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(774) 323-0605",
@@ -3109,7 +3061,7 @@
       "reviews": 328,
       "website": "http://www.capeseagrille.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:52Z",
+      "enriched_at": "2026-11-30T23:14:06Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 432-4745",
@@ -3191,10 +3143,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJrYMydbU_-4kRVU3vQ6IURfk",
       "photo": "data/eats-photos/brax-landing.jpg",
-      "reviews": 2437,
+      "reviews": 2440,
       "website": "http://www.braxrestaurant.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:53Z",
+      "enriched_at": "2026-11-30T23:14:06Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 432-5515",
@@ -3314,7 +3266,7 @@
       "reviews": 604,
       "website": "http://www.bucastuscanroadhouse.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:54Z",
+      "enriched_at": "2026-11-30T23:14:07Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 432-6900",
@@ -3431,10 +3383,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJyRMiwJ8U-4kR1Q2QAT9XbbE",
       "photo": "data/eats-photos/the-impudent-oyster.jpg",
-      "reviews": 839,
+      "reviews": 840,
       "website": "http://theimpudentoyster.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:55Z",
+      "enriched_at": "2026-11-30T23:14:08Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 945-3545",
@@ -3640,7 +3592,7 @@
       "reviews": 2607,
       "website": "https://www.chathampierfishmkt.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:55Z",
+      "enriched_at": "2026-11-30T23:14:08Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 945-3474",
@@ -3759,10 +3711,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJXQgSsJ8U-4kRwgW48kJcLUc",
       "photo": "data/eats-photos/the-chatham-squire.jpg",
-      "reviews": 1941,
+      "reviews": 1944,
       "website": "http://www.thesquire.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:56Z",
+      "enriched_at": "2026-11-30T23:14:09Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 945-0945",
@@ -3880,7 +3832,7 @@
       "reviews": 491,
       "website": "https://www.delmarbistro.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:57Z",
+      "enriched_at": "2026-11-30T23:14:10Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 945-9988",
@@ -3977,7 +3929,7 @@
       "reviews": 573,
       "website": "http://www.hangarbchatham.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:58Z",
+      "enriched_at": "2026-11-30T23:14:10Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 593-3655",
@@ -4087,7 +4039,7 @@
       "reviews": 2688,
       "website": "http://www.sesuit-harbor-cafe.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:58Z",
+      "enriched_at": "2026-11-30T23:14:11Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 385-6134",
@@ -4204,10 +4156,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJRUdBwFtH-4kR3DPpwanHNVI",
       "photo": "data/eats-photos/marshside.jpg",
-      "reviews": 1259,
+      "reviews": 1261,
       "website": "http://www.themarshside.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:57:59Z",
+      "enriched_at": "2026-11-30T23:14:12Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 385-4010",
@@ -4303,7 +4255,7 @@
       "reviews": 1325,
       "website": "https://www.sundaeschool.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:00Z",
+      "enriched_at": "2026-11-30T23:14:12Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 394-9122",
@@ -4353,7 +4305,7 @@
       "reviews": 981,
       "website": "http://www.captainfrosty.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:01Z",
+      "enriched_at": "2026-11-30T23:14:13Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 385-8548",
@@ -4461,7 +4413,7 @@
       "reviews": 1419,
       "website": "http://www.scargocafe.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:02Z",
+      "enriched_at": "2026-11-30T23:14:14Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 385-8200",
@@ -4580,12 +4532,12 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJXQSoj1I5-4kRtvuo6aNpePw",
       "photo": "data/eats-photos/kream-n-kone.jpg",
-      "reviews": 2191,
+      "reviews": 2192,
       "website": "https://www.kreamnkone.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:02Z",
+      "enriched_at": "2026-11-30T23:14:14Z",
       "deal": null,
-      "business_status": "OPERATIONAL",
+      "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 394-0808",
       "hours": [
         {
@@ -4702,10 +4654,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJSYT6QGw6-4kRwrG7_q_Irko",
       "photo": "data/eats-photos/captain-parkers-pub.jpg",
-      "reviews": 3910,
+      "reviews": 3918,
       "website": "https://www.captainparkers.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:03Z",
+      "enriched_at": "2026-11-30T23:14:15Z",
       "deal": "Prime rib dinner Fri & Sat after 4 pm and all day Sun, while supplies last",
       "deal_source": "https://www.captainparkers.com/promotions/",
       "deal_checked": "2026-11-08",
@@ -4826,7 +4778,7 @@
       "reviews": 360,
       "website": "https://lighthousekeeperspantry.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:04Z",
+      "enriched_at": "2026-11-30T23:14:16Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(774) 994-8295",
@@ -4944,9 +4896,9 @@
       "reviews": 397,
       "website": "http://www.inaho-sushi.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:05Z",
+      "enriched_at": "2026-11-30T23:14:16Z",
       "deal": null,
-      "business_status": "CLOSED_TEMPORARILY",
+      "business_status": "OPERATIONAL",
       "phone": "(508) 362-5522",
       "hours": [
         {
@@ -4958,7 +4910,7 @@
           "close": {
             "day": 2,
             "hour": 21,
-            "minute": 30
+            "minute": 0
           }
         },
         {
@@ -4970,7 +4922,7 @@
           "close": {
             "day": 3,
             "hour": 21,
-            "minute": 30
+            "minute": 0
           }
         },
         {
@@ -4982,7 +4934,7 @@
           "close": {
             "day": 4,
             "hour": 21,
-            "minute": 30
+            "minute": 0
           }
         },
         {
@@ -4993,7 +4945,7 @@
           },
           "close": {
             "day": 5,
-            "hour": 22,
+            "hour": 21,
             "minute": 0
           }
         },
@@ -5005,18 +4957,18 @@
           },
           "close": {
             "day": 6,
-            "hour": 22,
+            "hour": 21,
             "minute": 0
           }
         }
       ],
       "hours_text": [
         "Monday: Closed",
-        "Tuesday: 4:30\u2009\u2013\u20099:30\u202fPM",
-        "Wednesday: 4:30\u2009\u2013\u20099:30\u202fPM",
-        "Thursday: 4:30\u2009\u2013\u20099:30\u202fPM",
-        "Friday: 4:30\u2009\u2013\u200910:00\u202fPM",
-        "Saturday: 4:30\u2009\u2013\u200910:00\u202fPM",
+        "Tuesday: 4:30\u2009\u2013\u20099:00\u202fPM",
+        "Wednesday: 4:30\u2009\u2013\u20099:00\u202fPM",
+        "Thursday: 4:30\u2009\u2013\u20099:00\u202fPM",
+        "Friday: 4:30\u2009\u2013\u20099:00\u202fPM",
+        "Saturday: 4:30\u2009\u2013\u20099:00\u202fPM",
         "Sunday: Closed"
       ]
     },
@@ -5037,10 +4989,10 @@
       "desc": "Seafood restaurant in South Yarmouth.",
       "place_id": "ChIJL0XVN0M6-4kR7Bu3nfVP5tA",
       "photo": "data/eats-photos/skipper-chowder-house.jpg",
-      "reviews": 4117,
+      "reviews": 4120,
       "website": "http://skipperrestaurant.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:05Z",
+      "enriched_at": "2026-11-30T23:14:17Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 394-7406",
@@ -5157,10 +5109,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJH7OPbCUy-4kR4xtlrE38Ps0",
       "photo": "data/eats-photos/four-seas-ice-cream.jpg",
-      "reviews": 858,
+      "reviews": 859,
       "website": "http://www.fourseasicecream.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:06Z",
+      "enriched_at": "2026-11-30T23:14:18Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 775-1394",
@@ -5218,10 +5170,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJYV6ymyAx-4kRosnJ85uliGg",
       "photo": "data/eats-photos/pain-davignon.jpg",
-      "reviews": 1383,
+      "reviews": 1384,
       "website": "http://www.paindavignon.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:07Z",
+      "enriched_at": "2026-11-30T23:14:18Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 778-8588",
@@ -5391,7 +5343,7 @@
       "reviews": 1400,
       "website": "http://www.baxterscapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:08Z",
+      "enriched_at": "2026-11-30T23:14:19Z",
       "deal": null,
       "business_status": "FUTURE_OPENING",
       "phone": "(508) 775-4490",
@@ -5476,7 +5428,7 @@
       "reviews": 1473,
       "website": "https://www.tugboatscapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:09Z",
+      "enriched_at": "2026-11-30T23:14:20Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 775-6433",
@@ -5558,10 +5510,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJZbVzxPsw-4kR7HGC42e1Xbo",
       "photo": "data/eats-photos/the-black-cat-tavern.jpg",
-      "reviews": 2736,
+      "reviews": 2738,
       "website": "http://www.blackcattavern.com/?utm_source=googlemaps",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:09Z",
+      "enriched_at": "2026-11-30T23:14:20Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 778-1233",
@@ -5679,7 +5631,7 @@
       "reviews": 168,
       "website": "http://fivebaysbistro.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:10Z",
+      "enriched_at": "2026-11-30T23:14:21Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 420-5559",
@@ -5799,7 +5751,7 @@
       "reviews": 995,
       "website": "http://www.mattakeese.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:11Z",
+      "enriched_at": "2026-11-30T23:14:22Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 362-4511",
@@ -5919,7 +5871,7 @@
       "reviews": 277,
       "website": "http://www.barnstabletuscancuisine.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:12Z",
+      "enriched_at": "2026-11-30T23:14:22Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 362-2355",
@@ -6010,10 +5962,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJ2-jM1kTS5IkRZw3Nmpqs8Vs",
       "photo": "data/eats-photos/bleu.jpg",
-      "reviews": 727,
+      "reviews": 729,
       "website": "http://www.bleurestaurant.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:12Z",
+      "enriched_at": "2026-11-30T23:14:23Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 539-7907",
@@ -6217,7 +6169,7 @@
       "reviews": 537,
       "website": "https://www.siena.us/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:13Z",
+      "enriched_at": "2026-11-30T23:14:24Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 477-5929",
@@ -6334,10 +6286,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJHWiTzUTS5IkR-Eejy9GpdeI",
       "photo": "data/eats-photos/trevi-cafe-wine-bar.jpg",
-      "reviews": 262,
+      "reviews": 260,
       "website": "http://www.trevicafe.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:14Z",
+      "enriched_at": "2026-11-30T23:14:24Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 477-0055",
@@ -6454,10 +6406,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJ7dM4-Z7S5IkRgbMe8eRzneQ",
       "photo": "data/eats-photos/polar-cave-ice-cream.jpg",
-      "reviews": 615,
+      "reviews": 614,
       "website": "http://www.polarcave.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:15Z",
+      "enriched_at": "2026-11-30T23:14:25Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 477-5553",
@@ -6471,19 +6423,7 @@
           "close": {
             "day": 0,
             "hour": 20,
-            "minute": 31
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 16,
             "minute": 1
-          },
-          "close": {
-            "day": 4,
-            "hour": 20,
-            "minute": 32
           }
         },
         {
@@ -6507,7 +6447,7 @@
           "close": {
             "day": 6,
             "hour": 21,
-            "minute": 32
+            "minute": 2
           }
         }
       ],
@@ -6515,10 +6455,10 @@
         "Monday: Closed",
         "Tuesday: Closed",
         "Wednesday: Closed",
-        "Thursday: 4:01\u2009\u2013\u20098:32\u202fPM",
+        "Thursday: Closed",
         "Friday: 4:02\u2009\u2013\u20099:03\u202fPM",
-        "Saturday: 2:02\u2009\u2013\u20099:32\u202fPM",
-        "Sunday: 2:03\u2009\u2013\u20098:31\u202fPM"
+        "Saturday: 2:02\u2009\u2013\u20099:02\u202fPM",
+        "Sunday: 2:03\u2009\u2013\u20098:01\u202fPM"
       ]
     },
     {
@@ -6539,7 +6479,7 @@
       "reviews": 301,
       "website": "https://www.belfryinn.com/?utm_source=google&utm_medium+GBP",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:16Z",
+      "enriched_at": "2026-11-30T23:14:26Z",
       "deal": "Three-course prix-fixe dinner, $65 (Wed-Sun from 4:30 pm)",
       "deal_source": "https://www.belfryinn.com/bistro-menus/prix-fixe-menu",
       "deal_checked": "2026-11-08",
@@ -6568,7 +6508,7 @@
       "reviews": 2395,
       "website": "https://www.seafoodsams.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:17Z",
+      "enriched_at": "2026-11-30T23:14:27Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 888-4629",
@@ -6689,7 +6629,7 @@
       "reviews": 620,
       "website": "http://www.thedunbarhouse.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:17Z",
+      "enriched_at": "2026-11-30T23:14:28Z",
       "deal": "Sunday brunch specials",
       "deal_source": "https://www.thedunbarhouse.com/",
       "deal_checked": "2026-11-08",
@@ -6784,10 +6724,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJ_UjXijjK5IkRVuu5S6OysN4",
       "photo": "data/eats-photos/fishermens-view.jpg",
-      "reviews": 1720,
+      "reviews": 1722,
       "website": "http://www.fishermensview.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:19Z",
+      "enriched_at": "2026-11-30T23:14:29Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 591-0088",
@@ -6904,10 +6844,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJbew7M3nX5IkRaiEn4pmd-LY",
       "photo": "data/eats-photos/la-cucina-sul-mare.jpg",
-      "reviews": 976,
+      "reviews": 978,
       "website": "http://www.lacucinasulmare.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:19Z",
+      "enriched_at": "2026-11-30T23:14:29Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 548-5600",
@@ -7025,10 +6965,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJray96n7X5IkRytdEb7lU_pM",
       "photo": "data/eats-photos/the-quarterdeck.jpg",
-      "reviews": 1504,
+      "reviews": 1505,
       "website": "http://www.qdfalmouth.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:20Z",
+      "enriched_at": "2026-11-30T23:14:30Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 548-9900",
@@ -7146,10 +7086,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJ97ZkuH7X5IkR7YV-F8cGkKg",
       "photo": "data/eats-photos/anejo-mexican-bistro.jpg",
-      "reviews": 1955,
+      "reviews": 1957,
       "website": "http://anejo.cc/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:21Z",
+      "enriched_at": "2026-11-30T23:14:31Z",
       "deal": "Sunday brunch specials & cocktails",
       "deal_source": "https://www.anejo.cc/",
       "deal_checked": "2026-11-08",
@@ -7272,7 +7212,7 @@
       "reviews": 732,
       "website": "http://www.thecaptainkidd.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:21Z",
+      "enriched_at": "2026-11-30T23:14:31Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 548-8563",
@@ -7381,7 +7321,7 @@
       "reviews": 335,
       "website": "http://quicksholetaqueria.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:22Z",
+      "enriched_at": "2026-11-30T23:14:32Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 495-0792",
@@ -7486,10 +7426,10 @@
       "desc": "French bakery in Falmouth.",
       "place_id": "ChIJZ7-sMHnX5IkRgLmGtLoQQBE",
       "photo": "data/eats-photos/maison-villatte.jpg",
-      "reviews": 1211,
+      "reviews": 1213,
       "website": "https://www.facebook.com/profile.php?id=100057245816386&mibextid=ZbWKwL",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:23Z",
+      "enriched_at": "2026-11-30T23:14:33Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(774) 255-1855",
@@ -7586,7 +7526,7 @@
       "reviews": 909,
       "website": "https://chartroomcapecod.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:24Z",
+      "enriched_at": "2026-11-30T23:14:33Z",
       "deal": null,
       "business_status": "CLOSED_TEMPORARILY",
       "phone": "(508) 563-5350",
@@ -7677,10 +7617,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJY8306AXP5IkRjEtrlXdwfGM",
       "photo": "data/eats-photos/stir-crazy.jpg",
-      "reviews": 491,
+      "reviews": 493,
       "website": "https://stircrazycapecod.com/?utm_source=google",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:24Z",
+      "enriched_at": "2026-11-30T23:14:34Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(508) 564-6464",
@@ -7798,10 +7738,10 @@
       "desc_checked": "2026-11-08",
       "place_id": "ChIJD_-pmLnI5IkR9FBcmV14fSs",
       "photo": "data/eats-photos/mezza-luna.jpg",
-      "reviews": 1539,
+      "reviews": 1540,
       "website": "http://www.mezzalunarestaurant.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:25Z",
+      "enriched_at": "2026-11-30T23:14:34Z",
       "deal": "Prime rib special Wed & Sat after 4 pm",
       "deal_source": "https://www.mezzalunarestaurant.com/",
       "deal_checked": "2026-11-08",
@@ -7922,7 +7862,7 @@
       "reviews": 722,
       "website": "https://brickhouseeastham.com/",
       "rating_source": "google",
-      "enriched_at": "2026-11-23T21:58:26Z",
+      "enriched_at": "2026-11-30T23:14:35Z",
       "deal": null,
       "business_status": "OPERATIONAL",
       "phone": "(774) 801-2475",
@@ -8041,7 +7981,7 @@
       "business_status": "OPERATIONAL",
       "rating": 4.6,
       "rating_source": "google",
-      "reviews": 539,
+      "reviews": 540,
       "website": "http://www.capecodbeer.com/",
       "phone": "(508) 790-4200",
       "hours": [
@@ -8104,7 +8044,7 @@
         "Sunday: 12:00\u2009\u2013\u20095:00\u202fPM"
       ],
       "photo": "data/eats-photos/cape-cod-beer.jpg",
-      "enriched_at": "2026-11-23T21:58:26Z"
+      "enriched_at": "2026-11-30T23:14:36Z"
     },
     {
       "id": "hog-island-beer",
@@ -8126,7 +8066,7 @@
       "business_status": "OPERATIONAL",
       "rating": 4.0,
       "rating_source": "google",
-      "reviews": 582,
+      "reviews": 581,
       "website": "https://www.hogislandbeerco.com/",
       "phone": "(508) 255-2337",
       "hours": [
@@ -8177,7 +8117,7 @@
         "Sunday: 12:00\u2009\u2013\u20098:00\u202fPM"
       ],
       "photo": "data/eats-photos/hog-island-beer.jpg",
-      "enriched_at": "2026-11-23T21:58:27Z"
+      "enriched_at": "2026-11-30T23:14:36Z"
     },
     {
       "id": "naukabout-brewery",
@@ -8261,7 +8201,7 @@
         "Sunday: 12:00\u2009\u2013\u20096:00\u202fPM"
       ],
       "photo": "data/eats-photos/naukabout-brewery.jpg",
-      "enriched_at": "2026-11-23T21:58:28Z"
+      "enriched_at": "2026-11-30T23:14:37Z"
     },
     {
       "id": "barnstable-brewing",
@@ -8292,8 +8232,8 @@
             "minute": 0
           },
           "close": {
-            "day": 1,
-            "hour": 0,
+            "day": 0,
+            "hour": 18,
             "minute": 0
           }
         },
@@ -8341,10 +8281,10 @@
         "Thursday: 4:00\u2009\u2013\u20098:00\u202fPM",
         "Friday: 4:00\u2009\u2013\u20098:00\u202fPM",
         "Saturday: 12:00\u2009\u2013\u20096:00\u202fPM",
-        "Sunday: 12:00\u202fPM\u2009\u2013\u200912:00\u202fAM"
+        "Sunday: 12:00\u2009\u2013\u20096:00\u202fPM"
       ],
       "photo": "data/eats-photos/barnstable-brewing.jpg",
-      "enriched_at": "2026-11-23T21:58:29Z"
+      "enriched_at": "2026-11-30T23:14:38Z"
     },
     {
       "id": "aquatic-brewing",
@@ -8440,7 +8380,7 @@
         "Sunday: 12:00\u2009\u2013\u20096:00\u202fPM"
       ],
       "photo": "data/eats-photos/aquatic-brewing.jpg",
-      "enriched_at": "2026-11-23T21:58:30Z"
+      "enriched_at": "2026-11-30T23:14:38Z"
     },
     {
       "id": "bad-martha-falmouth",
@@ -8461,7 +8401,7 @@
       "business_status": "OPERATIONAL",
       "rating": 4.4,
       "rating_source": "google",
-      "reviews": 445,
+      "reviews": 449,
       "website": "http://www.badmarthabeer.com/",
       "phone": "(508) 372-6740",
       "hours": [
@@ -8473,30 +8413,30 @@
           },
           "close": {
             "day": 0,
-            "hour": 19,
+            "hour": 17,
             "minute": 0
           }
         },
         {
           "open": {
-            "day": 3,
+            "day": 2,
             "hour": 16,
             "minute": 0
           },
           "close": {
-            "day": 3,
+            "day": 2,
             "hour": 20,
             "minute": 30
           }
         },
         {
           "open": {
-            "day": 4,
+            "day": 3,
             "hour": 16,
             "minute": 0
           },
           "close": {
-            "day": 4,
+            "day": 3,
             "hour": 20,
             "minute": 30
           }
@@ -8528,15 +8468,15 @@
       ],
       "hours_text": [
         "Monday: Closed",
-        "Tuesday: Closed",
+        "Tuesday: 4:00\u2009\u2013\u20098:30\u202fPM",
         "Wednesday: 4:00\u2009\u2013\u20098:30\u202fPM",
-        "Thursday: 4:00\u2009\u2013\u20098:30\u202fPM",
+        "Thursday: Closed",
         "Friday: 12:00\u2009\u2013\u20099:00\u202fPM",
         "Saturday: 12:00\u2009\u2013\u20099:00\u202fPM",
-        "Sunday: 12:00\u2009\u2013\u20097:00\u202fPM"
+        "Sunday: 12:00\u2009\u2013\u20095:00\u202fPM"
       ],
       "photo": "data/eats-photos/bad-martha-falmouth.jpg",
-      "enriched_at": "2026-11-23T21:58:30Z",
+      "enriched_at": "2026-11-30T23:14:39Z",
       "website_hidden": true,
       "website_hidden_reason": "site showed injected spam text when checked 2026-11-08"
     },
@@ -8560,7 +8500,7 @@
       "business_status": "OPERATIONAL",
       "rating": 4.6,
       "rating_source": "google",
-      "reviews": 249,
+      "reviews": 250,
       "website": "http://www.devilspurse.com/",
       "phone": "(508) 694-7171",
       "hours": [
@@ -8572,30 +8512,6 @@
           },
           "close": {
             "day": 0,
-            "hour": 18,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 2,
-            "hour": 18,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 3,
             "hour": 18,
             "minute": 0
           }
@@ -8639,15 +8555,15 @@
       ],
       "hours_text": [
         "Monday: Closed",
-        "Tuesday: 12:00\u2009\u2013\u20096:00\u202fPM",
-        "Wednesday: 12:00\u2009\u2013\u20096:00\u202fPM",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
         "Thursday: 12:00\u2009\u2013\u20096:00\u202fPM",
         "Friday: 12:00\u2009\u2013\u20096:00\u202fPM",
         "Saturday: 12:00\u2009\u2013\u20096:00\u202fPM",
         "Sunday: 12:00\u2009\u2013\u20096:00\u202fPM"
       ],
       "photo": "data/eats-photos/devils-purse-brewing.jpg",
-      "enriched_at": "2026-11-23T21:58:31Z"
+      "enriched_at": "2026-11-30T23:14:40Z"
     }
   ]
 }
