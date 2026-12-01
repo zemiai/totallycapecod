@@ -157,7 +157,8 @@
       "cluster": "planning",
       "keywords": ["how many days do you need in cape cod", "cape cod itinerary", "cape cod in one day", "cape cod weekend"],
       "priority": 26,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-01",
       "brief": "Geography and drive realities (distances/regions from official sources), what each region offers, sample plans built only on sourced facts (opening seasons, ferry times, NPS sites).",
       "min_notes": 10
     },

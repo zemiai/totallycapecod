@@ -1,0 +1,916 @@
+{
+  "slug": "how-many-days-do-you-need-in-cape-cod",
+  "article_updated": "2026-12-01",
+  "saved": "2026-12-01",
+  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.nps.gov/caco/learn/nature/index.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Nature",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Cape Cod is a large peninsula extending 60 miles into the Atlantic ocean from the coast of Massachusetts.",
+          "supports": "Cape Cod is a peninsula extending 60 miles into the Atlantic"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.capecodcommission.org/about-us/ccc-overview/",
+      "publisher": "Cape Cod Commission",
+      "title": "Cape Cod Commission Overview",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "created in 1990 to serve the citizens and 15 towns of Barnstable County, Massachusetts.",
+          "supports": "the Cape's 15 towns of Barnstable County"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://capecodcommission.org/about-us/newsroom/demographic-and-economic-trends-on-the-mid-and-upper-cape/",
+      "publisher": "Cape Cod Commission",
+      "title": "Demographic and Economic Trends on the Mid and Upper Cape (Feb. 27, 2024)",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Comprised of the towns of Barnstable, Yarmouth, Dennis, Bourne, Sandwich, Falmouth, and Mashpee, Cape Cod’s Mid and Upper Cape subregions",
+          "supports": "Mid and Upper Cape towns"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://capecodcommission.org/about-us/newsroom/economic-and-demographic-trends-on-the-lower-and-outer-cape",
+      "publisher": "Cape Cod Commission",
+      "title": "Economic and Demographic Trends on the Lower and Outer Cape (Jan. 12, 2024)",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The Lower and Outer Cape, comprised of the towns of Chatham, Harwich, Brewster, Orleans, Eastham, Wellfleet, Truro, and Provincetown",
+          "supports": "Lower and Outer Cape towns"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://capeflyer.com/capecod-transportation-getting-around/upper-cape-cod-transportation/",
+      "publisher": "CapeFLYER (Cape Cod Regional Transit Authority)",
+      "title": "Upper Cape Cod Transportation",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The Upper Cape is part of Cape Cod closest to the mainland, comprising the towns of Bourne , Sandwich , Falmouth , and Mashpee .",
+          "supports": "Upper Cape towns, closest to the mainland"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://www.nps.gov/caco/planyourvisit/directions.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Directions",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "From Boston area: Take Route 3 south, to the Sagamore Bridge in Bourne. Follow Route 6 eastward to Eastham and Provincetown.",
+          "supports": "driving route from Boston"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.nps.gov/caco/planyourvisit/brochure-text-only.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Park Brochure (text only)",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "the Marconi Station Site at Wellfleet, where the peninsula is only a mile wide",
+          "supports": "the peninsula is a mile wide at the Marconi Station Site"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://capecodrta.org/bus_routes/sealine/",
+      "publisher": "Cape Cod Regional Transit Authority",
+      "title": "Sealine",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Connects the Hyannis Transportation Center to Woods Hole (Steamship Authority) docks via Route 28 and Woods Hole Rd.",
+          "supports": "Sealine route"
+        },
+        {
+          "quote": "Ride free on all CCRTA fixed routes.",
+          "supports": "CCRTA fixed routes are free"
+        },
+        {
+          "quote": "No service on Thanksgiving, Christmas or New Year’s Day.",
+          "supports": "no service on Thanksgiving, Christmas or New Year's Day"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://capecodrta.org/bus_routes/h2o-hyannis-orleans/",
+      "publisher": "Cape Cod Regional Transit Authority",
+      "title": "H2O Hyannis-Orleans",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Travels from Downtown Hyannis to Orleans Center via Route 28 and Route 39.",
+          "supports": "H2O route"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://capecodrta.org/bus_routes/flex/",
+      "publisher": "Cape Cod Regional Transit Authority",
+      "title": "FLEX",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The Flex travels from Route 28 in Harwich, Over Queen Anne to Route 137, to Brewster on Route 6A, down Route 6, then Shore Rd to Provincetown",
+          "supports": "FLEX route from Harwich to Provincetown"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://capecodrta.org/wp-content/uploads/2026/09/CCRTAFallRidersGuide2026.pdf",
+      "publisher": "Cape Cod Regional Transit Authority",
+      "title": "Fall 2026 Riders Guide",
+      "checked": "2026-12-01",
+      "via": "live PDF",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Sealine Hyannis to Falmouth/Woods Hole September 8, 2026 through January 22, 2027 MONDAY THROUGH SATURDAY",
+          "supports": "Sealine fall/winter schedule dates and days"
+        },
+        {
+          "quote": "H2O Hyannis to Orleans September 8, 2026 through January 22, 2027 MONDAY THROUGH SATURDAY",
+          "supports": "H2O fall/winter schedule dates and days"
+        },
+        {
+          "quote": "FLEX September 8, 2026 through January 22, 2027 MONDAY THROUGH SATURDAY",
+          "supports": "FLEX fall/winter schedule dates and days"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://capecodrta.org/wp-content/uploads/2026/06/RidersGuideSummer2026.pdf",
+      "publisher": "Cape Cod Regional Transit Authority",
+      "title": "Summer 2026 Riders Guide",
+      "checked": "2026-12-01",
+      "via": "live PDF",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The Shuttle Provincetown/North Truro June 27 through September 7 2026 MONDAY THROUGH SUNDAY",
+          "supports": "Provincetown/North Truro shuttle summer 2026 dates and days"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://news.keolisna.com/capeflyer-train-between-boston-and-cape-cod-resumes-for-the-summer",
+      "publisher": "Keolis Commuter Services",
+      "title": "CapeFLYER Train Between Boston and Cape Cod Resumes for the Summer (May 19, 2026)",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Roundtrip trains will operate Fridays, Saturdays, and Sundays between Memorial Day and Labor Day",
+          "supports": "CapeFLYER 2026 operating days and season"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://capeflyer.com/reservations-tickets/capeflyer-trainpricing-routes/",
+      "publisher": "CapeFLYER (Cape Cod Regional Transit Authority)",
+      "title": "CapeFLYER Train Pricing & Routes",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Boston to Hyannis SAT/SUN 7:50AM South Station",
+          "supports": "weekend train left South Station at 7:50 AM"
+        },
+        {
+          "quote": "10:20AM Hyannis",
+          "supports": "weekend train reached Hyannis at 10:20 AM"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://peterpanbus.com/destinations/cape-cod/",
+      "publisher": "Peter Pan Bus Lines",
+      "title": "Cape Cod",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Peter Pan Bus Lines provides daily express service between Logan Airport and South Station in Boston to all Cape Cod points.",
+          "supports": "daily bus service from Logan and South Station"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.recreation.gov/gateways/200",
+      "publisher": "Recreation.gov (U.S. Army Corps of Engineers)",
+      "title": "Cape Cod Canal",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "This gateway to Cape Cod offers 14 miles of paved surfaces for walking, jogging, bicycling, fishing and hiking.",
+          "supports": "14 miles of paved surfaces at the canal"
+        },
+        {
+          "quote": "Cape Cod Canal is managed by Us Army Corps of Engineers",
+          "supports": "managed by the Army Corps"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.sandwichglassmuseum.org/",
+      "publisher": "Sandwich Glass Museum",
+      "title": "Sandwich Glass Museum",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Glassblower's Christmas 2026 Nov 13-Dec 30 Closed Christmas Eve and Christmas Day.",
+          "supports": "Glassblower's Christmas dates and holiday closures"
+        },
+        {
+          "quote": "Open 7 Days a Week 9:30 - 5 Live Glassblowing Demonstrations Hourly",
+          "supports": "hours and hourly demonstrations"
+        },
+        {
+          "quote": "Closed Dec 31-Jan 31",
+          "supports": "closed Dec 31 to Jan 31"
+        },
+        {
+          "quote": "Winter Hours Feb 1 - March 31 Wednesday thru Sunday 9:30 am - 4:00 pm",
+          "supports": "winter hours"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://heritagemuseumsandgardens.org/",
+      "publisher": "Heritage Museums & Gardens",
+      "title": "Heritage Museums & Gardens",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Now closed for the main season.",
+          "supports": "closed for main season"
+        },
+        {
+          "quote": "Open for Gardens Aglow Dec. 2-6, 8-13, 15-23, 26-27",
+          "supports": "Gardens Aglow open dates"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://www.falmouthma.gov/401/Bicycle-and-Pedestrian-Committee",
+      "publisher": "Town of Falmouth",
+      "title": "Bicycle and Pedestrian Committee: Shining Sea Bikeway",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The Bikeway extends 10.7 miles, from County Road in North Falmouth to the Steamship Authority's Ferry terminal in Woods Hole",
+          "supports": "Shining Sea Bikeway length and endpoints"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.steamshipauthority.com/schedules",
+      "publisher": "Steamship Authority",
+      "title": "Schedules",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "We provide the most frequent daily service, year-round, between the mainland of Cape Cod and the Islands of Martha’s Vineyard and Nantucket.",
+          "supports": "daily year-round service to both islands"
+        },
+        {
+          "quote": "If you are traveling to Martha’s Vineyard, the trip takes only 45 minutes from Woods Hole.",
+          "supports": "Woods Hole to Martha's Vineyard 45 minutes"
+        },
+        {
+          "quote": "seasonal high-speed passenger ferry that gets you there in just an hour.",
+          "supports": "high-speed Nantucket ferry about an hour"
+        },
+        {
+          "quote": "Or take a leisurely 2 hour and 15 minute ride on one of our traditional ferries.",
+          "supports": "traditional ferry 2 hours 15 minutes"
+        },
+        {
+          "quote": "High-speed passenger-only ferry March 30, 2026-January 5, 2027",
+          "supports": "posted high-speed schedule dates"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.islandqueen.com/",
+      "publisher": "Island Queen",
+      "title": "Island Queen Ferry",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "CLOSED FOR THE SEASON – Opening Day is May 28, 2027",
+          "supports": "closed for the season; opening day May 28, 2027"
+        },
+        {
+          "quote": "ride from Falmouth to Oak Bluffs is just 35 minutes.",
+          "supports": "35-minute crossing"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://jfkhyannismuseum.org/",
+      "publisher": "JFK Hyannis Museum",
+      "title": "JFK Hyannis Museum",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Closed December 24, 25, 26 and 31.",
+          "supports": "December closures"
+        },
+        {
+          "quote": "January through mid-April 2027 we are open Thursday, Friday and Saturday from 10 a.m. to 4 p.m.",
+          "supports": "winter 2027 hours"
+        },
+        {
+          "quote": "Open beginning April 19, 2027, we are open Monday through Saturday 10 a.m. to 4 p.m.",
+          "supports": "spring 2027 hours"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://capecodmaritimemuseum.org/",
+      "publisher": "Cape Cod Maritime Museum",
+      "title": "Cape Cod Maritime Museum",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "We suggest 1 hour for your visit Museum Hours Wednesday - Saturday: 10:00 AM - 4:00 PM",
+          "supports": "suggested visit length and hours"
+        },
+        {
+          "quote": "Last ticket sold at 3:30 pm",
+          "supports": "last ticket"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.hylinecruises.com/nantucket-ferry",
+      "publisher": "Hy-Line Cruises",
+      "title": "Nantucket Ferry",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Just 60 minutes from Hyannis to Nantucket.",
+          "supports": "60-minute crossing"
+        },
+        {
+          "quote": "year-round service since December 1995",
+          "supports": "Hy-Line year-round Nantucket service"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.hylinecruises.com/marthas-vineyard-ferry",
+      "publisher": "Hy-Line Cruises",
+      "title": "Martha's Vineyard Ferry",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "We’ve been taking passengers to the Vineyard seasonally, May through October, since 1971",
+          "supports": "seasonal May through October"
+        },
+        {
+          "quote": "Just a quick hour trip",
+          "supports": "about an hour"
+        },
+        {
+          "quote": "Martha’s Vineyard Ferry service has ended for the season – see you in 2027!",
+          "supports": "service ended for 2026"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://ccmnh.org/hours",
+      "publisher": "Cape Cod Museum of Natural History",
+      "title": "Hours",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Fall 2026 Hours: Wednesdays - Sundays 10am -3pm Last admission 2:30pm",
+          "supports": "fall 2026 hours and last admission"
+        },
+        {
+          "quote": "WINTER HOLIDAYS MONDAY, DECEMBER 21ST - SATURDAY, DECEMBER 26TH",
+          "supports": "closed December 21-26 for the winter holidays (listed under closures)"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://ccmnh.org/attractions/trails-of-the-cape-cod-museum-of-natural-history",
+      "publisher": "Cape Cod Museum of Natural History",
+      "title": "Trails of the Cape Cod Museum of Natural History",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "JOHN WING TRAIL (1.3 mile) passes through coastal pitch pine woodlands, across a salt marsh, to Wing Island",
+          "supports": "John Wing Trail length and route"
+        },
+        {
+          "quote": "descends through a salt marsh swale to the barrier beach and tidal pools of Cape Cod Bay.",
+          "supports": "ends at tidal pools of Cape Cod Bay"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://www.fws.gov/locations/monomoy-national-wildlife-refuge",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "title": "Monomoy National Wildlife Refuge",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Refuge Hours (Morris Island) : 7 days per week, year-round, 1/2 hour before sunrise to 1/2 hour after sunset.",
+          "supports": "Morris Island hours"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://www.nps.gov/caco/planyourvisit/biking-at-cape-cod-national-seashore.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Biking at Cape Cod National Seashore",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "In addition, the Cape Cod Rail Trail, maintained by the Commonwealth of Massachusetts, runs 26 miles between the towns of Dennis and Wellfleet.",
+          "supports": "rail trail length and endpoints"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://www.nps.gov/caco/planyourvisit/hours.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Operating Hours & Seasons",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Cape Cod National Seashore is open year-round. The most popular months to visit the park are June through September.",
+          "supports": "open year-round; popular months"
+        },
+        {
+          "quote": "From November through April, some visitor facilities are closed.",
+          "supports": "facility closures November-April"
+        },
+        {
+          "quote": "Lifeguards are typically on duty at the six national seashore beaches from late June through Labor Day.",
+          "supports": "lifeguard season"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://www.nps.gov/caco/planyourvisit/visitorcenters.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Visitor Centers",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Salt Pond Visitor Center is Cape Cod National Seashore's year-round visitor orientation facility. Located in Eastham, the center has a theater, America's National Parks store, museum, and restrooms.",
+          "supports": "Salt Pond year-round, with theater, store, museum, restrooms"
+        },
+        {
+          "quote": "The Province Lands Visitor Center is open from May through October.",
+          "supports": "Province Lands season"
+        },
+        {
+          "quote": "The outdoor decks are open all year, weather-permitting.",
+          "supports": "decks open all year"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://www.nps.gov/caco/planyourvisit/conditions.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Current Park Conditions (updated Nov. 16, 2026)",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Films and exhibits are available. Open 9 am to 4:30 pm.",
+          "supports": "Salt Pond hours as of Nov. 16, 2026 update"
+        },
+        {
+          "quote": "Province Lands Visitor Center Closed: The visitor center has closed for the season.",
+          "supports": "Province Lands closed for the season"
+        },
+        {
+          "quote": "Beginning November 30, a small stretch of the Nauset Marsh trail around the bridge will be closed for approximately one month while park staff replace the wooden planks.",
+          "supports": "Nauset Marsh trail partial closure"
+        },
+        {
+          "quote": "Last updated: November 16, 2026",
+          "supports": "date of the update"
+        },
+        {
+          "quote": "The satellite restroom building in the parking lot will closed for work beginning December 1. Portable toilets will be available.",
+          "supports": "Salt Pond parking-lot restroom closure (listed under Salt Pond Visitor Center)"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://www.nps.gov/caco/planyourvisit/guide-to-trails.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Guide to Trails",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "there are 11 walking trails at the seashore that are open year-round.",
+          "supports": "11 trails open year-round"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://www.nps.gov/thingstodo/hike-the-fort-hill-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Fort Hill Trail",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "1 mile loop, 1 hour.",
+          "supports": "Fort Hill length and time"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://www.nps.gov/thingstodo/hike-the-nauset-marsh-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Nauset Marsh Trail",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "1.3 mile loop, plus 1.5 mile spur to Coast Guard Beach , one hour.",
+          "supports": "Nauset Marsh length and time"
+        },
+        {
+          "quote": "Duration 1-2 Hours",
+          "supports": "Nauset Marsh duration field"
+        },
+        {
+          "quote": "Adjacent to the Salt Pond Visitor Center amphitheater",
+          "supports": "trail starts beside Salt Pond Visitor Center"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://www.nps.gov/thingstodo/hike-the-atlantic-white-cedar-swamp-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Atlantic White Cedar Swamp Trail",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "1.2 mile loop, one hour",
+          "supports": "Atlantic White Cedar Swamp length and time"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://www.nps.gov/thingstodo/hike-the-beech-forest-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Beech Forest Trail",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "1 mile loop, (pond loop 0.75 mile, extension loop 0.25 mile), one hour.",
+          "supports": "Beech Forest length and time"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://www.nps.gov/thingstodo/hike-the-great-island-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Great Island Trail",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The shorter loop is 3.9 miles while the long loop to Jeremy Point is 8.8 miles round trip. Check the tides before you visit.",
+          "supports": "Great Island distances and tides"
+        },
+        {
+          "quote": "Allow three to five hours to explore Great Island.",
+          "supports": "three to five hours"
+        },
+        {
+          "quote": "Duration 3-4 Hours",
+          "supports": "Great Island duration field"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://www.nps.gov/thingstodo/bike-the-province-lands-bike-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Bike the Province Lands Bike Trail",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "This 5.45-mile trail loops around the Province Lands",
+          "supports": "5.45-mile loop"
+        },
+        {
+          "quote": "Duration 1-2 Hours",
+          "supports": "1-2 hours"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://www.nps.gov/caco/planyourvisit/fees.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Fees & Passes",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Entrance fees are only required seasonally at park beaches and are not required in most other parts of the park.",
+          "supports": "fees seasonal at beaches"
+        },
+        {
+          "quote": "The six national seashore beaches where fees are collected are: Coast Guard and Nauset Light in Eastham, Marconi in Wellfleet, Head of the Meadow in Truro, and Race Point and Herring Cove in Provincetown.",
+          "supports": "the six fee beaches"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://www.nps.gov/caco/planyourvisit/coast-guard-beach-eastham.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Coast Guard Beach, Eastham",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "From mid-June to Labor Day, the parking area at this location is restricted to Eastham residents and vehicles displaying handicap placards.",
+          "supports": "summer parking restriction"
+        },
+        {
+          "quote": "The primary parking area for this beach is at Little Creek, located a short distance west of the beach, where a shuttle picks up passengers for the short ride to the beach.",
+          "supports": "Little Creek parking and shuttle"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://www.nps.gov/places/nauset-light.htm",
+      "publisher": "National Park Service",
+      "title": "Nauset Light",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "stands 48 feet high.",
+          "supports": "Nauset Light height"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://nausetlight.org/visit",
+      "publisher": "Nauset Light Preservation Society",
+      "title": "Visit",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Tours at Nauset Light are free to the public. Our tours are open-house style. Please see our calendar for tour dates and times.",
+          "supports": "free open-house tours; dates on calendar"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://www.highlandlighthouse.org/",
+      "publisher": "America's National Parks (Highland Light)",
+      "title": "Highland Lighthouse",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Keeper’s Shop, Exhibits, & Highland Lighthouse Tours Hours Open daily, May 1 through October 25, 2026, from 9 am – 5 pm",
+          "supports": "tours, exhibits and shop 2026 season"
+        },
+        {
+          "quote": "There are 69 steps to the top of the Highland Light",
+          "supports": "69 steps"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://www.nps.gov/places/marconi-station-site.htm",
+      "publisher": "National Park Service",
+      "title": "Marconi Station Site",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "January 18, 1903 the first public two-way wireless communication between Europe and America occurred.",
+          "supports": "Marconi 1903 wireless"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://www.massaudubon.org/places-to-explore/wildlife-sanctuaries/wellfleet-bay",
+      "publisher": "Mass Audubon",
+      "title": "Wellfleet Bay Wildlife Sanctuary",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Trails Daily dawn to dusk 5 miles",
+          "supports": "5 miles of trails, dawn to dusk"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://www.pilgrim-monument.org/visit/",
+      "publisher": "Pilgrim Monument and Provincetown Museum",
+      "title": "Visit",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The Pilgrim Monument and Provincetown Museum is open Friday – Sunday. Closed for the season starting December 6th.",
+          "supports": "open Fri-Sun; closing for season Dec 6"
+        },
+        {
+          "quote": "The tower is 252 feet, 7.5 inches (77 meters) tall",
+          "supports": "tower height"
+        },
+        {
+          "quote": "The heart-healthy walk to the top on 116 steps and 60 ramps only takes about 10 minutes at a leisurely pace.",
+          "supports": "116 steps, 60 ramps, about 10 minutes"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://baystatecruisecompany.com/?p=94",
+      "publisher": "Bay State Cruise Company",
+      "title": "Provincetown Fast Ferry Schedule",
+      "checked": "2026-12-01",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "We will begin our 2027 season on May 17th",
+          "supports": "2027 season start"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.nausetlight.org/s/2026-hours-8x11.pdf",
+      "publisher": "Nauset Light Preservation Society",
+      "title": "2026 Nauset Light Tour Schedule (PDF)",
+      "checked": "2026-12-01",
+      "via": "live PDF",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "2026 Nauset Light Tour Schedule",
+          "supports": "schedule is for 2026"
+        },
+        {
+          "quote": "May Sundays: May 10, 17 1 – 4 pm",
+          "supports": "first tours May 10"
+        },
+        {
+          "quote": "October Sundays 1 – 4 pm",
+          "supports": "last tours on Sundays in October"
+        }
+      ]
+    }
+  ],
+  "gaps": []
+}
