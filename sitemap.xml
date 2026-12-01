@@ -157,6 +157,24 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://totallycapecod.com/guides/provincetown-in-the-off-season/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://totallycapecod.com/guides/provincetown-in-the-off-season/sources/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://totallycapecod.com/guides/cape-cod-holiday-events-2026/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://totallycapecod.com/guides/cape-cod-new-years-eve-2026/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -165,24 +183,6 @@
   <url>
     <loc>https://totallycapecod.com/guides/cape-cod-new-years-eve-2026/sources/</loc>
     <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://totallycapecod.com/guides/cape-cod-holiday-events-2026/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://totallycapecod.com/guides/provincetown-in-the-off-season/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://totallycapecod.com/guides/provincetown-in-the-off-season/sources/</loc>
-    <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>

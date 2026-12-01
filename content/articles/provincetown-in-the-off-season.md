@@ -5,7 +5,7 @@ slug: provincetown-in-the-off-season
 kicker: "Town guide"
 description: "Provincetown in winter 2026–27: what's open, ferry and Cape Air schedules, parking, Pilgrim Monument and PAAM hours, Seashore trails and dated events."
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-01
 author: versel-johnson
 cluster: towns
 keywords:
@@ -271,7 +271,7 @@ A sample of what the list showed on November 19, 2026 [1]: <!-- nocite -->
 
 Hours change through the winter, so treat the list as a starting point and check before you go. <!-- nocite -->
 
-**Thanksgiving week.** On Thanksgiving Day most Provincetown businesses are closed, but some restaurants open with special Thanksgiving menus, according to the Provincetown Chamber of Commerce [40]. Friday, November 27, 2026, is Pink Friday [40]. For the week's lightings and holiday events across the Cape, see our [Cape Cod holiday events 2026 guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
+For December lightings and holiday events across the Cape, see our [Cape Cod holiday events 2026 guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 
 ## Getting there: no ferries until May, but Cape Air flies
 
@@ -300,7 +300,7 @@ Under the town's parking regulations, Emergency Snow Routes are posted in winter
 
 The monument and museum are open Friday through Sunday and closed for the season starting December 6 [2]. Hours are 10 a.m. to 4 p.m., with the last ticket sold at 3 p.m. and the last climb at 3:15 p.m. [2]. Admission is $23 for adults; $18 for teens 13–17, seniors 65 and over and veterans; $10 for youth 4–12; and free for kids 3 and under [2]. Tickets are sold onsite during open hours [2].
 
-**Lighting on the Hill (Wednesday, November 25).** The museum's annual lighting runs from 4 to 5:30 p.m. on Thanksgiving Eve, with the countdown and "throw the switch" at 5 p.m. to light the monument for the season [3]. The lighting is the museum's one annual fundraiser [3].
+**Lighting on the Hill (now past).** The museum listed its 2026 annual lighting for Thanksgiving Eve, Wednesday, November 25, from 4 to 5:30 p.m., with the countdown and "throw the switch" at 5 p.m. to light the monument for the season [3]. The lighting is the museum's one annual fundraiser [3].
 
 The museum hasn't posted a 2027 reopening date that we could find. <!-- nocite -->
 
@@ -313,7 +313,7 @@ The museum hasn't posted a 2027 reopening date that we could find. <!-- nocite -
 - **Fine Arts Work Center:** December FAWC Friday, with poet Taylor Johnson and artist Jonathan Lyndon Chase, is Friday, December 4, 2026, from 5 to 9 p.m. [9].
 - **Waters Edge Cinema:** the Provincetown Film Society provides year-round programming [11], and National Theatre Live's *Fleabag* screens Saturday, December 5, at 11 a.m. [11]. The Business Guild lists the cinema as open Thursday through Monday [1].
 - **The Commons:** free and open to the public Monday through Friday, 8:30 a.m. to 5 p.m., and weekends from 10 a.m. to 2 p.m. this fall and winter [12]. Its open-call exhibition *A Long Winter's Nap* runs December 9, 2026, to February 21, 2027 [12].
-- **Provincetown Public Library:** open Monday 10 a.m.–5 p.m., Tuesday through Thursday 10 a.m.–8 p.m., Friday and Saturday 10 a.m.–5 p.m., and Sunday 1–5 p.m. [10]. For Thanksgiving it closes at 5 p.m. on Wednesday, November 25, and is closed Thursday and Friday, November 26–27 [10].
+- **Provincetown Public Library:** open Monday 10 a.m.–5 p.m., Tuesday through Thursday 10 a.m.–8 p.m., Friday and Saturday 10 a.m.–5 p.m., and Sunday 1–5 p.m. [10].
 
 ## Cape Cod National Seashore in winter
 
@@ -341,7 +341,7 @@ Here's the National Park Service's current status for the Seashore in Provinceto
 Right whales typically arrive in Cape Cod Bay in early winter, and many stay through mid-May, according to the Center for Coastal Studies in Provincetown [25]. Our [whales and seals in winter guide](/guides/whales-and-seals-cape-cod-winter/) covers where to watch from shore and how close the law lets you get. <!-- nocite -->
 
 - **Winter Birding: Ducks, Loons & Grebes:** Mass Audubon's Wellfleet Bay sanctuary leads this outdoor program at MacMillan Wharf in Provincetown on Saturday, January 2, 2027, from 9 to 10 a.m. [27].
-- **Center for Coastal Studies:** its Turkey Trash Trek beach cleanup is Saturday, November 28, 2026, at a location to be determined, though the center notes the date may change [26]. Its Holly Folly Spinnaker Talk & Craft Fair is Saturday, December 5, from 11 a.m. to 3 p.m. at 5 Holway Avenue [26].
+- **Center for Coastal Studies:** its Holly Folly Spinnaker Talk & Craft Fair is Saturday, December 5, from 11 a.m. to 3 p.m. at 5 Holway Avenue [26].
 
 ## Off-season events with confirmed dates
 

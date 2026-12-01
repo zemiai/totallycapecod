@@ -5,7 +5,7 @@ slug: cape-cod-holiday-events-2026
 kicker: "Holidays 2026"
 description: "2026 dates for Cape Cod Christmas strolls, parades and tree lightings by town: Chatham, Falmouth, Hyannis, Sandwich, Holly Folly and more, with organizer links."
 date: 2026-10-26
-updated: 2026-11-27
+updated: 2026-12-01
 author: versel-johnson
 cluster: holidays
 layout: classic
@@ -38,9 +38,9 @@ faq:
   - q: "When is Holly Folly 2026 in Provincetown?"
     a: "Holly Folly runs all four weekends in December 2026: December 4–6, 11–13, 18–20 and 25–27, according to the Provincetown Business Guild [19]."
   - q: "When is the Pilgrim Monument lighting in 2026?"
-    a: "Wednesday, November 25, 2026, Thanksgiving Eve. The Pilgrim Monument and Provincetown Museum's Annual Lighting On The Hill runs from 4 to 5:30 PM, the monument is lit at 5 PM, and the event is free [20]."
+    a: "It has already passed: the Pilgrim Monument and Provincetown Museum listed its 2026 Annual Lighting On The Hill for Wednesday, November 25, Thanksgiving Eve, from 4 to 5:30 PM, with the monument lit at 5 PM [20]."
   - q: "When does Gardens Aglow 2026 start?"
-    a: "Gardens Aglow 2026 at Heritage Museums & Gardens in Sandwich opens November 27 and runs on select nights through December 27, from 4:30 to 8:30 PM with last entry at 8 PM [1]."
+    a: "Gardens Aglow 2026 at Heritage Museums & Gardens in Sandwich runs on select nights from November 27 through December 27, from 4:30 to 8:30 PM with last entry at 8 PM [1]."
   - q: "Is the Polar Express train running on Cape Cod in 2026?"
     a: "Yes. When we checked on November 8, 2026, Cape Cod Central Railroad's Polar Express page said \"Tickets for 2026 now available!\" The train departs from 70 Main Street in Buzzards Bay, and the ticket page lists an opening-weekend fare valid 11/20–11/22 [9]."
 sources:
@@ -237,8 +237,6 @@ Village strolls, lighted parades, Santa arriving by boat or fire truck, holiday 
 
 | Date (2026) | Town | Event |
 |---|---|---|
-| Wed, Nov 25 | Provincetown | Pilgrim Monument lighting [20] |
-| Sat, Nov 28 | Provincetown | Lobster Pot Tree lighting [21] |
 | Fri, Dec 4 | Brewster | Christmas Tree and Windmill Lighting [5] |
 | Fri, Dec 4 | Harwich Port | Harwich Port Stroll and Doane Park tree lighting [16] |
 | Fri, Dec 4 | Wellfleet | Tree Lighting & Sing-Along [18] |
@@ -253,10 +251,11 @@ Village strolls, lighted parades, Santa arriving by boat or fire truck, holiday 
 | From Fri, Dec 11 | Osterville | Christmas Stroll & Open House [27] |
 | Fri–Sun, Dec 11–13 | Chatham | Christmas by the Sea [15] |
 | Sat, Dec 12 | Mashpee | Holiday Stroll and Chamber parade [23] |
+| Sat, Dec 12 | Mashpee | The Cape Cod Christmas Market [2] |
 | Sun, Dec 13 | Sandwich | Town-Wide Stroll [24] |
 | Sun, Dec 13 | Dennis | Dennis Village Stroll [10] |
 
-## Season openers: mid-November through Thanksgiving weekend
+## Already under way: events that opened in November
 
 **Glassblower's Christmas, Sandwich Glass Museum (November 13–December 30).** The museum's Glassblower's Christmas 2026 runs November 13 through December 30, with live glassblowing demonstrations hourly, on the hour [32].
 
@@ -264,17 +263,18 @@ Village strolls, lighted parades, Santa arriving by boat or fire truck, holiday 
 
 **The Polar Express Train Ride, Buzzards Bay (from November 20).** Cape Cod Central Railroad's Polar Express page said "Tickets for 2026 now available!" when we checked on November 8, 2026. Trains depart from 70 Main Street in Buzzards Bay, and the ticket page lists an opening-weekend fare valid 11/20–11/22 [9].
 
-**Pilgrim Monument lighting, Provincetown (Wednesday, November 25).** The Pilgrim Monument and Provincetown Museum's Annual Lighting On The Hill runs from 4 to 5:30 PM on Thanksgiving Eve; at 5 PM the crowd counts down and the monument is lit for the season, and the event is free [20]. Some other Provincetown calendars list a different start time, so we've gone with the museum's own listing. <!-- nocite -->
-
 **Gardens Aglow at Heritage Museums & Gardens, Sandwich (from November 27).** Gardens Aglow 2026 runs November 27–29, December 2–6, December 8–13, December 15–23 and December 26–27, from 4:30 to 8:30 PM nightly with last entry at 8 PM [1]. General admission for non-members is $30 for adults and $20 for youth ages 3–17; children 2 and under are free but need a reservation, and Heritage strongly advises buying online in advance because walk-up sales aren't guaranteed [1].
 
-**Spectacle of Trees, JFK Hyannis Museum (from November 27).** The museum is open for its Spectacle of Trees on November 27 and 28 from 10 AM to 6 PM, on Sunday, November 29, from noon to 6 PM, and on December 3–6 and 10–12 from 10 AM to 6 PM [31]. The Hyannis Holiday website lists different Spectacle of Trees hours, noon to 6 PM from November 27 to December 12 and 10 AM to 6 PM on stroll day, Saturday, December 5 [11], so check with the museum before you go.
-
-**The Cape Cod Christmas Market, Mashpee (Friday, November 27).** Lemonadio.com and its partners list The Cape Cod Christmas Market in Mashpee on Friday, November 27, 2026, on their Facebook event page [2]. Check that page for hours, location and any other dates. <!-- nocite -->
+**Spectacle of Trees, JFK Hyannis Museum (through December 12).** The museum's remaining Spectacle of Trees days are December 3–6 and 10–12, from 10 AM to 6 PM [31]. The Hyannis Holiday website lists different Spectacle of Trees hours, noon to 6 PM from November 27 to December 12 and 10 AM to 6 PM on stroll day, Saturday, December 5 [11], so check with the museum before you go.
 
 **Brewster for the Holidays (November 27–December 23).** The Brewster Chamber of Commerce's celebration runs from Thanksgiving weekend to just before Christmas, with its main events on the first weekend of December, below [5].
 
-**Lobster Pot Tree lighting, Provincetown (Saturday, November 28, 5–6 PM).** The Provincetown Chamber of Commerce hosts the lighting of the Fisherman's Christmas Tree, made from lobster pots, at the foot of MacMillan Pier next to its visitor center [21].
+### Already past
+
+These Thanksgiving-week events were listed for dates that have now passed: <!-- nocite -->
+
+- **Pilgrim Monument lighting, Provincetown:** the museum listed its Annual Lighting On The Hill for Wednesday, November 25, 4 to 5:30 PM, with the monument lit at 5 PM [20].
+- **Lobster Pot Tree lighting, Provincetown:** the Provincetown Chamber of Commerce listed it for Saturday, November 28, 5–6 PM, at the foot of MacMillan Pier [21].
 
 ## First weekend of December: December 4–6
 
@@ -348,6 +348,8 @@ The Hyannis Main Street Business Improvement District also lists Hyannis Holiday
 
 **Mashpee Holiday Stroll and Season of Illumination Parade (Saturday, December 12).** Mashpee Commons lists the Mashpee Holiday Stroll followed by the Mashpee Chamber Parade on Saturday, December 12, from 1 to 7:30 PM at Central Square, 22 Steeple Street [23]. The Mashpee Chamber of Commerce and Mashpee Commons also list their 2026 Season of Illumination Parade for that day on Facebook [8].
 
+**The Cape Cod Christmas Market, Mashpee (Saturday, December 12).** Lemonadio.com and its partners now list The Cape Cod Christmas Market in Mashpee on Saturday, December 12, 2026, on their Facebook event page [2]. Check that page for hours and location. <!-- nocite -->
+
 **Sandwich Town-Wide Stroll (Sunday, December 13, 11 AM–4 PM).** This year the Sandwich Chamber of Commerce is expanding its annual Village Stroll into a town-wide event, inviting businesses in the Village, East Sandwich and South Sandwich to host holiday cheer, live entertainment, giveaways and special shopping [24].
 
 **Dennis Village Stroll (Sunday, December 13).** The Cape Cod Chamber of Commerce lists the Dennis Village Stroll on the Village Green, with strolling Victorian carolers, trolley rides, crafts with Mrs. Claus and storytelling with St. Nick, plus a chance to take a selfie with Buddy the Elf and Santa at Corporation Beach on the way [10].
@@ -362,7 +364,7 @@ The Hyannis Main Street Business Improvement District also lists Hyannis Holiday
 
 ## Still waiting on details
 
-As of November 27, 2026, these 2026 events were still missing times or final details when we last checked each organizer's page: <!-- nocite -->
+As of December 1, 2026, these 2026 events were still missing times or final details when we last checked each organizer's page: <!-- nocite -->
 
 - **Wellfleet Tree Lighting & Sing-Along:** no start time on the chamber's page yet [18].
 - **Chatham:** the time for the Orpheum's "Hexed" screenings is still to be announced [15].
