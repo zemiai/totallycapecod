@@ -310,5 +310,31 @@
    "cape cod in january": 8,
    "cape cod in february": 6.5
   }
+ },
+ {
+  "date": "2026-12-03",
+  "clicks": 131,
+  "impressions": 9700,
+  "ctr": 1.35,
+  "avg_position": 20.9,
+  "tracked": {
+   "sagamore bridge traffic": 6,
+   "bourne bridge traffic": 22.5,
+   "cape cod events this weekend": 27.6,
+   "cape cod in november": 9.2,
+   "things to do in cape cod in november": 10,
+   "cape cod in november weather": 6,
+   "is november a good time to visit cape cod": 8,
+   "cape cod in december": 5.3,
+   "cape cod in december weather": 9.2,
+   "is cape cod worth visiting": 6.0,
+   "cape cod in winter": 6.8,
+   "cape cod winter activities": 38.7,
+   "things to do in cape cod in winter": 13.5,
+   "best time to visit cape cod": 6.1,
+   "cape cod weather by month": 10.1,
+   "cape cod in january": 8,
+   "cape cod in february": 6.5
+  }
  }
 ]
