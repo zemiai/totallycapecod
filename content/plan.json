@@ -169,7 +169,8 @@
       "cluster": "attractions",
       "keywords": ["cape cod lighthouses", "cape cod lighthouses you can climb", "nauset light", "highland light", "chatham lighthouse", "cape cod beach with lighthouse"],
       "priority": 28,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-04",
       "brief": "Each lighthouse with facts from its keeper/owner (NPS, Coast Guard, Highland Museum and Lighthouse, Nauset Light Preservation Society, Nobska): location, history facts, whether/when tours or climbs run (with season and year).",
       "min_notes": 12
     },
