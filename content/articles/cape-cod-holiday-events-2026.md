@@ -5,7 +5,7 @@ slug: cape-cod-holiday-events-2026
 kicker: "Holidays 2026"
 description: "2026 dates for Cape Cod Christmas strolls, parades and tree lightings by town: Chatham, Falmouth, Hyannis, Sandwich, Holly Folly and more, with organizer links."
 date: 2026-10-26
-updated: 2026-12-01
+updated: 2026-12-04
 author: versel-johnson
 cluster: holidays
 layout: classic
@@ -22,9 +22,9 @@ keywords:
   - gardens aglow 2026
 faq:
   - q: "When is the Falmouth Christmas stroll in 2026?"
-    a: "The Falmouth Village Holiday Stroll is Saturday, December 5, 2026, from 4 to 8 PM on Main Street and Queen's Buy Way, with the lighting of the Village Green at 6 PM, according to the Falmouth Chamber of Commerce's tentative 2026 schedule, which it says is subject to change [3]."
+    a: "The Falmouth Village Holiday Stroll is Saturday, December 5, 2026, from 4 to 8 PM on Main Street and Queen's Buy Way, with the lighting of the Village Green at 6 PM, according to the Falmouth Chamber of Commerce's 2026 schedule, which it says is subject to change [3]."
   - q: "When is the Falmouth Christmas parade in 2026?"
-    a: "Sunday, December 6, 2026, at noon, rain or shine, according to the Falmouth Chamber of Commerce's 2026 parade packet, which has the 63rd annual parade staging on Dillingham Avenue [34]. The chamber's tentative schedule has it heading along Main Street to the Village Green [3]."
+    a: "Sunday, December 6, 2026, at noon, rain or shine, according to the Falmouth Chamber of Commerce's 2026 parade packet, which has the 63rd annual parade staging on Dillingham Avenue [34]. The chamber's 2026 schedule has it heading along Main Street to the Village Green [3]."
   - q: "When is the Chatham Christmas stroll in 2026?"
     a: "Chatham's Christmas by the Sea weekend is Friday through Sunday, December 11–13, 2026, according to the Chatham Chamber of Commerce. The Christmas Stroll with the Merchants on Main runs Friday, December 11, from 4 to 9 PM, with a Light Parade with Santa at about 5:30 PM and the tree lighting at Sears Park at about 5:45 PM [15]."
   - q: "When is the Hyannis Christmas stroll in 2026?"
@@ -243,7 +243,7 @@ Village strolls, lighted parades, Santa arriving by boat or fire truck, holiday 
 | Fri–Sun, Dec 4–6 | Wellfleet | Wellfleet Stroll [10] |
 | Fri–Sat, Dec 4–5 | Hyannis | Hyannis Holiday weekend [11] |
 | Sat, Dec 5 | Wellfleet | Shop Wonderful Wellfleet [36] |
-| Fri–Sun, Dec 4–6 | Falmouth | Holidays by the Sea (tentative); village stroll Sat, Dec 5 [3] |
+| Fri–Sun, Dec 4–6 | Falmouth | Holidays by the Sea; village stroll Sat, Dec 5 [3] |
 | Fri–Sun, Dec 4–6 | Provincetown | Holly Folly's first weekend, then Dec 11–13, 18–20 and 25–27 [19] |
 | Sat, Dec 5 | Cotuit | Christmas in Cotuit [26] |
 | Sun, Dec 6 | Centerville | Christmas Stroll Along Main Street [25] |
@@ -280,12 +280,12 @@ These Thanksgiving-week events were listed for dates that have now passed: <!-- 
 
 The biggest cluster of 2026 events we found lands on this weekend. <!-- nocite -->
 
-**Falmouth Holidays by the Sea (December 4–6).** The Falmouth Chamber of Commerce has posted a *tentative* 2026 schedule that it says is subject to change, and asks people to call 508-548-8500 to confirm. Its events are held rain or shine [3]:
+**Falmouth Holidays by the Sea (December 4–6).** The Falmouth Chamber of Commerce has posted its 2026 schedule, which it says is subject to change without notice, and asks people to call 508-548-8500 to confirm. Its events are held rain or shine [3]:
 
 - **Friday, Dec. 4, 5–8 PM:** Nobska Lighthouse Holiday Open House. Arrival is by trolley only, with no public parking, and the trolley stop is at the Candle House, 127 Water Street; caroling in Woods Hole village starts at 5:30 PM [3].
 - **Saturday, Dec. 5, 10:30 AM:** Seafaring Santa arrives by boat at Falmouth Harbor [3].
 - **Saturday, Dec. 5, 3 PM:** the 15th annual GhELF Run, followed by the 15th annual Jingle Jog 5K [3].
-- **Saturday, Dec. 5, 4–8 PM:** the Falmouth Village Holiday Stroll on Main Street and Queen's Buy Way, hosted by the Falmouth Village Association, with Santa at Barbo's Furniture and parking at the Mullen-Hall and Lawrence schools; the Village Green is lit at 6 PM [3].
+- **Saturday, Dec. 5, 4–8 PM:** the Falmouth Village Holiday Stroll on Main Street and Queen's Buy Way, presented by the Falmouth Village Association, with Santa at Barbo's Furniture and parking at the Mullen-Hall and Lawrence schools; the Village Green is lit at 6 PM [3].
 - **Sunday, Dec. 6, noon:** the 63rd annual Falmouth Chamber of Commerce Christmas Parade, themed "From Sea to Shining Sea: Celebrating 250 Years of America," stepping off from Dillingham Avenue and Davis Straits and running along Main Street to the Village Green [3]. The chamber's 2026 parade packet for participants confirms the date, the noon start, the theme and staging on Dillingham Avenue, rain or shine [34].
 
 **Hyannis Holiday (December 4–5).** Arts Barnstable, the Greater Hyannis Civic Association, the Cape Cod Maritime Museum, the JFK Hyannis Museum, the Greater Hyannis Chamber of Commerce, the Hyannis Main Street BID and Love Live Local run a joint holiday weekend downtown on Friday, December 4, and Saturday, December 5, 2026 [11]. The weekend's website lists:
@@ -364,12 +364,11 @@ The Hyannis Main Street Business Improvement District also lists Hyannis Holiday
 
 ## Still waiting on details
 
-As of December 1, 2026, these 2026 events were still missing times or final details when we last checked each organizer's page: <!-- nocite -->
+As of December 4, 2026, these 2026 events were still missing times or final details when we last checked each organizer's page: <!-- nocite -->
 
 - **Wellfleet Tree Lighting & Sing-Along:** no start time on the chamber's page yet [18].
 - **Chatham:** the time for the Orpheum's "Hexed" screenings is still to be announced [15].
 - **Osterville Christmas Stroll & Open House:** listed from Friday, December 11, with no times yet [27].
-- **Falmouth Holidays by the Sea:** the chamber's 2026 schedule is still marked tentative [3].
 - **Dennis Village Stroll and Wellfleet's Holiday Bazaar Craft Fair:** the Cape Cod Chamber of Commerce lists the dates but no times [10].
 
 ## More holiday events, updated daily
@@ -380,7 +379,7 @@ This list fills in automatically as Cape Cod venues, chambers and organizers pos
 
 ## Planning tips
 
-- **Confirm before you drive.** Falmouth's 2026 schedule is still marked tentative, so call ahead [3].
+- **Confirm before you drive.** Falmouth's chamber says its schedule is subject to change without notice and asks people to call 508-548-8500 to confirm [3].
 - **Check back for details.** Chatham hasn't set a time for the Orpheum movie [15], Wellfleet's tree lighting has no start time posted yet [18], and Centerville will post performance details closer to its stroll [25].
 - **Check the bridges.** See [live Sagamore and Bourne bridge delays](/cape-cod-bridge-traffic.html) before you leave. <!-- nocite -->
 - **Shopping while you stroll.** See our [town-by-town list of Cape Cod holiday gift shops](/guides/cape-cod-holiday-gift-shops-2026/), with the hours each shop publishes. <!-- nocite -->

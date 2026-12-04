@@ -157,6 +157,12 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://totallycapecod.com/guides/cape-cod-holiday-events-2026/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://totallycapecod.com/guides/how-many-days-do-you-need-in-cape-cod/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -179,12 +185,6 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://totallycapecod.com/guides/cape-cod-holiday-events-2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://totallycapecod.com/guides/cape-cod-new-years-eve-2026/</loc>
