@@ -94,7 +94,7 @@
       "title": "Earth's Seasons and Apsides, 2026 (Eastern Standard Time)",
       "checked": "2026-11-17",
       "via": "live page",
-      "archived": null,
+      "archived": "https://web.archive.org/web/20261204115143/https://aa.usno.navy.mil/api/seasons?year=2026&tz=-5",
       "excerpts": [
         {
           "quote": "{\"day\": 21, \"month\": 12, \"phenom\": \"Solstice\", \"time\": \"15:50\", \"year\": 2026}",
@@ -109,7 +109,7 @@
       "title": "Nor'easters",
       "checked": "2026-11-17",
       "via": "live page",
-      "archived": null,
+      "archived": "https://web.archive.org/web/20261204115247/https://www.weather.gov/safety/winter-noreaster",
       "excerpts": [
         {
           "quote": "These storms may occur at any time of year but are most frequent and most violent between September and April.",
@@ -128,7 +128,7 @@
       "title": "Current Park Conditions",
       "checked": "2026-11-17",
       "via": "live page",
-      "archived": null,
+      "archived": "https://web.archive.org/web/20261204115315/https://www.nps.gov/caco/planyourvisit/conditions.htm",
       "excerpts": [
         {
           "quote": "Salt Pond Visitor Center Open: Staff and volunteers are on duty to assist with orientation information and provide maps and brochures. Films and exhibits are available. Open 9 am to 4:30 pm.",
