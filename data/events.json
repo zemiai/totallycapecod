@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-05T03:03:37Z",
+  "updated_at": "2026-12-05T18:23:46Z",
   "window_days": 45,
-  "count": 52,
+  "count": 53,
   "_hermes_note": "Real Cape Cod events scraped from chambers + venues. update_events.py",
   "events": [
     {
@@ -168,6 +168,24 @@
       "start": "2026-12-06T15:00:00-05:00"
     },
     {
+      "id": "closed-see-you-at-the-falmouth-christmas-parade-20261206",
+      "tag": "\ud83c\udf74 FOOD & DRINK",
+      "category": "food",
+      "time": "Sun Dec 6 \u00b7 3:00 PM",
+      "title": "CLOSED- see you at the Falmouth Christmas Parade!",
+      "venue": "Cape Cod Winery",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Cape Cod Winery",
+      "credit": "Cape Cod Winery",
+      "source_url": "https://www.capecodwinery.com/events/closed-see-you-at-the-falmouth-christmas-parade",
+      "start": "2026-12-06T15:00:00.647000-05:00"
+    },
+    {
       "id": "circus-classes-open-skills-for-ages-7-12-20261208",
       "tag": "\ud83d\udcc5 EVENT",
       "category": "event",
@@ -312,10 +330,10 @@
       "start": "2026-12-11T18:00:00-05:00"
     },
     {
-      "id": "gingerbread-house-decorating-20261212",
+      "id": "gingerbread-house-decorating-20261211",
       "tag": "\ud83c\udf74 FOOD & DRINK",
       "category": "food",
-      "time": "Sat Dec 12",
+      "time": "Fri Dec 11 \u00b7 6:00 PM",
       "title": "Gingerbread House Decorating",
       "venue": "Cape Cod Winery",
       "town": "Falmouth",
@@ -327,7 +345,7 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/gingerbread-house-decorating",
-      "start": "2026-12-12T00:00:00+00:00"
+      "start": "2026-12-11T18:00:00.479000-05:00"
     },
     {
       "id": "market-orleans-2026-12-12",
