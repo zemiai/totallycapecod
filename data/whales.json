@@ -1,8 +1,22 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T08:05:50Z",
+  "updated_at": "2026-12-06T20:53:39Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
+    {
+      "id": "inat-418914790",
+      "species": "dolphin",
+      "count": 1,
+      "lat": 41.9341,
+      "lng": -70.5599,
+      "location": "Plymouth, MA, US",
+      "reported_by": "iNaturalist \u00b7 robbieedun",
+      "reported_at": "2026-12-06T12:37:00Z",
+      "time_ago": "8 h ago",
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771903270/medium.jpg",
+      "notes": "Common Dolphin",
+      "source_url": "https://www.inaturalist.org/observations/418914790"
+    },
     {
       "id": "inat-418484415",
       "species": "seal",
@@ -12,7 +26,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-03T17:15:00Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771035099/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/418484415"
@@ -26,7 +40,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-03T17:14:00Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771035100/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/418484414"
@@ -40,7 +54,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-03T17:12:00Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771035085/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/418484410"
@@ -54,7 +68,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-03T17:06:00Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771035065/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/418484409"
@@ -68,7 +82,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-03T16:38:00Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771035053/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/418484407"
@@ -82,7 +96,7 @@
       "location": "Provincetown, MA, US",
       "reported_by": "iNaturalist \u00b7 beesearcher",
       "reported_at": "2026-11-29T19:23:28Z",
-      "time_ago": "6 days ago",
+      "time_ago": "7 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769678748/medium.jpg",
       "notes": "Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/417811206"
@@ -96,7 +110,7 @@
       "location": "Provincetown, MA, US",
       "reported_by": "iNaturalist \u00b7 annathn",
       "reported_at": "2026-11-29T14:00:29Z",
-      "time_ago": "6 days ago",
+      "time_ago": "7 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769432990/medium.jpg",
       "notes": "Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/417685970"
@@ -110,7 +124,7 @@
       "location": "RP (Race Point), Provincetown, MA, USA",
       "reported_by": "iNaturalist \u00b7 vburdette",
       "reported_at": "2026-11-28T15:23:00Z",
-      "time_ago": "7 days ago",
+      "time_ago": "8 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770357478/medium.jpg",
       "notes": "North Atlantic Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/418149657"
@@ -124,7 +138,7 @@
       "location": "RP (Race Point), Provincetown, MA, USA",
       "reported_by": "iNaturalist \u00b7 vburdette",
       "reported_at": "2026-11-28T15:20:00Z",
-      "time_ago": "7 days ago",
+      "time_ago": "8 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770357339/medium.jpg",
       "notes": "North Atlantic Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/418149653"
@@ -138,7 +152,7 @@
       "location": "87JF6QHH+JQ",
       "reported_by": "iNaturalist \u00b7 zacpeterson",
       "reported_at": "2026-11-22T15:56:00Z",
-      "time_ago": "13 days ago",
+      "time_ago": "14 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767579537/medium.jpg",
       "notes": "Common Minke Whale",
       "source_url": "https://www.inaturalist.org/observations/416762272"
@@ -152,7 +166,7 @@
       "location": "87JF6QV7+5J",
       "reported_by": "iNaturalist \u00b7 zacpeterson",
       "reported_at": "2026-11-22T15:28:00Z",
-      "time_ago": "13 days ago",
+      "time_ago": "14 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767680101/medium.jpg",
       "notes": "Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/416811518"
@@ -166,7 +180,7 @@
       "location": "87JF6QQ6+Q5",
       "reported_by": "iNaturalist \u00b7 zacpeterson",
       "reported_at": "2026-11-22T14:27:00Z",
-      "time_ago": "13 days ago",
+      "time_ago": "14 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767580799/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/416762921"
@@ -180,7 +194,7 @@
       "location": "Off Cape Cod",
       "reported_by": "iNaturalist \u00b7 zacpeterson",
       "reported_at": "2026-11-22T14:25:00Z",
-      "time_ago": "13 days ago",
+      "time_ago": "14 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767580790/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/416762917"
