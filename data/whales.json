@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-05T20:51:00Z",
+  "updated_at": "2026-12-06T08:05:50Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -184,20 +184,6 @@
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767580790/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/416762917"
-    },
-    {
-      "id": "inat-416791421",
-      "species": "humpback",
-      "count": 1,
-      "lat": 41.9284,
-      "lng": -70.0733,
-      "location": "Wellfleet, MA 02667, USA",
-      "reported_by": "iNaturalist \u00b7 jack_willard",
-      "reported_at": "2026-11-21T15:24:35Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://static.inaturalist.org/photos/767639473/medium.jpg",
-      "notes": "Humpback Whale",
-      "source_url": "https://www.inaturalist.org/observations/416791421"
     }
   ]
 }
