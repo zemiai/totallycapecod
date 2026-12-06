@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T02:43:35Z",
+  "updated_at": "2026-12-06T18:13:14Z",
   "window_days": 45,
   "count": 48,
   "_hermes_note": "Real Cape Cod events scraped from chambers + venues. update_events.py",
