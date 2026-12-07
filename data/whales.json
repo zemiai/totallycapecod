@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-06T20:53:39Z",
+  "updated_at": "2026-12-07T08:52:42Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -12,7 +12,7 @@
       "location": "Plymouth, MA, US",
       "reported_by": "iNaturalist \u00b7 robbieedun",
       "reported_at": "2026-12-06T12:37:00Z",
-      "time_ago": "8 h ago",
+      "time_ago": "20 h ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771903270/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/418914790"
@@ -142,62 +142,6 @@
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770357339/medium.jpg",
       "notes": "North Atlantic Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/418149653"
-    },
-    {
-      "id": "inat-416762272",
-      "species": "minke",
-      "count": 1,
-      "lat": 42.229,
-      "lng": -70.2206,
-      "location": "87JF6QHH+JQ",
-      "reported_by": "iNaturalist \u00b7 zacpeterson",
-      "reported_at": "2026-11-22T15:56:00Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767579537/medium.jpg",
-      "notes": "Common Minke Whale",
-      "source_url": "https://www.inaturalist.org/observations/416762272"
-    },
-    {
-      "id": "inat-416811518",
-      "species": "humpback",
-      "count": 1,
-      "lat": 42.2409,
-      "lng": -70.2347,
-      "location": "87JF6QV7+5J",
-      "reported_by": "iNaturalist \u00b7 zacpeterson",
-      "reported_at": "2026-11-22T15:28:00Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767680101/medium.jpg",
-      "notes": "Humpback Whale",
-      "source_url": "https://www.inaturalist.org/observations/416811518"
-    },
-    {
-      "id": "inat-416762921",
-      "species": "dolphin",
-      "count": 1,
-      "lat": 42.2394,
-      "lng": -70.2396,
-      "location": "87JF6QQ6+Q5",
-      "reported_by": "iNaturalist \u00b7 zacpeterson",
-      "reported_at": "2026-11-22T14:27:00Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767580799/medium.jpg",
-      "notes": "Common Dolphin",
-      "source_url": "https://www.inaturalist.org/observations/416762921"
-    },
-    {
-      "id": "inat-416762917",
-      "species": "dolphin",
-      "count": 1,
-      "lat": 42.2395,
-      "lng": -70.2397,
-      "location": "Off Cape Cod",
-      "reported_by": "iNaturalist \u00b7 zacpeterson",
-      "reported_at": "2026-11-22T14:25:00Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767580790/medium.jpg",
-      "notes": "Common Dolphin",
-      "source_url": "https://www.inaturalist.org/observations/416762917"
     }
   ]
 }
