@@ -269,7 +269,8 @@
       "cluster": "outdoors",
       "keywords": ["cape cod national seashore", "cape cod national seashore visitor center", "things to do in cape cod national seashore salt pond visitor center"],
       "priority": 44,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-08",
       "brief": "All facts from nps.gov/caco: beaches, fee seasons and amounts, visitor center hours/seasons, trails, rules.",
       "seed_urls": ["https://www.nps.gov/caco/planyourvisit/fees.htm"],
       "min_notes": 12

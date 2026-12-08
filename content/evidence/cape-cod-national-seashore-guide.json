@@ -1,0 +1,635 @@
+{
+  "slug": "cape-cod-national-seashore-guide",
+  "article_updated": "2026-12-08",
+  "saved": "2026-12-08",
+  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.nps.gov/caco/index.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Cape Cod National Seashore (park home page)",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The great Outer Beach described by Thoreau in the 1800s is protected within the national seashore. Forty miles of pristine sandy beach, marshes, ponds, and uplands support diverse species.",
+          "supports": "protects about forty miles of sandy beach on the Outer Cape, with marshes, ponds and uplands"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://www.nps.gov/articles/cape-cod-national-seashore.htm",
+      "publisher": "National Park Service",
+      "title": "Cape Cod National Seashore",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "When Congress set aside 44,000 acres in 1961, it was the first time a national park was carved out of such a populated area.",
+          "supports": "Congress set aside 44,000 acres in 1961; first national park carved out of such a populated area"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://www.nps.gov/caco/planyourvisit/fees.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Fees & Passes",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Entrance fees are only required seasonally at park beaches and are not required in most other parts of the park. … beach entrance fees are collected in spring, summer, and fall. … This park does not accept cash.",
+          "supports": "fees seasonal and only at beaches; spring, summer, fall; no cash"
+        },
+        {
+          "quote": "Passes can ONLY be purchased at beach entrances … NOT sold at park visitor centers. … Seniors, military, visitors with a permanent disability, and families with a 4th grader are eligible for a free or discounted America the Beautiful pass.",
+          "supports": "where passes are sold; who qualifies for free/discounted passes"
+        },
+        {
+          "quote": "The six national seashore beaches where fees are collected are: Coast Guard and Nauset Light in Eastham, Marconi in Wellfleet, Head of the Meadow in Truro, and Race Point and Herring Cove in Provincetown.",
+          "supports": "the six Seashore beaches and their towns"
+        },
+        {
+          "quote": "Private Vehicle $25.00 … Motorcycle $20.00 Admits up to 2 private, non-commercial motorcycles with up to 4 total passengers. … Children under the age of 16 don't need an entrance pass. Per Person $15.00",
+          "supports": "standard pass prices and coverage; under-16s free"
+        },
+        {
+          "quote": "Annual Pass $60.00 America the Beautiful Pass (includes Senior Passes) FREE–$250.00 … Valid for the current season. Permits access to any of the six Cape Cod National Seashore beaches.",
+          "supports": "$60 annual pass valid for current season, six beaches; America the Beautiful free–$250"
+        },
+        {
+          "quote": "The annual pass allows entrance for the pass holder and additional passengers in a single private non-commercial vehicle or pass holder plus three adults when entering on foot or bicycle.",
+          "supports": "annual park pass coverage"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://www.nps.gov/caco/planyourvisit/conditions.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Current Park Conditions (updated December 4, 2026)",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Salt Pond Visitor Center Open: … Open 9 am to 4:30 pm. Open: America's National Parks store. Open 9 am to 4:15 pm. Closed: The satellite restroom building in the parking lot will closed for work beginning December 1.",
+          "supports": "Salt Pond hours, store hours, satellite restroom closed from December 1"
+        },
+        {
+          "quote": "Province Lands Visitor Center Closed: The visitor center has closed for the season. Closed: America's National Parks store has closed for the season. Open: Restrooms in the parking area are open year-round. … Last updated: December 4, 2026",
+          "supports": "Province Lands closed; parking-area restrooms open year-round; page last updated December 4, 2026"
+        },
+        {
+          "quote": "Closed: Restrooms and showers Closed: Beach entrance fee collection and annual pass sales have ended for the season. Passes are available for purchase online. … Open: Vault toilets in parking lot are open year-round.",
+          "supports": "beach restrooms/showers closed; fees ended; passes online; vault toilets (Head of the Meadow, Herring Cove) open"
+        },
+        {
+          "quote": "Nauset Marsh Trail CLOSURE 12/1-12/31 … the southern entrance of the Nauset Marsh trail (from the amphitheater entrance to the Coast Guard trail spur) will be closed for boardwalk replacement work. … Anticipated boardwalk completion is 12/31.",
+          "supports": "Nauset Marsh Trail section closed Dec 1–31"
+        },
+        {
+          "quote": "Open: All eleven walking trails in the park are open for use. … Be alert for poison ivy and ticks. Bikes are not allowed on walking trails. … Open: All three bike trails in the park are open for use.",
+          "supports": "trails open; poison ivy and ticks; no bikes on walking trails"
+        },
+        {
+          "quote": "Highland Light has closed for the season. The building will reopen in spring 2027. … The corridor will reopen in April 2027. The Oversands Permit Office has closed for the season. The office will reopen in April 2027.",
+          "supports": "Highland Light; ORV corridor and permit office"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://www.nps.gov/caco/planyourvisit/hours.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Operating Hours & Seasons",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Cape Cod National Seashore is open year-round. … From November through April, some visitor facilities are closed. … Lifeguards are typically on duty at the six national seashore beaches from late June through Labor Day.",
+          "supports": "open year-round; some facilities closed Nov–Apr; lifeguard season"
+        },
+        {
+          "quote": "New Year's Day January 1, 2027 Closed … Christmas Day December 25, 2026 Closed … Other restrooms in the park are open seasonally from late spring to early fall.",
+          "supports": "Salt Pond holiday closures; seasonal restrooms"
+        },
+        {
+          "quote": "Salt Pond Visitor Center, located at 50 Nauset Road, Eastham, is open from 9 am to 4:30 pm daily (closed Thanksgiving and Christmas Day). … (508) 255-3421",
+          "supports": "Salt Pond address, daily hours, Thanksgiving closure, phone"
+        },
+        {
+          "quote": "The visitor center is approximately 25 miles east of Hyannis, MA on Route 6. … Summer Season May 1–October 31 Every Day: 9:00 AM–5:00 PM",
+          "supports": "Salt Pond distance and summer hours"
+        },
+        {
+          "quote": "Open seasonally mid-May to mid-October. … Off Season Closure October 3–May 14 Every Day: Closed",
+          "supports": "Province Lands season and off-season closure dates"
+        },
+        {
+          "quote": "The visitor center is approximately 47 miles east of Hyannis, MA, on Race Point Road off Route 6. … Standard Hours Every Day: 9:00 AM–5:00 PM",
+          "supports": "Province Lands distance and standard hours"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://www.nps.gov/caco/planyourvisit/visitorcenters.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Visitor Centers",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Salt Pond Visitor Center is Cape Cod National Seashore's year-round visitor orientation facility. Located in Eastham, the center has a theater, America's National Parks store, museum, and restrooms.",
+          "supports": "Salt Pond is the year-round visitor center; facilities"
+        },
+        {
+          "quote": "Films have open captions and assistive listening. Staff are on duty to assist with trip planning. Brochures and maps are available; ask about the Junior Ranger and B.A.R.K. Ranger programs.",
+          "supports": "captions; trip planning help; Junior Ranger and B.A.R.K. Ranger"
+        },
+        {
+          "quote": "the Buttonbush Trail, a .25 mile multi-sensory trail that features a guide rope and text panels printed in large lettering and Braille",
+          "supports": "Buttonbush Trail"
+        },
+        {
+          "quote": "The outdoor decks are open all year, weather-permitting. From this location you can see the Province Lands dunes, Race Point Ranger Station, Race Point Beach, the Old Harbor Life-Saving Station, and the Pilgrim Monument",
+          "supports": "Province Lands decks open all year; views"
+        },
+        {
+          "quote": "Whales and seabirds are often spotted. The Province Lands Bicycle Trail and Beech Forest Trail are nearby.",
+          "supports": "whales and seabirds; nearby trails"
+        },
+        {
+          "quote": "The seashore's award-winning orientation movie, Standing Bold, plays throughout the day",
+          "supports": "Standing Bold film at Salt Pond"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.nps.gov/caco/planyourvisit/basicinfo.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Basic Information",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "99 Marconi Site Road, Wellfleet, MA Park headquarters is not open to the public for visitation.",
+          "supports": "headquarters not open to visitors"
+        },
+        {
+          "quote": "To contact NPS Law Enforcement or report an incident, please call the 24-hour dispatch: 617-242-5659. In the event of an emergency, call 911.",
+          "supports": "24-hour dispatch number"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://www.nps.gov/caco/planyourvisit/directions.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Directions",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "From Boston area: Take Route 3 south, to the Sagamore Bridge in Bourne. Follow Route 6 eastward to Eastham and Provincetown.",
+          "supports": "driving directions"
+        },
+        {
+          "quote": "Once on Cape, most park features are off Route 6 from Eastham to Provincetown.",
+          "supports": "most park features off Route 6 from Eastham to Provincetown"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://www.nps.gov/places/coast-guard-beach.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Coast Guard Beach",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Coast Guard Beach is the southernmost beach managed by Cape Cod National Seashore.",
+          "supports": "southernmost Seashore beach"
+        },
+        {
+          "quote": "From Memorial Day through mid-September, the primary parking area for this beach is at Little Creek, located a short distance west of the beach on Nauset Road. An open- air shuttle provides transportation to the beach.",
+          "supports": "Little Creek parking and shuttle"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://www.nps.gov/places/nauset-light-beach.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Nauset Light Beach",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "From Memorial Day through mid-September, part of this beach parking lot is restricted to Eastham residents. The lot is small, and tends to fill quickly on nice beach days.",
+          "supports": "resident parking; lot fills quickly"
+        },
+        {
+          "quote": "The red-and-white Nauset Lighthouse sits on the bluff above the beach.",
+          "supports": "Nauset Lighthouse above the beach"
+        },
+        {
+          "quote": "A short walk from the parking lot are the Three Sisters lighthouses",
+          "supports": "Three Sisters lighthouses nearby"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.nps.gov/places/marconi-beach.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Marconi Beach",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The coastal bluff that runs the backside of Cape Cod is around 50 feet in height here, and a stairway leads down to the sandy beach.",
+          "supports": "50-foot bluff and stairway"
+        },
+        {
+          "quote": "Guglielmo Marconi, who successfully transmitted the first two-way transatlantic wireless radio communication between the US and England from atop the high bluffs in 1903",
+          "supports": "Marconi 1903"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://www.nps.gov/places/head-of-the-meadow-beach.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Head of the Meadow Beach",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "The wreck of the Frances, which sank in a December gale in 1872, may still be seen here at low tide.",
+          "supports": "Frances wreck visible at low tide"
+        },
+        {
+          "quote": "during much of the summer season, the beach is closed to pets",
+          "supports": "closed to pets much of summer"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://www.nps.gov/places/race-point-beach.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Race Point Beach",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Race Point Beach is located at the northernmost point on Cape Cod. With swift currents and deeper water closer to shore",
+          "supports": "northernmost point; swift currents; deeper water"
+        },
+        {
+          "quote": "In the spring whales can often be seen from shore",
+          "supports": "whales from shore in spring"
+        },
+        {
+          "quote": "The Old Harbor Life-Saving Station Museum is nestled in the dunes here. Open seasonally",
+          "supports": "Old Harbor museum open seasonally"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://www.nps.gov/places/herring-cove-beach.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Herring Cove Beach",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Herring Cove is the only Cape Cod National Seashore beach that is on the Cape Cod Bay side of the Cape. As such, the waves are more gentle and the water temperatures a bit warmer than along the Atlantic Ocean.",
+          "supports": "only bay-side Seashore beach; gentler waves, warmer water"
+        },
+        {
+          "quote": "distant views of Race Point Lighthouse. With its handicap accessibility, a snack bar that operates during the summer months",
+          "supports": "views of Race Point Light; summer snack bar"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://www.nps.gov/caco/planyourvisit/guide-to-trails.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Hiking Trails",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "there are 11 walking trails at the seashore that are open year-round",
+          "supports": "11 walking trails open year-round"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://www.nps.gov/thingstodo/hike-the-nauset-marsh-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Nauset Marsh Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "the Nauset Marsh Trail, a 1.5-mile loop trail that circles around Nauset Marsh. The trail winds along the edge of Salt Pond and Nauset Marsh",
+          "supports": "1.5-mile loop along Salt Pond and Nauset Marsh"
+        },
+        {
+          "quote": "A minimally-maintained one-mile trail extension leads to Doane Picnic Area and Coast Guard Beach.",
+          "supports": "extension to Doane Picnic Area and Coast Guard Beach"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://www.nps.gov/thingstodo/hike-the-fort-hill-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Fort Hill Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Length: 1 mile loop, 1 hour.",
+          "supports": "1-mile loop"
+        },
+        {
+          "quote": "This loop trail crosses open fields, connects with the Red Maple Swamp Trail, and offers spectacular vistas of the Nauset Marsh area.",
+          "supports": "fields, Red Maple Swamp connection, Nauset Marsh views"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://www.nps.gov/thingstodo/hike-the-atlantic-white-cedar-swamp-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Atlantic White Cedar Swamp Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "the Atlantic White Cedar Swamp, a 1.2-mile loop trail in Wellfleet, Massachusetts.",
+          "supports": "1.2-mile loop in Wellfleet"
+        },
+        {
+          "quote": "The trail is rated as moderate. It has solid surface for the duration of the trail with some slopes and hills. There is a boardwalk through the swamp for about 0.6 miles.",
+          "supports": "moderate; about 0.6 miles of boardwalk"
+        },
+        {
+          "quote": "return route is 0.5 mile in soft sand",
+          "supports": "0.5-mile soft-sand return"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://www.nps.gov/thingstodo/hike-the-beech-forest-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Beech Forest Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "the Beech Forest Trail, a 1-mile loop trail in Provincetown, Massachusetts.",
+          "supports": "1-mile loop in Provincetown"
+        },
+        {
+          "quote": "It skirts the shallow Beech Forest Pond. This trail is rated as easy.",
+          "supports": "around Beech Forest Pond; rated easy"
+        },
+        {
+          "quote": "Location: 36 Race Point Road.",
+          "supports": "location"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://www.nps.gov/thingstodo/hike-the-great-island-trail.htm",
+      "publisher": "National Park Service",
+      "title": "Hike the Great Island Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Cape Cod National Seashore's longest hiking trail, Great Island!",
+          "supports": "longest trail"
+        },
+        {
+          "quote": "The Great Island Trail is the park's most difficult trail; mainly soft sand; some log steps; portions are submerged at high tide",
+          "supports": "most difficult; soft sand; submerged at high tide"
+        },
+        {
+          "quote": "The shorter loop is 3.9 miles while the long loop to Jeremy Point is 8.8 miles round trip. Check the tides before you visit.",
+          "supports": "3.9 and 8.8 miles; check tides"
+        },
+        {
+          "quote": "Leashed pets are allowed between the upper/lower parking areas along the trail to the first cut and out onto the beach.",
+          "supports": "leashed pets allowed on a section of the Great Island Trail"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.nps.gov/caco/planyourvisit/biking-at-cape-cod-national-seashore.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Biking at Cape Cod National Seashore",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "There are three bike trails in the seashore: Nauset in Eastham, Head of the Meadow in Truro, and Province Lands in Provincetown.",
+          "supports": "three bike trails"
+        },
+        {
+          "quote": "the Cape Cod Rail Trail, maintained by the Commonwealth of Massachusetts, runs 26 miles between the towns of Dennis and Wellfleet.",
+          "supports": "Cape Cod Rail Trail"
+        },
+        {
+          "quote": "Bikes are allowed on the three designated national seashore bike trails, on paved roads and parking areas, and on unpaved roadways (fire roads). Bicycles are not permitted on hiking trails or on beaches.",
+          "supports": "where bikes are allowed"
+        },
+        {
+          "quote": "E-bikes (two- or three-wheeled cycles with fully operable pedals and an electric motor of less than 750 watts [1 h.p.]) are allowed where traditional bicycles are allowed",
+          "supports": "e-bike definition and where allowed"
+        },
+        {
+          "quote": "anyone riding an e-bike without pedaling--are only allowed to travel on roads where motor vehicles are allowed.",
+          "supports": "power-only e-bike riders on roads only"
+        },
+        {
+          "quote": "The State of Massachusetts requires all persons 16 years of age and under to wear a helmet while riding a bicycle.",
+          "supports": "helmet law"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://www.nps.gov/caco/planyourvisit/province-lands-bike-trail.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Province Lands Bike Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Length: 5.45 mile loop, 1.1 mile spur to Herring Cove, 0.5 mile spur to Race Point Beach, 0.25 mile spur to Bennett Pond",
+          "supports": "Province Lands Bike Trail lengths"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://www.nps.gov/caco/planyourvisit/nauset-bike-trail.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Nauset Bike Trail",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Length: 1.6 miles one way, 3.2 miles out and back",
+          "supports": "Nauset Bike Trail length"
+        },
+        {
+          "quote": "connects the Salt Pond Visitor Center, Doane Picnic Area, and Coast Guard Beach",
+          "supports": "what it connects"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://www.nps.gov/caco/planyourvisit/pets.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Pets at Cape Cod National Seashore",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Where they are allowed, pets must be on a 6' leash at all times, and important restrictions apply. Clean up and pack out all pet waste.",
+          "supports": "6-foot leash; pack out waste"
+        },
+        {
+          "quote": "Doane Trail in Eastham and Pilgrim Spring Trail in Truro. Head of the Meadow Bicycle Trail year round and Province Lands and Nauset bike trails, November 1-April 30; Freshwater ponds … October 16-May 14; All fire roads",
+          "supports": "where leashed pets are allowed"
+        },
+        {
+          "quote": "During the summer, pets are not permitted on lifeguard-protected beaches. However, leashed pets are permitted to pass through lifeguard protected areas to reach areas where they may otherwise be allowed.",
+          "supports": "lifeguarded beaches in summer"
+        },
+        {
+          "quote": "During shorebird nesting, staging, and migrating periods (late-March-mid-October), pets are not permitted in posted locations.",
+          "supports": "posted shorebird areas"
+        },
+        {
+          "quote": "pet closures are in effect annually April 1 through October 15 … Coast Guard Beach in Eastham … Nauset Marsh in Eastham Jeremy Point (Great Island) in Wellfleet Hatches Harbor in Provincetown … Herring Cove in Provincetown (northwest",
+          "supports": "recurring pet closures and locations"
+        },
+        {
+          "quote": "Town-managed beaches and town property pet regulations may differ from seashore regulations.",
+          "supports": "town beach rules differ"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://www.nps.gov/caco/learn/management/compendium.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Superintendent's Compendium",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Glass Bottles/Containers Prohibited on all beach and dune areas",
+          "supports": "glass ban"
+        },
+        {
+          "quote": "Small fires are allowed by permit on designated salt-water beaches (except for protected or posted beach areas).",
+          "supports": "beach fires by permit"
+        },
+        {
+          "quote": "Fire permits are issued at the Visitor Centers, Oversand Office or Ranger Stations.",
+          "supports": "where fire permits are issued"
+        },
+        {
+          "quote": "Fires will be extinguished by 11:30 PM, except for person(s) night fishing with fire permits on the Coast Guard ORV corridor.",
+          "supports": "fire deadline and exception"
+        },
+        {
+          "quote": "Launching, landing, or operating an unmanned aircraft from or on lands and waters administered by the National Park Service within the boundaries of Cape Cod National Seashore is prohibited except as approved in writing by the superintendent.",
+          "supports": "drone rule"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://www.nps.gov/caco/planyourvisit/sharksafety.htm",
+      "publisher": "National Park Service, Cape Cod National Seashore",
+      "title": "Shark Safety at Cape Cod",
+      "checked": "2026-12-08",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Seals are the major prey species for the great white shark",
+          "supports": "seals are major prey"
+        },
+        {
+          "quote": "There are confirmed reports of great white sharks feeding on seals close to shore.",
+          "supports": "sharks feeding on seals close to shore"
+        },
+        {
+          "quote": "since 2012, sharks have bitten people three times in the waters off Truro and Wellfleet. One bite in 2018 resulted in a fatality.",
+          "supports": "bites since 2012; 2018 fatality"
+        },
+        {
+          "quote": "Stay close to shore where rescuers can reach you. Don't isolate yourself. Swim, paddle, kayak, and surf in groups. Avoid areas where seals are present. Avoid areas where schools of fish are visible. Avoid murky or low-visibility water.",
+          "supports": "safety advice"
+        },
+        {
+          "quote": "Follow all signage and flag warnings at beaches and instructions of the lifeguards.",
+          "supports": "follow signs and lifeguards"
+        },
+        {
+          "quote": "contact one of the ranger stations at: (508) 255-2112 or (508) 487-2100. Make sure to tell the ranger you would like to report a non-emergency shark sighting.",
+          "supports": "shark reporting numbers"
+        }
+      ]
+    }
+  ],
+  "gaps": []
+}
