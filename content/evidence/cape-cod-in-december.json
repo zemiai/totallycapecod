@@ -79,7 +79,7 @@
       "title": "Sun and Moon Data for One Day: December 31, 2026, Hyannis area",
       "checked": "2026-11-17",
       "via": "live page",
-      "archived": null,
+      "archived": "https://web.archive.org/web/20261208114957/https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-31&coords=41.65,-70.28&tz=-5",
       "excerpts": [
         {
           "quote": "\"phen\": \"Rise\", \"time\": \"07:08\" ... \"phen\": \"Set\", \"time\": \"16:21\" ... \"phen\": \"End Civil Twilight\", \"time\": \"16:52\"",
@@ -171,7 +171,7 @@
       "title": "Operating Hours & Seasons",
       "checked": "2026-11-17",
       "via": "live page",
-      "archived": null,
+      "archived": "https://web.archive.org/web/20261208115013/https://www.nps.gov/caco/planyourvisit/hours.htm",
       "excerpts": [
         {
           "quote": "Cape Cod National Seashore is open year-round. ... From November through April, some visitor facilities are closed.",
