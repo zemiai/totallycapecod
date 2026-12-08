@@ -1,6 +1,6 @@
 {
   "slug": "cape-cod-holiday-events-2026",
-  "article_updated": "2026-12-04",
+  "article_updated": "2026-12-08",
   "saved": "2026-11-08",
   "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
   "sources": [
@@ -277,7 +277,7 @@
       "url": "https://www.hyannisholiday.info/",
       "publisher": "Hyannis Holiday organizers (Arts Barnstable, Greater Hyannis Civic Association, Hyannis Main Street BID, Love Live Local and partners)",
       "title": "Hyannis Holiday: Cape Cod's Winter Wonderland Weekend",
-      "checked": "2026-11-27",
+      "checked": "2026-12-08",
       "via": "live page",
       "archived": "https://web.archive.org/web/20261116014937/https://www.hyannisholiday.info/",
       "excerpts": [
@@ -373,7 +373,7 @@
       "url": "https://www.chathaminfo.com/2026/08/01/christmasbythesea/",
       "publisher": "Chatham Chamber of Commerce",
       "title": "Christmas by the Sea",
-      "checked": "2026-12-04",
+      "checked": "2026-12-08",
       "via": "live page",
       "archived": "https://web.archive.org/web/20261120115319/https://www.chathaminfo.com/2026/08/01/christmasbythesea/",
       "excerpts": [
@@ -681,8 +681,8 @@
       "url": "https://ostervillevillage.com/events/#!event/2026/12/11/christmas-stroll-open-house",
       "publisher": "Osterville Business and Professional Association",
       "title": "Christmas Stroll & Open House (events calendar)",
-      "checked": "2026-12-04",
-      "via": "iCalendar feed https://api.membershipworks.com/v2/events?_op=ics&org=35290 (the calendar page itself renders with JavaScript)",
+      "checked": "2026-12-08",
+      "via": "rendered event page (JavaScript) and iCalendar feed https://api.membershipworks.com/v2/events?_op=ics&org=35290",
       "archived": "https://web.archive.org/web/20261108203102/https://ostervillevillage.com/events/#!event/2026/12/11/christmas-stroll-open-house",
       "excerpts": [
         {
@@ -696,6 +696,18 @@
         {
           "quote": "LOCATION:Osterville Village\\, Main St. & Wianno Ave.\\, Osterville MA 02655\\, US",
           "supports": "In Osterville Village at Main St. & Wianno Ave."
+        },
+        {
+          "quote": "2026 Nightingale Christmas Stroll & Open House FRIDAY, DECEMBER 11 • 4–8 PM",
+          "supports": "Osterville stroll date and hours"
+        },
+        {
+          "quote": "4–7 PM Visit with Santa Claus … 5:30 PM Golf Cart Parade Along Main Street … 6 PM Ecumenical Service In front of Osterville Baptist Church",
+          "supports": "Friday schedule highlights"
+        },
+        {
+          "quote": "Holiday Weekend in Osterville DECEMBER 12–13 • 2026 … 11–11:30 AM Osterville Christmas Stroll Dog Parade Calvin C. Gould Library Green",
+          "supports": "weekend events Dec 12–13; dog parade"
         }
       ]
     },
@@ -769,7 +781,7 @@
       "url": "https://jfkhyannismuseum.org/",
       "publisher": "JFK Hyannis Museum",
       "title": "JFK Hyannis Museum (holiday hours and Spectacle of Trees)",
-      "checked": "2026-11-27",
+      "checked": "2026-12-08",
       "via": "live page",
       "archived": "https://web.archive.org/web/20261108203507/https://jfkhyannismuseum.org/",
       "excerpts": [
@@ -782,8 +794,8 @@
           "supports": "Spectacle of Trees Nov 27-28 10 AM-6 PM; Sun, Nov 29 noon-6 PM"
         },
         {
-          "quote": "Open December 3, 4, 5 & 6 and then 10, 11, 12 from 10 AM to 6 PM – including Spectacle of Trees.",
-          "supports": "Dec 3-6 and 10-12, 10 AM-6 PM"
+          "quote": "Open December 10, 11, 12 from 10 AM to 6 PM – including Spectacle of Trees which runs through 12/12/26.",
+          "supports": "remaining Spectacle of Trees days and hours"
         }
       ]
     },
