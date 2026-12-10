@@ -1,0 +1,489 @@
+{
+ "slug": "cape-cod-weather-by-month",
+ "article_updated": "2026-12-10",
+ "saved": "2026-12-10",
+ "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00094720&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-TAVG-NORMAL,MLY-PRCP-NORMAL,MLY-PRCP-AVGNDS-GE010HI,MLY-TMIN-AVGNDS-LSTH032&includeStationName=true",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "U.S. Climate Normals 1991–2020, monthly: Hyannis Barnstable Muni AP (USW00094720)",
+   "checked": "2026-12-10",
+   "via": "live page (NCEI API, via browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "{\"DATE\":\"01\",\"MLY-TAVG-NORMAL\":\"    32.0\",\"MLY-TMIN-NORMAL\":\"    24.1\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.90\",\"MLY-TMAX-NORMAL\":\"    39.9\",\"MLY-TMIN-AVGNDS-LSTH032\":\"    24.7\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     6.7\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "January 1991-2020 normals at Hyannis airport: high 39.9 F, low 24.1 F, precipitation 3.90 in, 6.7 days >= 0.10 in, 24.7 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"02\",\"MLY-TAVG-NORMAL\":\"    32.9\",\"MLY-TMIN-NORMAL\":\"    24.8\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.17\",\"MLY-TMAX-NORMAL\":\"    41.0\",\"MLY-TMIN-AVGNDS-LSTH032\":\"    23.1\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     6.4\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "February 1991-2020 normals at Hyannis airport: high 41.0 F, low 24.8 F, precipitation 3.17 in, 6.4 days >= 0.10 in, 23.1 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"03\",\"MLY-TAVG-NORMAL\":\"    38.1\",\"MLY-TMIN-NORMAL\":\"    30.3\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    4.25\",\"MLY-TMAX-NORMAL\":\"    45.9\",\"MLY-TMIN-AVGNDS-LSTH032\":\"    19.2\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     7.2\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "March 1991-2020 normals at Hyannis airport: high 45.9 F, low 30.3 F, precipitation 4.25 in, 7.2 days >= 0.10 in, 19.2 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"04\",\"MLY-TAVG-NORMAL\":\"    46.9\",\"MLY-TMIN-NORMAL\":\"    38.5\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.90\",\"MLY-TMAX-NORMAL\":\"    55.2\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     7.4\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     7.4\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "April 1991-2020 normals at Hyannis airport: high 55.2 F, low 38.5 F, precipitation 3.90 in, 7.4 days >= 0.10 in, 7.4 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"05\",\"MLY-TAVG-NORMAL\":\"    56.5\",\"MLY-TMIN-NORMAL\":\"    48.0\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.42\",\"MLY-TMAX-NORMAL\":\"    65.0\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     0.5\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     6.9\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "May 1991-2020 normals at Hyannis airport: high 65.0 F, low 48.0 F, precipitation 3.42 in, 6.9 days >= 0.10 in, 0.5 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"06\",\"MLY-TAVG-NORMAL\":\"    65.7\",\"MLY-TMIN-NORMAL\":\"    57.5\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.14\",\"MLY-TMAX-NORMAL\":\"    73.9\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     0.0\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     5.6\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "June 1991-2020 normals at Hyannis airport: high 73.9 F, low 57.5 F, precipitation 3.14 in, 5.6 days >= 0.10 in, 0.0 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"07\",\"MLY-TAVG-NORMAL\":\"    72.8\",\"MLY-TMIN-NORMAL\":\"    64.8\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    2.68\",\"MLY-TMAX-NORMAL\":\"    80.8\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     0.0\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     4.8\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "July 1991-2020 normals at Hyannis airport: high 80.8 F, low 64.8 F, precipitation 2.68 in, 4.8 days >= 0.10 in, 0.0 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"08\",\"MLY-TAVG-NORMAL\":\"    71.6\",\"MLY-TMIN-NORMAL\":\"    63.4\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.25\",\"MLY-TMAX-NORMAL\":\"    79.7\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     0.0\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     5.5\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "August 1991-2020 normals at Hyannis airport: high 79.7 F, low 63.4 F, precipitation 3.25 in, 5.5 days >= 0.10 in, 0.0 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"09\",\"MLY-TAVG-NORMAL\":\"    64.4\",\"MLY-TMIN-NORMAL\":\"    55.8\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.85\",\"MLY-TMAX-NORMAL\":\"    73.1\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     0.0\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     5.2\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "September 1991-2020 normals at Hyannis airport: high 73.1 F, low 55.8 F, precipitation 3.85 in, 5.2 days >= 0.10 in, 0.0 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"10\",\"MLY-TAVG-NORMAL\":\"    54.5\",\"MLY-TMIN-NORMAL\":\"    45.7\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    4.33\",\"MLY-TMAX-NORMAL\":\"    63.4\",\"MLY-TMIN-AVGNDS-LSTH032\":\"     2.1\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     6.4\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "October 1991-2020 normals at Hyannis airport: high 63.4 F, low 45.7 F, precipitation 4.33 in, 6.4 days >= 0.10 in, 2.1 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"11\",\"MLY-TAVG-NORMAL\":\"    45.4\",\"MLY-TMIN-NORMAL\":\"    37.3\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    4.13\",\"MLY-TMAX-NORMAL\":\"    53.5\",\"MLY-TMIN-AVGNDS-LSTH032\":\"    10.5\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     6.7\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "November 1991-2020 normals at Hyannis airport: high 53.5 F, low 37.3 F, precipitation 4.13 in, 6.7 days >= 0.10 in, 10.5 days with min <= 32 F"
+    },
+    {
+     "quote": "{\"DATE\":\"12\",\"MLY-TAVG-NORMAL\":\"    37.2\",\"MLY-TMIN-NORMAL\":\"    29.3\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    4.68\",\"MLY-TMAX-NORMAL\":\"    45.2\",\"MLY-TMIN-AVGNDS-LSTH032\":\"    21.0\",\"MLY-PRCP-AVGNDS-GE010HI\":\"     8.0\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "December 1991-2020 normals at Hyannis airport: high 45.2 F, low 29.3 F, precipitation 4.68 in, 8.0 days >= 0.10 in, 21.0 days with min <= 32 F"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00193821&format=json&dataTypes=MLY-SNOW-NORMAL&includeStationName=true",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "U.S. Climate Normals 1991–2020, monthly snowfall: Hyannis (USC00193821)",
+   "checked": "2026-12-10",
+   "via": "live page (NCEI API, via browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "{\"DATE\":\"01\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     9.5\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "January snowfall normal at Hyannis co-op: 9.5 in"
+    },
+    {
+     "quote": "{\"DATE\":\"02\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     6.3\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "February snowfall normal at Hyannis co-op: 6.3 in"
+    },
+    {
+     "quote": "{\"DATE\":\"03\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     3.6\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "March snowfall normal at Hyannis co-op: 3.6 in"
+    },
+    {
+     "quote": "{\"DATE\":\"04\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "April snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"05\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "May snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"06\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "June snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"07\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "July snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"08\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "August snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"09\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "September snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"10\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "October snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"11\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "November snowfall normal at Hyannis co-op: 0.0 in"
+    },
+    {
+     "quote": "{\"DATE\":\"12\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     2.1\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "December snowfall normal at Hyannis co-op: 2.1 in"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00191386&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-SNOW-NORMAL&includeStationName=true",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "U.S. Climate Normals 1991–2020, monthly: Chatham (USC00191386)",
+   "checked": "2026-12-10",
+   "via": "live page (NCEI API, via browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "{\"DATE\":\"01\",\"MLY-TMIN-NORMAL\":\"    24.9\",\"STATION\":\"USC00191386\",\"MLY-SNOW-NORMAL\":\"     7.5\",\"MLY-TMAX-NORMAL\":\"    38.6\",\"NAME\":\"CHATHAM, MA US\"}",
+     "supports": "Chatham January: low 24.9 F, snowfall 7.5 in"
+    },
+    {
+     "quote": "{\"DATE\":\"02\",\"MLY-TMIN-NORMAL\":\"    25.0\",\"STATION\":\"USC00191386\",\"MLY-SNOW-NORMAL\":\"     9.9\",\"MLY-TMAX-NORMAL\":\"    38.9\",\"NAME\":\"CHATHAM, MA US\"}",
+     "supports": "Chatham February snowfall 9.9 in"
+    },
+    {
+     "quote": "{\"DATE\":\"07\",\"MLY-TMIN-NORMAL\":\"    63.1\",\"STATION\":\"USC00191386\",\"MLY-SNOW-NORMAL\":\"     0.0\",\"MLY-TMAX-NORMAL\":\"    75.9\",\"NAME\":\"CHATHAM, MA US\"}",
+     "supports": "Chatham July average high 75.9 F"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "1991–2020 Monthly Normals documentation",
+   "checked": "2026-12-10",
+   "via": "PDF (text extracted in browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "mly-tmax-normal Long-term averages of monthly maximum temperature",
+     "supports": "normals are long-term averages"
+    },
+    {
+     "quote": "mly-prcp-avgnds-ge010hi Monthly number of days with precipitation >= 0.10 inches",
+     "supports": "definition of wet days"
+    },
+    {
+     "quote": "mly-tmin-avgnds-lsth032 Monthly number of days with minimum temperature <= 32F",
+     "supports": "definition of freezing nights"
+    },
+    {
+     "quote": "mly-snow-normal Long-term averages of monthly snowfall total",
+     "supports": "snowfall normal definition"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "url": "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "Coastal Water Temperature Guide: All Coastal Regions table",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Monthly Average Temperature (°F) for Northern Atlantic Coast",
+     "supports": "table values are monthly averages in deg F, columns JAN-DEC"
+    },
+    {
+     "quote": "Woods Hole, MA 36.8 34.7 38.1 45.5 54.8 64.0 71.2 72.6 69.4 61.7 51.7 42.9",
+     "supports": "Woods Hole, MA monthly averages Jan-Dec"
+    },
+    {
+     "quote": "NANTUCKET SOUND 75.2 (08/21/2026 17:00 UTC) 38.3 36.4 39.4 46.5 54.4 64.0 73.0 74.6 70.1 61.6 52.2 43.4",
+     "supports": "NANTUCKET SOUND monthly averages Jan-Dec"
+    },
+    {
+     "quote": "Chatham, Lydia Cove, MA 39.8 38.5 42.0 49.1 56.5 63.3 68.7 68.8 66.1 59.7 50.4 43.9",
+     "supports": "Chatham, Lydia Cove, MA monthly averages Jan-Dec"
+    },
+    {
+     "quote": "CAPE COD - 9 NM North of Provincetown, MA 44.2 41.5 41.3 43.3 49.7 57.7 63.0 64.7 64.1 58.1 52.4 47.6",
+     "supports": "CAPE COD - 9 NM North of Provincetown, MA monthly averages Jan-Dec"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "url": "https://www.ncei.noaa.gov/products/coastal-water-temperature-guide",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "Coastal Water Temperature Guide",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The NCEI Coastal Water Temperature Guide (CWTG) was decommissioned on May 5, 2025. The data are still available.",
+     "supports": "decommissioned May 5, 2025; data still available"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: January 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"07:06  ST\"",
+     "supports": "sunrise 7:06 AM on January 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"16:36  ST\"",
+     "supports": "sunset 4:36 PM on January 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-02-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: February 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:37  ST\"",
+     "supports": "sunrise 6:37 AM on February 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"17:14  ST\"",
+     "supports": "sunset 5:14 PM on February 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-03-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: March 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:53  DT\"",
+     "supports": "sunrise 6:53 AM on March 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"18:48  DT\"",
+     "supports": "sunset 6:48 PM on March 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-04-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: April 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:01  DT\"",
+     "supports": "sunrise 6:01 AM on April 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"19:22  DT\"",
+     "supports": "sunset 7:22 PM on April 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-05-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: May 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"05:22  DT\"",
+     "supports": "sunrise 5:22 AM on May 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"19:54  DT\"",
+     "supports": "sunset 7:54 PM on May 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-06-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: June 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"05:06  DT\"",
+     "supports": "sunrise 5:06 AM on June 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"20:17  DT\"",
+     "supports": "sunset 8:17 PM on June 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-07-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: July 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"05:20  DT\"",
+     "supports": "sunrise 5:20 AM on July 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"20:14  DT\"",
+     "supports": "sunset 8:14 PM on July 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-08-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: August 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"05:50  DT\"",
+     "supports": "sunrise 5:50 AM on August 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"19:41  DT\"",
+     "supports": "sunset 7:41 PM on August 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-09-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: September 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:21  DT\"",
+     "supports": "sunrise 6:21 AM on September 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"18:51  DT\"",
+     "supports": "sunset 6:51 PM on September 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-10-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: October 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:53  DT\"",
+     "supports": "sunrise 6:53 AM on October 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"18:00  DT\"",
+     "supports": "sunset 6:00 PM on October 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-11-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: November 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:30  ST\"",
+     "supports": "sunrise 6:30 AM on November 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"16:21  ST\"",
+     "supports": "sunset 4:21 PM on November 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-12-15&coords=41.65,-70.28&tz=-5&dst=true",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: December 15, 2027, Hyannis area",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"07:01  ST\"",
+     "supports": "sunrise 7:01 AM on December 15, 2027"
+    },
+    {
+     "quote": "\"phen\": \"Set\", \"time\": \"16:12  ST\"",
+     "supports": "sunset 4:12 PM on December 15, 2027"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "url": "https://www.weather.gov/safety/winter-noreaster",
+   "publisher": "NOAA National Weather Service",
+   "title": "What is a Nor'easter?",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "A Nor’easter is a storm along the East Coast of North America, so called because the winds over the coastal area are typically from the northeast.",
+     "supports": "definition"
+    },
+    {
+     "quote": "These storms may occur at any time of year but are most frequent and most violent between September and April.",
+     "supports": "nor'easter season"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "url": "https://www.nhc.noaa.gov/climo/",
+   "publisher": "NOAA National Hurricane Center",
+   "title": "Tropical Cyclone Climatology",
+   "checked": "2026-12-10",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Atlantic hurricane season runs from June 1 to November 30.",
+     "supports": "season dates"
+    },
+    {
+     "quote": "The peak of the Atlantic hurricane season is September 10, with most activity occurring between mid-August and mid-October.",
+     "supports": "peak Sept 10, most activity mid-Aug to mid-Oct"
+    }
+   ]
+  }
+ ],
+ "gaps": []
+}
