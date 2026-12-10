@@ -3,7 +3,7 @@ title: "The Best Time to Visit Cape Cod, Month by Month"
 seo_title: "Best Time to Visit Cape Cod: Weather, Water Temps & Crowds by Month"
 slug: best-time-to-visit-cape-cod
 kicker: "Planning"
-description: "When to visit Cape Cod, month by month: NOAA air and water temperatures, Seashore visitor counts, lifeguard and ferry seasons, and 2027 event dates."
+description: "Cape Cod weather by month: NOAA average highs and lows, water temperatures and Seashore crowds for all 12 months, plus 2027 event dates."
 date: 2026-11-20
 updated: 2026-11-20
 author: versel-johnson

@@ -44,6 +44,17 @@
 [functions."trigger-bridges"]
   schedule = "47 10-23,0-3 * * *"
 
+# Conditions (tides, sunrise/sunset, weather): GitHub ran the 4-a-day cron about once a
+# day in Dec 2026. Dispatch at 12:52, 3:52, 6:52 and 9:52 AM ET, offset from the
+# workflow's own :07 cron. No-ops if GH_DISPATCH_TOKEN isn't set.
+[functions."trigger-conditions"]
+  schedule = "52 5,8,11,14 * * *"
+
+# Events: GitHub ran the 3-a-day cron 1–2 times a day. Dispatch at 4:26 AM, 10:26 AM
+# and 4:26 PM ET. No-ops if GH_DISPATCH_TOKEN isn't set.
+[functions."trigger-events"]
+  schedule = "26 9,15,21 * * *"
+
 # Long-cache for the heavy assets, short-cache for HTML + JSON so updates appear fast.
 [[headers]]
   for = "/data/*.json"

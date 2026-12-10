@@ -3,7 +3,7 @@ title: "Cape Cod in November 2026: What's Open, What's On and What to Expect"
 seo_title: "Cape Cod in November 2026: Weather, What's Open & Events"
 slug: cape-cod-in-november
 kicker: "Seasons"
-description: "Cape Cod in November 2026: NOAA weather normals, sunset times, which beaches, ferries and buses still run, plus confirmed events, markets and Thanksgiving."
+description: "Cape Cod weather in November: average high 53.5°F, low 37.3°F (NOAA normals, Hyannis), plus what's still open, ferry and bus schedules, and 2026 events."
 date: 2026-11-10
 updated: 2026-11-20
 author: versel-johnson
