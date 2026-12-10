@@ -711,6 +711,24 @@
       "published": "2026-12-10",
       "auto": false,
       "brief": "Weather reference for all 12 months: NOAA 1991-2020 normals (Hyannis airport; snow from the Hyannis co-op; Chatham for the Outer Cape), NCEI coastal water temperature averages, USNO sunrise/sunset on the 15th, NWS nor'easters and NHC hurricane season. Written by hand Dec 10, 2026 for 'cape cod weather in [month]' searches (about 2,700 impressions in 28 days at positions 7-11, 0 clicks)."
+    },
+    {
+      "id": "ice-skating",
+      "slug": "ice-skating-cape-cod",
+      "title": "Ice Skating on Cape Cod: Public Skate Times, Prices and Rinks",
+      "cluster": "seasons",
+      "keywords": [
+        "ice skating cape cod",
+        "public skating cape cod",
+        "cape cod ice rink",
+        "hyannis public skating"
+      ],
+      "priority": 25,
+      "status": "published",
+      "published": "2026-12-10",
+      "auto": false,
+      "annual": true,
+      "brief": "Hand-written Dec 10, 2026. Five rinks (Gallo Bourne, Falmouth, HYCC Hyannis, Tony Kent South Dennis, Charles Moore Orleans) from each rink's own page; pond ice safety from Mass. DCR. Brewster outdoor rink and Pelham House rink could not be confirmed on official sites, so left out. Refresh prices/times each November."
     }
   ]
 }
