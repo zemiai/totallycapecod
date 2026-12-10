@@ -3,7 +3,7 @@ title: "Ice Skating on Cape Cod: Public Skate Times, Prices and Rinks"
 seo_title: "Ice Skating on Cape Cod 2026–27: Public Skate Times & Prices"
 slug: ice-skating-cape-cod
 kicker: "Winter"
-description: "Where to go public skating on Cape Cod this winter: five indoor rinks from Bourne to Orleans, with session times, admission, skate rentals and pond ice safety."
+description: "Where to go public skating on Cape Cod this winter: five rinks from Bourne to Orleans, with session times, admission, skate rentals and pond ice safety."
 date: 2026-12-10
 updated: 2026-12-10
 author: versel-johnson
