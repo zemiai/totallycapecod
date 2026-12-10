@@ -729,6 +729,23 @@
       "auto": false,
       "annual": true,
       "brief": "Hand-written Dec 10, 2026. Five rinks (Gallo Bourne, Falmouth, HYCC Hyannis, Tony Kent South Dennis, Charles Moore Orleans) from each rink's own page; pond ice safety from Mass. DCR. Brewster outdoor rink and Pelham House rink could not be confirmed on official sites, so left out. Refresh prices/times each November."
+    },
+    {
+      "id": "cold-stunned-sea-turtles",
+      "slug": "cold-stunned-sea-turtles-cape-cod",
+      "title": "Cold-Stunned Sea Turtles on Cape Cod: Why They Strand and What to Do",
+      "cluster": "wildlife",
+      "keywords": [
+        "cold stunned sea turtles cape cod",
+        "sea turtles cape cod",
+        "wellfleet bay sea turtle hotline"
+      ],
+      "priority": 27,
+      "status": "published",
+      "published": "2026-12-10",
+      "auto": false,
+      "annual": true,
+      "brief": "Hand-written Dec 10, 2026 from Mass Audubon Wellfleet Bay pages and the New England Aquarium FAQ. Refresh each November with the prior season's totals (Mass Audubon posts a season review in December). Mass Audubon's by-year PDF is image-only."
     }
   ]
 }

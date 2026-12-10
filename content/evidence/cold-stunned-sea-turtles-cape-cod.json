@@ -1,0 +1,118 @@
+{
+ "slug": "cold-stunned-sea-turtles-cape-cod",
+ "article_updated": "2026-12-10",
+ "saved": "2026-12-10",
+ "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.massaudubon.org/places-to-explore/wildlife-sanctuaries/wellfleet-bay/projects/sea-turtles",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Protecting Sea Turtles on Cape Cod",
+   "checked": "2026-12-10",
+   "via": "live page (browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "each summer hundreds of these turtles make their way into Massachusetts waters and the Gulf of Maine, which includes Cape Cod Bay.",
+     "supports": "hundreds each summer"
+    },
+    {
+     "quote": "many sea turtles swim north to feed in our nutrient-rich waters, making good use of the plentiful crabs, jellyfish, and algae.",
+     "supports": "feeding"
+    },
+    {
+     "quote": "The four species of sea turtles in waters around Cape Cod are Kemp's ridley, Loggerhead, Green, and Leatherback. All four are listed as either \"Threatened\" or \"Endangered\" under both the U.S. Endangered Species Act and the Massachusetts Endangered Species Act.",
+     "supports": "species and status"
+    },
+    {
+     "quote": "Sea turtles are reptiles, and their internal body temperature is mostly regulated by the temperature of the water around them.",
+     "supports": "body temperature"
+    },
+    {
+     "quote": "Some of these immature sea turtles become “trapped” by the hooked shape of Cape Cod, and others just don’t move south quickly enough.",
+     "supports": "why they strand"
+    },
+    {
+     "quote": "As the water continues to cool, turtles become lethargic and hypothermic, in a condition called “cold-stunned,” and they are unable to swim or eat. Onshore winds wash them onto beaches, mostly along the shore of Cape Cod Bay.",
+     "supports": "cold-stunned, onshore winds"
+    },
+    {
+     "quote": "Cold-stunned sea turtle strandings mainly take place from November to mid-January, beginning when the ocean temperatures fall below 55° F. Most of them are juvenile Kemp’s ridleys, the smallest and rarest of the sea turtles, although Greens and Loggerheads also strand.",
+     "supports": "season and species"
+    },
+    {
+     "quote": "Since 1979, Wellfleet Bay staff and an annual corps of over 200 trained volunteers have patrolled the beaches of Cape Cod, especially at high tide. Day and night,",
+     "supports": "patrols"
+    },
+    {
+     "quote": "Sea turtle staff members will collect the turtle and bring it to Wellfleet Bay Wildlife Sanctuary where it will be processed and its body temperature will stabilize.",
+     "supports": "processing"
+    },
+    {
+     "quote": "transported by our volunteers to the New England Aquarium in Quincy or the National Marine Life Center in Buzzards Bay for rehabilitation. ... most will eventually be released back into the wild.",
+     "supports": "rehab and release"
+    },
+    {
+     "quote": "To donate supplies, please call 508-349-2615 or email us.",
+     "supports": "donations"
+    },
+    {
+     "quote": "Do not assume a turtle is dead and do not put it back in the water—turtles that appear lifeless are often still alive. Please note that it's illegal under both state and federal law to harass sea turtles or transport them without a permit.",
+     "supports": "not dead; illegal to harass/transport"
+    },
+    {
+     "quote": "Do not put it back in the water. Carefully move the turtle above the high tide line. Never grab or hold the turtle by the head or flippers. Cover it completely with seaweed or wrack—never cover it with sand. Mark it with an obvious piece of debris like buoys, or driftwood, or draw a big arrow in the sand. Call the Wellfleet Bay hotline at 508-349-2615, Option 2, to receive further instructions.",
+     "supports": "five steps"
+    },
+    {
+     "quote": "For boaters, if you see a sea turtle during the summer, please report it to the New England Aquarium's website and hotline for boaters, seaturtlesightings.org.",
+     "supports": "summer sightings"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "url": "https://www.massaudubon.org/places-to-explore/wildlife-sanctuaries/wellfleet-bay/news/cold-stunned-sea-turtles-the-2025-rescue-season-in-review",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Cold-Stunned Sea Turtles: The 2025 Rescue Season in Review (December 18, 2025)",
+   "checked": "2026-12-10",
+   "via": "live page (browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "As of December 18, rescuers have recovered 667 cold-stunned sea turtles from Cape Cod Bay beaches. The majority—573 Kemp’s ridleys, the most endangered sea turtle species in the world",
+     "supports": "2025 total and Kemp's"
+    },
+    {
+     "quote": "Mass Audubon’s dedicated staff and volunteers also located 67 green sea turtles and 27 loggerheads, each one representing a critical rescue effort. On November 29, the season reached its peak, with 73 turtles rescued in a single day.",
+     "supports": "greens, loggerheads, peak day"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "url": "https://www.neaq.org/cold-stunned-sea-turtle-frequently-asked-questions/",
+   "publisher": "New England Aquarium",
+   "title": "Cold-Stunned Sea Turtle Frequently Asked Questions",
+   "checked": "2026-12-10",
+   "via": "live page (browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Mass Audubon staff and volunteers patrol Cape Cod beaches during turtle stranding season, which typically lasts from late October into December, with the peak beginning in mid-November.",
+     "supports": "NEAQ season"
+    },
+    {
+     "quote": "Over the first few days, the turtles are slowly warmed up to normal temperature around 75 °F.",
+     "supports": "warming"
+    },
+    {
+     "quote": "Do not attempt to warm them yourself, as warming too quickly could shock them.",
+     "supports": "don't warm"
+    }
+   ]
+  }
+ ],
+ "gaps": []
+}
