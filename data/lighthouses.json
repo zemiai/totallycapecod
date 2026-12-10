@@ -133,13 +133,13 @@
       "is_free": false,
       "duration_min": 2,
       "audio_url": null,
-      "script": "Monomoy Point Light stands on South Monomoy Island, in Monomoy National Wildlife Refuge. The refuge says its offshore islands are reached only by boat, and that it does not run a public boat service. The light station was first built in 1823. The current tower was first lit in 1849, and the Coast Guard's history office says it was one of the first cast-iron lighthouses in America; it was painted red in 1882. The light was deactivated in 1923. The station, with its lighthouse, keeper's house and small oil house, is listed on the National Register of Historic Places, and the U.S. Fish and Wildlife Service manages it with a nonprofit partner. The refuge was established in 1944 to provide habitat for migratory birds. The Fish and Wildlife Service says South Monomoy has the largest gray seal haul-out site on the U.S. Atlantic coast, that 30,000 to 50,000 seals rely on the refuge's lands and waters, and that the refuge supports the largest nesting colony of common terns on the Atlantic seaboard.",
+      "script": "Monomoy Point Light stands on South Monomoy Island, in Monomoy National Wildlife Refuge. The refuge says its offshore islands are reached only by boat, and that it does not run a public boat service. The light station was first built in 1823. The current tower was first lit in 1849, and the Coast Guard's history office says it was one of the first cast-iron lighthouses in America; it was painted red in 1882. The light was deactivated in 1923. The station, with its lighthouse, keeper's house and small oil house, is listed on the National Register of Historic Places, and the U.S. Fish and Wildlife Service manages it with a nonprofit partner. The refuge was established in 1944 to provide habitat for migratory birds. The Fish and Wildlife Service says South Monomoy has the largest gray seal haul-out site on the U.S. Atlantic coast, and that the refuge supports the largest nesting colony of common terns on the Atlantic seaboard.",
       "sources": [
         "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1963369/monomoy-light/",
-        "https://www.fws.gov/refuge/monomoy/about-us",
-        "https://www.fws.gov/refuge/monomoy/visit-us"
+        "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/about-us",
+        "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/hiking"
       ],
-      "source_checked": "2026-11-08"
+      "source_checked": "2026-12-10"
     },
     {
       "slug": "stage-harbor-light",

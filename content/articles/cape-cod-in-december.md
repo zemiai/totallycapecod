@@ -5,7 +5,7 @@ slug: cape-cod-in-december
 kicker: "Seasons"
 description: "Cape Cod weather in December: average high 45.2°F, low 29.3°F (NOAA normals, Hyannis), plus 4 PM sunsets, what's open and confirmed holiday events."
 date: 2026-11-17
-updated: 2026-12-08
+updated: 2026-12-10
 author: versel-johnson
 cluster: seasons
 keywords:
@@ -158,10 +158,10 @@ sources:
     url: "https://www.ccmoa.org/wrap-it-up"
     accessed: 2026-11-17
   - id: 27
-    title: "Small Wonders 2026"
+    title: "Exhibitions (Small Wonders, Nov 18 – Dec 19)"
     publisher: "Cultural Center of Cape Cod"
-    url: "https://www.cultural-center.org/small-wonders"
-    accessed: 2026-11-17
+    url: "https://www.cultural-center.org/exhibitions"
+    accessed: 2026-12-10
   - id: 28
     title: "Provincetown Art Association and Museum (home page)"
     publisher: "Provincetown Art Association and Museum"
@@ -332,7 +332,7 @@ Our [winter whales and seals guide](/guides/whales-and-seals-cape-cod-winter/) c
 - **JFK Hyannis Museum:** open December 10–12 from 10 AM to 6 PM, December 17–19 and 21–23 from 10 AM to 4 PM, and December 28–30 from 10 AM to 4 PM; closed December 24, 25, 26 and 31 [24].
 - **Cahoon Museum of American Art, Cotuit:** open Wednesday through Sunday, 10 AM to 4 PM, until its season ends on December 20, 2026 [25]. Adult admission is $12 [25].
 - **Cape Cod Museum of Art, Dennis:** open year-round, Tuesday through Saturday 10 AM to 4 PM and Sunday noon to 4 PM [26]. Its *Wrap It Up!* show of small works runs from November 12, 2026, through January 3, 2027, free of admission [26].
-- **Cultural Center of Cape Cod, South Yarmouth:** *Small Wonders 2026*, a juried show of art no more than 12 inches on any side, fills its Great Hall through Saturday, December 19 [27].
+- **Cultural Center of Cape Cod, South Yarmouth:** *Small Wonders*, its 2026 small works holiday exhibit, a juried show of art no more than 12 inches on any side, runs through Saturday, December 19 [27].
 - **Provincetown Art Association and Museum:** open Wednesday through Sunday, noon to 5 PM; general admission is $15, free for members and children 17 and under [28].
 - **Heritage Museums & Gardens, Sandwich:** Gardens Aglow runs 4:30 to 8:30 PM on set nights through December 27, with no dates on December 24 or 25 [22]. Full details are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 - **Orleans Farmers' Market:** from December through April it's indoors at 5 Namskaket Road, Orleans, from 10 AM to noon [20]. The market runs 50 weeks a year, taking a break the week after Thanksgiving and Christmas [20].
