@@ -693,6 +693,24 @@
       "status": "queued",
       "brief": "Current status, timeline, funding and traffic impacts only from MassDOT's Cape Cod Bridges Program pages, the U.S. Army Corps and official announcements, with dates; no speculation.",
       "min_notes": 12
+    },
+    {
+      "id": "weather-by-month",
+      "slug": "cape-cod-weather-by-month",
+      "title": "Cape Cod Weather by Month: Temperatures, Water, Rain, Snow and Daylight",
+      "cluster": "seasons",
+      "keywords": [
+        "cape cod weather by month",
+        "cape cod weather in january",
+        "cape cod weather in april",
+        "cape cod water temperature by month",
+        "does it snow on cape cod"
+      ],
+      "priority": 23,
+      "status": "published",
+      "published": "2026-12-10",
+      "auto": false,
+      "brief": "Weather reference for all 12 months: NOAA 1991-2020 normals (Hyannis airport; snow from the Hyannis co-op; Chatham for the Outer Cape), NCEI coastal water temperature averages, USNO sunrise/sunset on the 15th, NWS nor'easters and NHC hurricane season. Written by hand Dec 10, 2026 for 'cape cod weather in [month]' searches (about 2,700 impressions in 28 days at positions 7-11, 0 clicks)."
     }
   ]
 }
