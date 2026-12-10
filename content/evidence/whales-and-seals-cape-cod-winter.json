@@ -1,6 +1,6 @@
 {
   "slug": "whales-and-seals-cape-cod-winter",
-  "article_updated": "2026-11-08",
+  "article_updated": "2026-12-10",
   "saved": "2026-11-08",
   "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
   "sources": [
@@ -459,43 +459,35 @@
     },
     {
       "id": 20,
-      "url": "https://www.fws.gov/refuge/monomoy/about-us",
+      "url": "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/about-us",
       "publisher": "U.S. Fish & Wildlife Service",
-      "title": "Monomoy National Wildlife Refuge: About Us",
-      "checked": "2026-11-08",
+      "title": "About Us: Monomoy National Wildlife Refuge",
+      "checked": "2026-12-10",
       "via": "live page",
-      "archived": "https://web.archive.org/web/20261110001119/https://www.fws.gov/refuge/monomoy/about-us",
+      "archived": null,
       "excerpts": [
         {
-          "quote": "South Monomoy Island contains the largest gray seal haul-out site on the U.S. Atlantic Coast.",
+          "quote": "Gray seals: South Monomoy Island supports the largest gray seal haul-out site on the U.S. Atlantic Coast.",
           "supports": "largest gray seal haul-out on the U.S. Atlantic coast is on South Monomoy"
-        },
-        {
-          "quote": "Between 30,000-50,000 seals rely on the refuge's lands and waters.",
-          "supports": "between 30,000 and 50,000 seals rely on the refuge"
-        },
-        {
-          "quote": "a 40-acre unit attached to the mainland- the Morris Island unit, located in the town of Chatham, MA. Visitors can park at the parking lot on Wikis Way, where they can access a trail system that crosses dunes and beach.",
-          "supports": "40-acre Morris Island unit on the mainland in Chatham; Wikis Way parking lot; trails cross dunes and beach"
         }
       ]
     },
     {
       "id": 21,
-      "url": "https://www.fws.gov/refuge/monomoy/visit-us/activities/wildlife-watching",
+      "url": "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/wildlife-watching",
       "publisher": "U.S. Fish & Wildlife Service",
       "title": "Wildlife Watching at Monomoy National Wildlife Refuge",
-      "checked": "2026-11-08",
+      "checked": "2026-12-10",
       "via": "live page",
-      "archived": "https://web.archive.org/web/20261110001145/https://www.fws.gov/refuge/monomoy/visit-us/activities/wildlife-watching",
+      "archived": null,
       "excerpts": [
         {
-          "quote": "On the Morris Island trails, you can see songbirds, shorebirds, horseshoe crabs, and the occasional seal.",
-          "supports": "\"the occasional seal\" on the Morris Island trails"
+          "quote": "The Morris Island trails offer opportunities to observe migratory songbirds, shorebirds, horseshoe crabs, and occasionally seals along the coastline.",
+          "supports": "you may occasionally see seals on the Morris Island trails"
         },
         {
-          "quote": "On offshore portions of the refuge, an abundance of breeding, wintering, foraging, and resting birds can be observed year-round, as well as the largest grey seal haul-out on the U.S. East Coast.",
-          "supports": "the big haul-out is on the refuge's offshore portions"
+          "quote": "The offshore islands of North Monomoy, South Monomoy, and Minimoy provide important habitat for breeding and wintering birds and support the largest gray seal haul-out on the U.S. East Coast. Accessible only by boat,",
+          "supports": "the big haul-out is on the offshore islands, reachable only by boat"
         }
       ]
     },
@@ -627,24 +619,20 @@
     },
     {
       "id": 28,
-      "url": "https://www.fws.gov/refuge/monomoy/visit-us/rules-policies",
+      "url": "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/rules-and-policies",
       "publisher": "U.S. Fish & Wildlife Service",
-      "title": "Monomoy National Wildlife Refuge: Rules & Policies",
-      "checked": "2026-11-08",
+      "title": "Rules and Policies: Monomoy National Wildlife Refuge",
+      "checked": "2026-12-10",
       "via": "live page",
-      "archived": "https://web.archive.org/web/20261110001721/https://www.fws.gov/refuge/monomoy/visit-us/rules-policies",
+      "archived": null,
       "excerpts": [
         {
-          "quote": "Use of Drones - Launching, landing, or operating an aircraft to include unmanned aircraft (drone) from or on lands and waters administered by the U.S. Fish & Wildlife Service is prohibited",
+          "quote": "Drones: Launching, landing, or operating aircraft, including unmanned aircraft (drones), from or on lands and waters administered by the U.S. Fish and Wildlife Service is prohibited under 50 CFR 27.34.",
           "supports": "drones prohibited at Monomoy National Wildlife Refuge"
         },
         {
-          "quote": "Pets are never allowed on South Monomoy, North Monomoy, and Minimoy islands.",
-          "supports": "no pets ever on South Monomoy, North Monomoy or Minimoy"
-        },
-        {
-          "quote": "dogs are NOT permitted in the summer, from May 1st to September 15th, to protect nesting wildlife. Leashed dogs are allowed on the Morris Island trails in the off-season, which is from September 16th to April 30th.",
-          "supports": "leashed dogs on the Morris Island trails only in the off-season, September 16 to April 30"
+          "quote": "Pets: Pets are prohibited year-round on North Monomoy, South Monomoy, and Minimoy islands. On Morris Island, dogs are prohibited from May 1 through September 15 to protect nesting wildlife. Leashed dogs are permitted on designated Morris Island trails from September 16 through April 30.",
+          "supports": "pet rules for the islands and Morris Island"
         }
       ]
     },
@@ -673,16 +661,20 @@
     },
     {
       "id": 30,
-      "url": "https://www.fws.gov/refuge/monomoy/visit-us/trails",
+      "url": "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/hiking",
       "publisher": "U.S. Fish & Wildlife Service",
-      "title": "Monomoy National Wildlife Refuge: Trails",
-      "checked": "2026-11-08",
+      "title": "Hiking at Monomoy National Wildlife Refuge",
+      "checked": "2026-12-10",
       "via": "live page",
-      "archived": "https://web.archive.org/web/20261110001853/https://www.fws.gov/refuge/monomoy/visit-us/trails",
+      "archived": null,
       "excerpts": [
         {
-          "quote": "Parts of the Morris Island Trail are intertidal and may not be accessible during high tides.",
-          "supports": "parts of the trail are intertidal and may be impassable at high tide"
+          "quote": "The Morris Island trails, accessible from the refuge parking lot at 30 Wikis Way in Chatham,",
+          "supports": "Morris Island trails start at the Wikis Way parking lot in Chatham"
+        },
+        {
+          "quote": "Check the tides: Portions of the Morris Island Trail are intertidal and may be inaccessible during high tide.",
+          "supports": "parts of the trail are intertidal and may be inaccessible at high tide"
         }
       ]
     },

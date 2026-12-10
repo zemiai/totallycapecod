@@ -1,6 +1,6 @@
 {
  "slug": "cape-cod-new-years-eve-2026",
- "article_updated": "2026-11-27",
+ "article_updated": "2026-12-10",
  "saved": "2026-11-27",
  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
  "sources": [
@@ -103,10 +103,10 @@
   },
   {
    "id": 4,
-   "url": "https://www.firstnightchatham.com/",
-   "publisher": "First Night Chatham",
-   "title": "First Night Chatham",
-   "checked": "2026-11-27",
+   "url": "https://business.chathaminfo.com/events/details/first-night-chatham-2026-2027-32876",
+   "publisher": "Chatham Chamber of Commerce",
+   "title": "First Night Chatham 2026-2027 (event listing)",
+   "checked": "2026-12-10",
    "via": "live page",
    "archived": null,
    "excerpts": [
@@ -115,93 +115,59 @@
      "supports": "self-description"
     },
     {
-     "quote": "Performances and Activities will run from 12 noon until 10 PM.",
-     "supports": "noon to 10 PM"
+     "quote": "December 31st, 2026 will be First Night Chatham’s 36th New Year’s Eve celebration. Festivities start with the Town Photo at the Chatham Lighthouse at Noon, then both indoor and outdoor performances and activities, reaching a peak of noise and awe with the Noise Parade and Fireworks, and more performances until finishing at 10 PM.",
+     "supports": "36th; noon Town Photo at the lighthouse; Noise Parade, fireworks; ends 10 PM"
     },
     {
-     "quote": "December 31st, 2026 will be",
-     "supports": "2026 date (page continues: First Night Chatham’s 36th New Year’s Eve celebration)"
-    },
-    {
-     "quote": "First Night Chatham’s 36th New Year’s Eve celebration. Festivities start with the Town Photo at the Chatham Lighthouse at Noon, then both indoor and outdoor performances and activities,",
-     "supports": "36th; noon Town Photo at the lighthouse"
-    },
-    {
-     "quote": "reaching a peak of noise and awe with the Noise Parade and Fireworks, and more performances until finishing at 10 PM.",
-     "supports": "Noise Parade, fireworks, ends 10 PM"
+     "quote": "Thursday Dec 31, 2026 12:00 PM - 9:00 PM EST",
+     "supports": "the listing's time field (conflicts with the 10 PM in the description)"
     }
    ]
   },
   {
    "id": 5,
-   "url": "https://www.firstnightchatham.com/allactivities.html",
-   "publisher": "First Night Chatham",
-   "title": "All Activities – First Night Chatham 2026-27",
-   "checked": "2026-11-27",
+   "url": "https://www.chathaminfo.com/2026/08/07/chatham-first-night-tradition/",
+   "publisher": "Chatham Chamber of Commerce",
+   "title": "Chatham First Night Tradition: Complete Cape Cod Guide",
+   "checked": "2026-12-10",
    "via": "live page",
    "archived": null,
    "excerpts": [
     {
-     "quote": "All Entertainment & Activities — First Night Chatham 2026-27 (12/31/2026) Preliminary Schedule subject to change",
-     "supports": "2026-27 schedule, preliminary"
+     "quote": "First Night Chatham runs from noon to 10 p.m. every December 31.",
+     "supports": "noon to 10 PM"
     },
     {
-     "quote": "Spectacular fireworks after the Noise Parade will be presented for the whole family. New location this year: Oyster Pond.",
-     "supports": "fireworks after parade, new location Oyster Pond"
-    },
-    {
-     "quote": "Oyster Pond at 6:30 PM (Button-free)",
-     "supports": "fireworks 6:30 PM, button-free"
-    },
-    {
-     "quote": "Start at the corner of Cross and Main at 6 pm, walk to rotary, then continue on to Oyster Pond to see the fireworks!",
-     "supports": "Noise Parade route and 6 PM start"
-    },
-    {
-     "quote": "Town Hall Corner (Main & Cross Streets) at 6:00 PM (Button-free)",
-     "supports": "Noise Parade button-free"
-    },
-    {
-     "quote": "Chatham Lighthouse Grounds at Noon (Button-free)",
-     "supports": "Town Photo button-free"
-    }
-   ]
-  },
-  {
-   "id": 6,
-   "url": "https://www.firstnightchatham.com/buybuttons.html",
-   "publisher": "First Night Chatham",
-   "title": "Buy First Night Chatham Buttons",
-   "checked": "2026-11-27",
-   "via": "live page",
-   "archived": null,
-   "excerpts": [
-    {
-     "quote": "Adult buttons (age 17 and up) are $30.00 ($35 as of Dec 15) Children’s buttons (ages 3-16) are $5.00 Children 2 and under: Free",
+     "quote": "Adult buttons, for ages 17 and up, are $30 at the early bird price and $35 once regular pricing begins in the fall. Children's buttons, for ages 3 to 16, cost $5. Kids under 3 get in free.",
      "supports": "button prices"
     },
     {
-     "quote": "All outdoor activities, and some indoor activities, are button-free.",
-     "supports": "button-free activities"
-    }
-   ]
-  },
-  {
-   "id": 7,
-   "url": "https://www.firstnightchatham.com/headquarters.html",
-   "publisher": "First Night Chatham",
-   "title": "First Night Chatham Headquarters",
-   "checked": "2026-11-27",
-   "via": "live page",
-   "archived": null,
-   "excerpts": [
-    {
-     "quote": "First Night Chatham Headquarters 584 Main Street Chatham",
-     "supports": "headquarters address"
+     "quote": "One button covers every indoor venue.",
+     "supports": "one button for all indoor venues"
     },
     {
-     "quote": "Hours: Dec 26th to Dec 30th, 10am to 4pm Dec 31st: 10am until 10pm",
-     "supports": "headquarters hours"
+     "quote": "Online sales close no later than midnight on December 29. First Night Chatham Headquarters, at 584 Main Street, sells buttons in the days after Christmas and through the day of the event itself.",
+     "supports": "online cutoff; headquarters address and sales"
+    },
+    {
+     "quote": "organizers note that buttons have sold out in prior years and are likely to sell out again.",
+     "supports": "buttons have sold out"
+    },
+    {
+     "quote": "The noon Town Photo at Chatham Lighthouse The 6 p.m. Noise Parade down Main Street The 6:30 p.m. fireworks at Children's Beach Food vendors and most outdoor performances",
+     "supports": "button-free: Town Photo, Noise Parade, fireworks, most outdoor performances"
+    },
+    {
+     "quote": "At 6 p.m., the Noise Parade forms at the corner of Cross Street and Main Street.",
+     "supports": "Noise Parade start"
+    },
+    {
+     "quote": "The parade ends at Children's Beach, where fireworks begin around 6:30 p.m.",
+     "supports": "fireworks about 6:30 PM; chamber places them at Children's Beach"
+    },
+    {
+     "quote": "First Night Chatham opens at noon with a free town-wide gathering in front of Chatham Lighthouse. No button is required.",
+     "supports": "Town Photo free"
     }
    ]
   },

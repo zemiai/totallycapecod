@@ -5,7 +5,7 @@ slug: whales-and-seals-cape-cod-winter
 kicker: "Winter wildlife"
 description: "When right whales visit Cape Cod Bay, where to see seals, the 500-yard whale law, seal distances, and who to call about stranded seals or sea turtles."
 date: 2026-10-26
-updated: 2026-11-08
+updated: 2026-12-10
 author: versel-johnson
 cluster: wildlife
 hero_photo: nps-atlantic-surf-misty-morning
@@ -23,7 +23,7 @@ faq:
   - q: "How close can you get to a right whale?"
     a: "Federal regulations prohibit approaching or remaining within 500 yards (1,500 feet) of a right whale, whether by boat, by aircraft including drones, or on a surfboard, kayak or jet ski [6], and the Center for Coastal Studies notes the limit applies to paddle-boarders and swimmers too [5]. Massachusetts regulations also bar any vessel in state waters, or registered in Massachusetts, from entering the 500-yard zone around a surfacing right whale [15]. You can still watch from the beach: right whales often feed very close to shore [5]."
   - q: "Where can you see seals on Cape Cod?"
-    a: "Monomoy National Wildlife Refuge off Chatham: South Monomoy Island contains the largest gray seal haul-out site on the U.S. Atlantic coast [20]. On the refuge's mainland trails at Morris Island in Chatham [20], the refuge says you may see \"the occasional seal\" [21]."
+    a: "Monomoy National Wildlife Refuge off Chatham: South Monomoy Island supports the largest gray seal haul-out site on the U.S. Atlantic coast [20]. On the refuge's mainland trails at Morris Island in Chatham [30], the refuge says you may occasionally see seals [21]."
   - q: "How far should you stay from seals?"
     a: "NOAA's viewing guideline is at least 150 feet (50 yards), and to limit your viewing to 30 minutes or less [13][23]. Federal law prohibits harming or harassing them, and feeding them is against the law [13]. Touching or trying to touch a seal violates the Marine Mammal Protection Act [22]."
   - q: "Who do I call about a stranded seal or whale on Cape Cod?"
@@ -127,15 +127,15 @@ sources:
     url: "https://media.fisheries.noaa.gov/dam-migration/144_f2018_hoodedseal.pdf"
     accessed: 2026-11-08
   - id: 20
-    title: "Monomoy National Wildlife Refuge: About Us"
+    title: "About Us: Monomoy National Wildlife Refuge"
     publisher: "U.S. Fish & Wildlife Service"
-    url: "https://www.fws.gov/refuge/monomoy/about-us"
-    accessed: 2026-11-08
+    url: "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/about-us"
+    accessed: 2026-12-10
   - id: 21
     title: "Wildlife Watching at Monomoy National Wildlife Refuge"
     publisher: "U.S. Fish & Wildlife Service"
-    url: "https://www.fws.gov/refuge/monomoy/visit-us/activities/wildlife-watching"
-    accessed: 2026-11-08
+    url: "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/wildlife-watching"
+    accessed: 2026-12-10
   - id: 22
     title: "Share the Shore with Seals in New England/Mid-Atlantic"
     publisher: "NOAA Fisheries, Greater Atlantic Regional Fisheries Office"
@@ -167,20 +167,20 @@ sources:
     url: "https://www.nps.gov/caco/learn/management/compendium.htm"
     accessed: 2026-11-08
   - id: 28
-    title: "Monomoy National Wildlife Refuge: Rules & Policies"
+    title: "Rules and Policies: Monomoy National Wildlife Refuge"
     publisher: "U.S. Fish & Wildlife Service"
-    url: "https://www.fws.gov/refuge/monomoy/visit-us/rules-policies"
-    accessed: 2026-11-08
+    url: "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/rules-and-policies"
+    accessed: 2026-12-10
   - id: 29
     title: "Commercial Trap Gear Fishery to Open and Small Vessel Speed Limit Lifted Effective Wednesday, May 14th (advisory, May 13, 2025)"
     publisher: "Massachusetts Division of Marine Fisheries"
     url: "https://www.mass.gov/doc/51325-fixed-gear-seasonal-closures-to-open-and-small-vessel-speed-limit-lifted-effective-wednesday-may-14th/download"
     accessed: 2026-11-08
   - id: 30
-    title: "Monomoy National Wildlife Refuge: Trails"
+    title: "Hiking at Monomoy National Wildlife Refuge"
     publisher: "U.S. Fish & Wildlife Service"
-    url: "https://www.fws.gov/refuge/monomoy/visit-us/trails"
-    accessed: 2026-11-08
+    url: "https://www.fws.gov/locations/monomoy-national-wildlife-refuge/hiking"
+    accessed: 2026-12-10
   - id: 31
     title: "Protecting Sea Turtles on Cape Cod"
     publisher: "Mass Audubon, Wellfleet Bay Wildlife Sanctuary"
@@ -254,11 +254,11 @@ Gray seals live on Cape Cod year-round: NOAA wrote in 2019 that the gray seals n
 
 ## Where to see seals: Monomoy and Chatham
 
-**Monomoy National Wildlife Refuge.** South Monomoy Island contains the largest gray seal haul-out site on the U.S. Atlantic coast, and between 30,000 and 50,000 seals rely on the refuge's lands and waters, according to the U.S. Fish & Wildlife Service [20]. That big haul-out is on the refuge's offshore islands [21].
+**Monomoy National Wildlife Refuge.** South Monomoy Island supports the largest gray seal haul-out site on the U.S. Atlantic coast, according to the U.S. Fish & Wildlife Service [20]. That big haul-out is on the refuge's offshore islands, which can be reached only by boat [21].
 
-**From the mainland.** The refuge's 40-acre Morris Island unit, attached to the mainland in Chatham, has a parking lot on Wikis Way and a trail system that crosses dunes and beach [20]. On the Morris Island trails, the refuge says, you may see "the occasional seal" [21]. Parts of the Morris Island Trail are intertidal and may not be accessible at high tide [30].
+**From the mainland.** The refuge's Morris Island trails start from its parking lot at 30 Wikis Way in Chatham [30]. On those trails, the refuge says, you may occasionally see seals [21]. Parts of the Morris Island Trail are intertidal and may be inaccessible at high tide [30].
 
-**Bringing a dog?** Pets are never allowed on South Monomoy, North Monomoy or Minimoy islands, and leashed dogs are allowed on the Morris Island trails only in the off-season, September 16 to April 30 [28]. Wherever seals are around, keep your dog leashed: seals have large canine teeth, will bite if they feel threatened, and can transmit diseases to pets [22].
+**Bringing a dog?** Pets are prohibited year-round on South Monomoy, North Monomoy and Minimoy islands, and leashed dogs are allowed on designated Morris Island trails only from September 16 to April 30 [28]. Wherever seals are around, keep your dog leashed: seals have large canine teeth, will bite if they feel threatened, and can transmit diseases to pets [22].
 
 ## How close you can get to seals
 

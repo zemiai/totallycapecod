@@ -5,7 +5,7 @@ slug: cape-cod-in-november
 kicker: "Seasons"
 description: "Cape Cod weather in November: average high 53.5°F, low 37.3°F (NOAA normals, Hyannis), plus what's still open, ferry and bus schedules, and 2026 events."
 date: 2026-11-10
-updated: 2026-11-20
+updated: 2026-12-10
 author: versel-johnson
 cluster: seasons
 keywords:
@@ -194,9 +194,9 @@ sources:
     url: "https://capesymphony.org/orchestra/2026-27-season/music-from-west-side-story-and-the-americas"
     accessed: 2026-11-10
   - id: 34
-    title: "A Taste of Jazz"
+    title: "A Taste of Jazz (archived copy, Nov 13, 2026)"
     publisher: "Cape Symphony"
-    url: "https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz"
+    url: "https://web.archive.org/web/20261113120037/https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz"
     accessed: 2026-11-10
   - id: 35
     title: "Holly Berry Bazaar"
@@ -214,9 +214,9 @@ sources:
     url: "https://www.massaudubon.org/whc"
     accessed: 2026-11-10
   - id: 38
-    title: "In the Whale"
+    title: "In the Whale (archived copy, Nov 13, 2026)"
     publisher: "Cape Cod Museum of Natural History"
-    url: "https://ccmnh.org/events/in-the-whale-55503"
+    url: "https://web.archive.org/web/20261113120239/https://ccmnh.org/events/in-the-whale-55503"
     accessed: 2026-11-10
   - id: 39
     title: "Events and Lectures"
@@ -269,9 +269,9 @@ sources:
     url: "https://www.adifferentdrummercraft.com"
     accessed: 2026-11-10
   - id: 49
-    title: "Small Wonders 2026"
+    title: "Small Wonders 2026 (archived copy, Nov 13, 2026)"
     publisher: "Cultural Center of Cape Cod"
-    url: "https://www.cultural-center.org/small-wonders"
+    url: "https://web.archive.org/web/20261113121019/https://www.cultural-center.org/small-wonders"
     accessed: 2026-11-10
   - id: 50
     title: "Gardens Aglow FAQ"

@@ -1,6 +1,6 @@
 {
   "slug": "cape-cod-in-december",
-  "article_updated": "2026-12-08",
+  "article_updated": "2026-12-10",
   "saved": "2026-11-17",
   "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
   "sources": [
@@ -556,24 +556,24 @@
     },
     {
       "id": 27,
-      "url": "https://www.cultural-center.org/small-wonders",
+      "url": "https://www.cultural-center.org/exhibitions",
       "publisher": "Cultural Center of Cape Cod",
-      "title": "Small Wonders 2026",
-      "checked": "2026-11-17",
+      "title": "Exhibitions (Small Wonders, Nov 18 – Dec 19)",
+      "checked": "2026-12-10",
       "via": "live page",
       "archived": null,
       "excerpts": [
         {
-          "quote": "a juried show of art that's reasonably priced and measures no more than 12\" on any side",
-          "supports": "Description"
-        },
-        {
-          "quote": "The show will fill our Great Hall from November 18-December 19.",
+          "quote": "SMALL WONDERS​ November 18 – December 19",
           "supports": "Dates"
         },
         {
-          "quote": "Exhibit closes: Saturday, December 19",
-          "supports": "Closing day"
+          "quote": "The Cultural Center of Cape Cod announces SMALL WONDERS, its 2026 Small Works Holiday Exhibit, a juried show of art that's reasonably priced and measures no more than 12\" on any side (though the frame may extend beyond that).",
+          "supports": "Description"
+        },
+        {
+          "quote": "Visit: 307 Old Main Street, South Yarmouth",
+          "supports": "Location"
         }
       ]
     },

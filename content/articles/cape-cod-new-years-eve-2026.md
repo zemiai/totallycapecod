@@ -5,7 +5,7 @@ slug: cape-cod-new-years-eve-2026
 kicker: "Holidays 2026"
 description: "Cape Cod New Year's Eve 2026: Provincetown's drone show, First Night Chatham fireworks, Noon Year's Eve, polar plunges and First Day hikes, with sources."
 date: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-10
 author: versel-johnson
 cluster: holidays
 keywords:
@@ -20,11 +20,11 @@ faq:
   - q: "What is there to do on Cape Cod on New Year's Eve 2026?"
     a: "The two biggest public celebrations we found are First Night Chatham, its 36th New Year's Eve celebration, running from the noon Town Photo at Chatham Lighthouse until 10 PM [4], and Provincetown's First Light drone show over Provincetown Harbor at about 6 PM [1]. Several libraries hold Noon Year's Eve countdowns for kids and families [13][14][15], and the Cotuit Center for the Arts has comedy shows at 5, 7 and 9 PM [17]."
   - q: "Are there New Year's Eve fireworks on Cape Cod in 2026?"
-    a: "Yes, in Chatham. First Night Chatham's fireworks follow the Noise Parade at 6:30 PM at Oyster Pond, a new location this year, and they're button-free [5]. Provincetown's New Year's Eve show is a 300-drone display over the harbor at about 6 PM [1]."
+    a: "Yes, in Chatham. First Night Chatham's fireworks follow the 6 PM Noise Parade, beginning around 6:30 PM, and they're free to everyone [5]; check the location before you go. Provincetown's New Year's Eve show is a 300-drone display over the harbor at about 6 PM [1]."
   - q: "When is the Provincetown New Year's Eve drone show?"
     a: "Thursday, December 31, 2026, beginning at approximately 6 PM over Provincetown Harbor. The MacMillan Pier lot and the areas around it are the main public viewing area, with free parking there and throughout town [1]."
   - q: "How much are First Night Chatham buttons?"
-    a: "Adult buttons (17 and up) are $30, rising to $35 as of December 15; children's buttons (ages 3–16) are $5, and children 2 and under are free [6]. All outdoor activities and some indoor ones are button-free [6]."
+    a: "Adult buttons (17 and up) are $30 at the early-bird price and $35 at the regular price; children's buttons (ages 3–16) are $5, and kids under 3 get in free [5]. The Town Photo, the Noise Parade, the fireworks and most outdoor performances need no button [5]."
   - q: "Is there a polar plunge on Cape Cod on New Year's Day 2027?"
     a: "Yes. Provincetown's 11th annual Polar Bear Plunge is at noon on Friday, January 1, 2027, from the 14 Johnson Street parking lot, with single registration at $65 ($71.40 including the online fee) [3]. Yarmouth's Polar Plunge is at noon the same day at Bass River Beach (Smugglers Beach) in South Yarmouth, benefiting the Yarmouth Senior Center [12]."
   - q: "Are there First Day hikes on Cape Cod on January 1, 2027?"
@@ -48,25 +48,15 @@ sources:
     url: "https://runsignup.com/Race/Info/MA/Provincetown/PtownPolarPlunge"
     accessed: 2026-11-27
   - id: 4
-    title: "First Night Chatham"
-    publisher: "First Night Chatham"
-    url: "https://www.firstnightchatham.com/"
-    accessed: 2026-11-27
+    title: "First Night Chatham 2026-2027 (event listing)"
+    publisher: "Chatham Chamber of Commerce"
+    url: "https://business.chathaminfo.com/events/details/first-night-chatham-2026-2027-32876"
+    accessed: 2026-12-10
   - id: 5
-    title: "All Activities – First Night Chatham 2026-27"
-    publisher: "First Night Chatham"
-    url: "https://www.firstnightchatham.com/allactivities.html"
-    accessed: 2026-11-27
-  - id: 6
-    title: "Buy First Night Chatham Buttons"
-    publisher: "First Night Chatham"
-    url: "https://www.firstnightchatham.com/buybuttons.html"
-    accessed: 2026-11-27
-  - id: 7
-    title: "First Night Chatham Headquarters"
-    publisher: "First Night Chatham"
-    url: "https://www.firstnightchatham.com/headquarters.html"
-    accessed: 2026-11-27
+    title: "Chatham First Night Tradition: Complete Cape Cod Guide"
+    publisher: "Chatham Chamber of Commerce"
+    url: "https://www.chathaminfo.com/2026/08/07/chatham-first-night-tradition/"
+    accessed: 2026-12-10
   - id: 8
     title: "First Day Hike - Barclay's Pond Trail"
     publisher: "Chatham Conservation Foundation"
@@ -186,7 +176,7 @@ New Year's Eve 2026 falls on a Thursday and New Year's Day 2027 on a Friday, whi
 | When | Town | Event |
 |---|---|---|
 | Thu, Dec 31, noon–10 PM | Chatham | First Night Chatham [4] |
-| Thu, Dec 31, 6:30 PM | Chatham | First Night fireworks at Oyster Pond [5] |
+| Thu, Dec 31, about 6:30 PM | Chatham | First Night fireworks [5] |
 | Thu, Dec 31, about 6 PM | Provincetown | First Light drone show over the harbor [1] |
 | Thu, Dec 31, 11 AM–12:30 PM | Mashpee, South Yarmouth, Centerville | Noon Year's Eve at the library [13][14][15] |
 | Thu, Dec 31, 5, 7 and 9 PM | Cotuit | Scamps New Year's Eve comedy [17] |
@@ -198,17 +188,15 @@ New Year's Eve 2026 falls on a Thursday and New Year's Day 2027 on a Friday, whi
 
 ## First Night Chatham (Thursday, December 31)
 
-First Night Chatham bills itself as a full day and evening of music, performance and celebration throughout town, with performances and activities from noon until 10 PM [4]. December 31, 2026, will be its 36th New Year's Eve celebration: festivities start with the Town Photo at the Chatham Lighthouse at noon, followed by indoor and outdoor performances, the Noise Parade and fireworks, and more performances until 10 PM [4].
+First Night Chatham bills itself as a full day and evening of music, performance and celebration throughout town, with performances and activities from noon until 10 PM [4]. December 31, 2026, will be its 36th New Year's Eve celebration: festivities start with the Town Photo at the Chatham Lighthouse at noon, followed by indoor and outdoor performances, the Noise Parade and fireworks, and more performances until 10 PM [4]. The same listing's time field reads 12:00 to 9:00 PM, so we've gone with the 10 PM finish its description gives, which the chamber's First Night guide also states [4][5].
 
-- **Town Photo, noon:** on the Chatham Lighthouse grounds, button-free [5].
-- **Noise Parade, 6 PM:** it starts at the corner of Cross and Main, walks to the rotary and continues to Oyster Pond for the fireworks; it's button-free [5].
-- **Fireworks, 6:30 PM:** after the Noise Parade, at Oyster Pond, which is a new location this year, and button-free [5].
+- **Town Photo, noon:** in front of Chatham Lighthouse, free, no button needed [5].
+- **Noise Parade, 6 PM:** it forms at the corner of Cross Street and Main Street and moves along Main Street; no button needed [5].
+- **Fireworks, about 6:30 PM:** after the Noise Parade, free to everyone [5]. The chamber's guide places them at Children's Beach [5]; check the location before you go.
 
-The organizer's activities page calls the 2026–27 lineup a preliminary schedule, subject to change [5].
+**Buttons.** Adult buttons (17 and up) are $30 at the early-bird price and $35 at the regular price; children's buttons (ages 3–16) are $5; and kids under 3 get in free [5]. One button covers every indoor venue, online sales close no later than midnight on December 29, and buttons have sold out in past years [5].
 
-**Buttons.** Adult buttons (17 and up) are $30, or $35 as of December 15; children's buttons (ages 3–16) are $5; and children 2 and under are free [6]. All outdoor activities, and some indoor activities, are button-free [6].
-
-**Headquarters.** First Night Chatham Headquarters is at 584 Main Street, open December 26–30 from 10 AM to 4 PM and on December 31 from 10 AM until 10 PM [7].
+**Headquarters.** First Night Chatham Headquarters, at 584 Main Street, sells buttons in the days after Christmas and through December 31 [5].
 
 ## Provincetown's First Light (December 31–January 3)
 
@@ -283,6 +271,6 @@ This list fills in automatically as Cape Cod venues, chambers and organizers pos
 ## Planning tips
 
 - **Holiday season first?** Strolls, Holly Folly and Gardens Aglow are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/); Heritage Museums & Gardens lists Gardens Aglow's last nights as December 26–27 [27].
-- **Buy First Night Chatham buttons before December 15** to pay $30 rather than $35 for adults [6].
+- **Buy First Night Chatham buttons early:** adult buttons are $30 at the early-bird price and $35 at the regular price, and they've sold out in past years [5].
 - **Plunging?** Provincetown requires water shoes [3], and online registration for Provincetown's plunge is through RunSignup [3].
 - **More ideas:** see [Cape Cod in December](/guides/cape-cod-in-december/), [things to do on Cape Cod in winter](/guides/things-to-do-on-cape-cod-in-winter/), [whales and seals in winter](/guides/whales-and-seals-cape-cod-winter/) and the [events calendar](/events). <!-- nocite -->

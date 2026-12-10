@@ -1,6 +1,6 @@
 {
   "slug": "cape-cod-in-november",
-  "article_updated": "2026-11-20",
+  "article_updated": "2026-12-10",
   "saved": "2026-11-10",
   "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
   "sources": [
@@ -669,11 +669,11 @@
     },
     {
       "id": 34,
-      "url": "https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz",
+      "url": "https://web.archive.org/web/20261113120037/https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz",
       "publisher": "Cape Symphony",
-      "title": "A Taste of Jazz",
+      "title": "A Taste of Jazz (archived copy, Nov 13, 2026)",
       "checked": "2026-11-10",
-      "via": "live page",
+      "via": "archived copy",
       "archived": "https://web.archive.org/web/20261113120037/https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz",
       "excerpts": [
         {
@@ -692,7 +692,8 @@
           "quote": "Advanced booking is strongly encouraged.",
           "supports": "Reservations encouraged"
         }
-      ]
+      ],
+      "note": "The organizer removed this page after the event; the archived copy saved on Nov 13, 2026 holds the text quoted here."
     },
     {
       "id": 35,
@@ -785,11 +786,11 @@
     },
     {
       "id": 38,
-      "url": "https://ccmnh.org/events/in-the-whale-55503",
+      "url": "https://web.archive.org/web/20261113120239/https://ccmnh.org/events/in-the-whale-55503",
       "publisher": "Cape Cod Museum of Natural History",
-      "title": "In the Whale",
+      "title": "In the Whale (archived copy, Nov 13, 2026)",
       "checked": "2026-11-10",
-      "via": "live page",
+      "via": "archived copy",
       "archived": "https://web.archive.org/web/20261113120239/https://ccmnh.org/events/in-the-whale-55503",
       "excerpts": [
         {
@@ -812,7 +813,8 @@
           "quote": "869 Main Street (Route 6A) Brewster, MA 02631",
           "supports": "museum is in Brewster"
         }
-      ]
+      ],
+      "note": "The organizer removed this page after the event; the archived copy saved on Nov 13, 2026 holds the text quoted here."
     },
     {
       "id": 39,
@@ -1042,11 +1044,11 @@
     },
     {
       "id": 49,
-      "url": "https://www.cultural-center.org/small-wonders",
+      "url": "https://web.archive.org/web/20261113121019/https://www.cultural-center.org/small-wonders",
       "publisher": "Cultural Center of Cape Cod",
-      "title": "Small Wonders 2026",
+      "title": "Small Wonders 2026 (archived copy, Nov 13, 2026)",
       "checked": "2026-11-10",
-      "via": "live page",
+      "via": "archived copy",
       "archived": "https://web.archive.org/web/20261113121019/https://www.cultural-center.org/small-wonders",
       "excerpts": [
         {
@@ -1065,7 +1067,8 @@
           "quote": "Visit: 307 Old Main Street, South Yarmouth",
           "supports": "Cultural Center of Cape Cod is in South Yarmouth"
         }
-      ]
+      ],
+      "note": "The Cultural Center moved this page in December; the archived copy saved on Nov 13, 2026 holds the text quoted here."
     },
     {
       "id": 50,
