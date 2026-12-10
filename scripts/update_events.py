@@ -61,11 +61,32 @@ TOWN_COORDS = {
     "Osterville": (41.6281, -70.3858), "Cotuit": (41.6151, -70.4361),
     "Marstons Mills": (41.6590, -70.4150), "Mashpee": (41.6481, -70.4822),
     "Sandwich": (41.7590, -70.4940), "East Sandwich": (41.7400, -70.4500),
-    "Falmouth": (41.5515, -70.6148), "Woods Hole": (41.5246, -70.6731),
+    "Falmouth": (41.5515, -70.6148), "West Falmouth": (41.6040, -70.6370),
+    "North Falmouth": (41.6460, -70.6180), "Woods Hole": (41.5246, -70.6731),
     "East Falmouth": (41.5760, -70.5530), "Bourne": (41.7412, -70.5990),
     "Buzzards Bay": (41.7456, -70.6181), "Cataumet": (41.6700, -70.6200),
 }
 DEFAULT_COORD = (41.668, -70.250)  # Mid-Cape
+TOWN_ALIASES = {"Dennis Port": "Dennisport", "Yarmouthport": "Yarmouth Port",
+                "So. Yarmouth": "South Yarmouth", "W. Yarmouth": "West Yarmouth",
+                "W. Dennis": "West Dennis", "E. Dennis": "East Dennis",
+                "E. Sandwich": "East Sandwich", "Wellfleet Center": "Wellfleet"}
+_TOWN_NAMES = sorted(list(TOWN_COORDS) + list(TOWN_ALIASES), key=len, reverse=True)
+
+def town_in(text: str) -> str | None:
+    """The most specific Cape town/village named in an address or venue string."""
+    t = (text or "").replace("\\,", ",")
+    # Prefer the town written right before ", MA" / the ZIP ("…Falmouth Rd, Hyannis, MA").
+    m = re.search(r"([A-Za-z. ]+?)\s*,?\s*(?:MA|Mass\.?|Massachusetts)\b", t)
+    if m:
+        cand = m.group(1).strip().split(",")[-1].strip()
+        for name in _TOWN_NAMES:
+            if cand.lower() == name.lower():
+                return TOWN_ALIASES.get(name, name)
+    for name in _TOWN_NAMES:
+        if re.search(r"(?<![A-Za-z])" + re.escape(name) + r"(?![A-Za-z])", t, re.I):
+            return TOWN_ALIASES.get(name, name)
+    return None
 
 # ---- Sources ----------------------------------------------------------------
 # kind: "chambermaster" (base list URL), "tribe" (wp-json api URL), "jsonld" (page URL)
@@ -87,6 +108,10 @@ CHAMBERS = [
     # brochure site, and Wellfleet + Truro sit behind a 429 bot-wall. They only
     # produced log-spam and zero events, so they're intentionally omitted. The
     # Outer Cape is still covered by Provincetown/Eastham/Orleans/Brewster.
+    # NOTE (Dec 2026): every ChamberMaster chamber above has returned 0 events on every
+    # run since at least Sept. In a browser these pages now show a Cloudflare "Just a
+    # moment…" check, which the runner can't pass. fetch() now logs the HTTP status so
+    # the run log shows it. Town libraries + ArtsCapeCod (VENUES) fill the gap.
 ]
 # Full organization names for crediting each listing ("via …" on every event card).
 CREDIT = {
@@ -107,6 +132,11 @@ CREDIT = {
     "Cape Cod Beer": "Cape Cod Beer",
     "Payomet": "Payomet Performing Arts Center",
     "Melody Tent": "Cape Cod Melody Tent",
+    "Eldredge Library": "Eldredge Public Library",
+    "Yarmouth Libraries": "Yarmouth Town Libraries",
+    "Dennis Library": "Dennis Public Library",
+    "Sandwich Library": "Sandwich Public Library",
+    "Arts Foundation": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
 }
 VENUES = [
     # (display name, town, kind, url, venue_coord_override or None)
@@ -128,7 +158,30 @@ VENUES = [
     # JS ticketing widgets — OvationTix/etix — with no server-side event feed, and
     # their multi-week theatre "runs" don't map to single-date cards; omitted.)
     ("Melody Tent",        "Hyannis",   "melody", "https://www.melodytent.org/events/", (41.6531, -70.2917)),
+    # Dec 2026: town libraries + the Arts Foundation's Cape-wide calendar, to cover the
+    # towns whose chamber calendars now sit behind a Cloudflare bot check (Chatham,
+    # Dennis, Yarmouth, Hyannis…). Each has a machine-readable feed run by the
+    # organizer itself. coord=None -> the town is read from each event's own address.
+    ("Eldredge Library",   "Chatham",   "ics",    "https://eldredgelibrary.libcal.com/ical_subscribe.php?src=p&cid=21029", None),
+    ("Yarmouth Libraries", "Yarmouth",  "ics",    "https://yarmouthlibraries.libcal.com/ical_subscribe.php?src=p&cid=20976", None),
+    ("Dennis Library",     "Dennisport","tribe",  "https://dennispubliclibrary.org/wp-json/tribe/events/v1/events", None),
+    ("Sandwich Library",   "Sandwich",  "assabet","https://sandwichpubliclibrary.assabetinteractive.com/calendar/", None),
+    ("Arts Foundation",    "",          "ics",    "https://artscapecod.org/wp-json/apollo/v1/calendar/subscribe/all", None),
 ]
+# Sources whose own photos aren't used: library and community listings often picture
+# people (site rule: scenery photos only), so their cards fall back to the default art.
+NO_IMAGES = {"Eldredge Library", "Yarmouth Libraries", "Dennis Library", "Sandwich Library",
+             "Arts Foundation"}
+# Per-source cap overrides (the Arts Foundation calendar spans the whole Cape).
+SOURCE_CAP = {"Arts Foundation": 90}
+# Same title from one source: keep the next few dates only (daily exhibitions and
+# weekly storytimes would otherwise crowd out everything else).
+MAX_REPEATS = 3
+# Internal library business, not public events.
+SKIP_TITLE = re.compile(
+    r"\breserved\b|library closed|\bclosed\b.*(day|holiday)|^closed\b|board of|trustees|"
+    r"friends (of .*)?meeting|annual meeting|\bcommission\b|\bcommittee\b|study room|"
+    r"\besol\b|tech help|by appointment|\bcancel+ed\b|postponed", re.I)
 
 # Weekly farmers markets — fixed schedules, generated (not scraped) so they never
 # silently vanish. (weekday: Mon=0) Verified for the 2026 season, Jul 2026.
@@ -273,7 +326,16 @@ def fmt_when(dt: datetime, has_time: bool) -> str:
 
 # ---- Parsers ----------------------------------------------------------------
 def fetch(url: str):
-    r = requests.get(url, headers=UA, timeout=TIMEOUT)
+    try:
+        r = requests.get(url, headers=UA, timeout=TIMEOUT)
+    except requests.RequestException as e:
+        print(f"[hermes]   fetch failed {url.split('?')[0]}: {type(e).__name__}", file=sys.stderr)
+        raise
+    if not r.ok:
+        # Chamber sites behind Cloudflare answer the runner with 403 "Just a moment…";
+        # say so in the log instead of silently returning zero events.
+        wall = " (bot check)" if ("Just a moment" in r.text[:3000] or "cf-chl" in r.text[:3000]) else ""
+        print(f"[hermes]   HTTP {r.status_code}{wall} {url.split('?')[0]}", file=sys.stderr)
     r.raise_for_status()
     return r
 
@@ -406,14 +468,18 @@ def parse_tribe(name: str, town: str, api: str, coord) -> list[dict]:
         dt = parse_iso(e.get("start_date") or e.get("utc_start_date"))
         if not dt:
             continue
-        venue = (e.get("venue") or {}).get("venue", "") if isinstance(e.get("venue"), dict) else ""
+        v = e.get("venue") if isinstance(e.get("venue"), dict) else {}
+        venue = v.get("venue", "")
+        if venue.isupper():                              # "DENNIS PUBLIC" -> organizer's name
+            venue = CREDIT.get(name, venue.title())
+        ev_town = town_in(v.get("city", "")) or town
         cost = html.unescape((e.get("cost") or "").strip())
         img = None
         if isinstance(e.get("image"), dict):
             img = e["image"].get("url")
         out.append({
             "title": html.unescape(e.get("title", "").strip()),
-            "start": dt, "has_time": True, "town": town,
+            "start": dt, "has_time": True, "town": ev_town,
             "venue": html.unescape(venue) or name, "price": cost,
             "url": e.get("url", ""), "img": img,
         })
@@ -510,10 +576,34 @@ def parse_melody(name: str, town: str, listing: str, coord) -> list[dict]:
                 out.append(row)
     return out
 
+def parse_assabet(name: str, town: str, url: str, coord) -> list[dict]:
+    """Assabet Interactive library calendars (many CLAMS libraries): each month page
+    carries schema.org Event JSON-LD (date + doorTime). Read this month and next."""
+    now = datetime.now(ET)
+    nxt = (now.replace(day=1) + timedelta(days=32))
+    pages = [url.rstrip("/") + f"/{d.year}-{d.strftime('%B').lower()}/" for d in (now, nxt)]
+    out = []
+    for page in pages:
+        try:
+            soup = BeautifulSoup(fetch(page).text, "html.parser")
+        except Exception:
+            continue
+        for it in _jsonld_event_items(soup):
+            sd = str(it.get("startDate") or "")
+            door = str(it.get("doorTime") or "")
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", sd) and re.fullmatch(r"\d{2}:\d{2}(:\d{2})?", door):
+                it = {**it, "startDate": f"{sd}T{door[:5]}:00"}
+            row = _ld_event_to_row(it, name, town)
+            if row:
+                row["venue"] = CREDIT.get(name, name)   # JSON-LD "location" is a room name
+                out.append(row)
+    return out
+
 def parse_ics(name: str, town: str, url: str, coord) -> list[dict]:
     """Parse an iCalendar feed (Squarespace ?format=ical / Tribe ?ical=1)."""
     text = ""
-    for suf in ("?ical=1", "?format=ical", ""):
+    sufs = ("",) if "?" in url or "/wp-json/" in url else ("?ical=1", "?format=ical", "")
+    for suf in sufs:
         try:
             r = fetch(url + suf)
             if "BEGIN:VCALENDAR" in r.text[:400]:
@@ -540,8 +630,22 @@ def parse_ics(name: str, town: str, url: str, coord) -> list[dict]:
         except ValueError:
             continue
         title = sm.group(1).strip().replace("\\,", ",").replace("\\;", ";").replace("\\n", " ")
+        um = re.search(r"\nURL[^:]*:(\S+)", block)
+        lm = re.search(r"\nLOCATION[^:]*:(.+)", block)
+        loc = lm.group(1).strip().replace("\\,", ",") if lm else ""
+        loc_town = town_in(loc)
+        ev_town = loc_town or town
+        if not ev_town:
+            continue                       # Cape-wide feed: skip events with no Cape town
+        venue = ""
+        if loc_town:                       # "Leonard Room, South Yarmouth Library" -> the library
+            parts = [x.strip() for x in loc.split(",") if x.strip() and not re.match(r"\d", x.strip())]
+            named = [x for x in parts if re.search(r"Library|Museum|Center|Centre|Theat|Church|Gallery|Studio|Club", x)]
+            venue = named[-1] if named else (parts[0] if parts and parts[0].lower() != loc_town.lower() else "")
+        # else: a room inside the organizer's own building ("Forgeron Hall") -> organizer name
         out.append({"title": html.unescape(title), "start": dt, "has_time": bool(tm),
-                    "town": town, "venue": name, "price": "", "url": url, "img": None})
+                    "town": ev_town, "venue": venue or CREDIT.get(name, name), "price": "",
+                    "url": um.group(1).strip() if um else url, "img": None})
     return out
 
 def parse_squarespace(name: str, town: str, url: str, coord) -> list[dict]:
@@ -646,6 +750,8 @@ def main() -> None:
                 evs = parse_jsonld(name, town, url, coord)
             elif kind == "ics":
                 evs = parse_ics(name, town, url, coord)
+            elif kind == "assabet":
+                evs = parse_assabet(name, town, url, coord)
             elif kind == "squarespace":
                 evs = parse_squarespace(name, town, url, coord)
             elif kind == "melody":
@@ -660,7 +766,11 @@ def main() -> None:
             print(f"[hermes] {name} failed: {e}", file=sys.stderr)
             evs = []
         kept = 0
-        for e in evs:
+        repeats: dict[str, int] = {}
+        cap = SOURCE_CAP.get(name, PER_SOURCE_CAP)
+        for e in sorted(evs, key=lambda x: x["start"]):
+            if SKIP_TITLE.search(e.get("title", "")):
+                continue
             dt = e["start"]
             if dt > horizon:
                 continue
@@ -678,6 +788,10 @@ def main() -> None:
             title = clean_title(e["title"])
             if not title or len(title) < 3:
                 continue
+            rk = title.lower()
+            repeats[rk] = repeats.get(rk, 0) + 1
+            if repeats[rk] > MAX_REPEATS:
+                continue
             if e.get("has_time", False):
                 dt = dt.astimezone(ET)                      # show and store the local clock time
             has_time = e.get("has_time", False) and not (dt.hour == 0 and dt.minute == 0)
@@ -693,12 +807,12 @@ def main() -> None:
                 "town": town_name,
                 "info": "", "price": e.get("price", "") or "",
                 "lat": round(lat, 4), "lng": round(lng, 4),
-                "img": e.get("img"),
+                "img": None if name in NO_IMAGES else e.get("img"),
                 "source": name, "credit": CREDIT.get(name, name), "source_url": e.get("url", ""),
                 "start": dt.isoformat(),
             })
             kept += 1
-            if kept >= PER_SOURCE_CAP:
+            if kept >= cap:
                 break
         print(f"[hermes] {name:16} -> {kept} events in window")
 
