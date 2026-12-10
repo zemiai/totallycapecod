@@ -181,7 +181,9 @@ MAX_REPEATS = 3
 SKIP_TITLE = re.compile(
     r"\breserved\b|library closed|\bclosed\b.*(day|holiday)|^closed\b|board of|trustees|"
     r"friends (of .*)?meeting|annual meeting|\bcommission\b|\bcommittee\b|study room|"
-    r"\besol\b|tech help|by appointment|\bcancel+ed\b|postponed", re.I)
+    r"\besol\b|tech help|by appointment|\bcancel+ed\b|postponed|"
+    r"reserve for staff|library is closed|libraries? closing|vacation week|"
+    r"^virtual\b|\bvirtual:|zoom event|^zoom\b|\bonline only\b", re.I)
 
 # Weekly farmers markets — fixed schedules, generated (not scraped) so they never
 # silently vanish. (weekday: Mon=0) Verified for the 2026 season, Jul 2026.
@@ -325,6 +327,12 @@ def fmt_when(dt: datetime, has_time: bool) -> str:
 
 
 # ---- Parsers ----------------------------------------------------------------
+def describe(r) -> str:
+    """One-line summary of a response that didn't parse: status, type, and any bot-wall marker."""
+    t = r.text[:3000]
+    wall = next((w for w in ("sgcaptcha", "Just a moment", "cf-chl", "captcha", "Access Denied") if w in t), "")
+    return f"HTTP {r.status_code} {r.headers.get('content-type', '')[:30]} {len(r.text)}B" + (f" [{wall}]" if wall else "")
+
 def fetch(url: str):
     try:
         r = requests.get(url, headers=UA, timeout=TIMEOUT)
@@ -461,8 +469,13 @@ def parse_tribe(name: str, town: str, api: str, coord) -> list[dict]:
     url = f"{api}?start_date={start}&end_date={end} 23:59:59&per_page=50"
     out = []
     try:
-        data = fetch(url).json()
+        r = fetch(url)
     except Exception:
+        return out
+    try:
+        data = r.json()
+    except Exception:
+        print(f"[hermes]   {name}: not JSON — {describe(r)}", file=sys.stderr)
         return out
     for e in data.get("events", []):
         dt = parse_iso(e.get("start_date") or e.get("utc_start_date"))
@@ -609,6 +622,8 @@ def parse_ics(name: str, town: str, url: str, coord) -> list[dict]:
             if "BEGIN:VCALENDAR" in r.text[:400]:
                 text = r.text
                 break
+            if len(sufs) == 1:
+                print(f"[hermes]   {name}: not iCal — {describe(r)}", file=sys.stderr)
         except Exception:
             continue
     if "BEGIN:VEVENT" not in text:
@@ -727,12 +742,33 @@ def clean_title(t: str) -> str:
     t = _DATE_TAIL.sub("", t).strip(" -|·")
     return re.sub(r"\s+", " ", t)
 
+CARRY_HOURS = 72
+
+def _fresh(e: dict, now: datetime) -> bool:
+    """Listing was confirmed at its source within CARRY_HOURS (seen_at set by this script)."""
+    try:
+        seen = datetime.fromisoformat(e["seen_at"].replace("Z", "+00:00"))
+    except Exception:
+        return False
+    return now - seen <= timedelta(hours=CARRY_HOURS)
+
 def main() -> None:
     now = datetime.now(timezone.utc)
     horizon = now + timedelta(days=WINDOW_DAYS)
     raw = []
     markets = synth_markets(now, horizon)
     print(f"[hermes] farmers markets -> {len(markets)} generated")
+
+    # Some hosts (SiteGround) bot-check the runner on some runs and not others. Keep each
+    # source's listings from its last good run for up to CARRY_HOURS so one bad run
+    # doesn't empty that venue; anything not re-confirmed in that time drops off.
+    prev_by_source: dict[str, list] = {}
+    try:
+        import json as _json
+        for e in _json.loads(OUT.read_text(encoding="utf-8")).get("events", []):
+            prev_by_source.setdefault(e.get("source", ""), []).append(e)
+    except Exception:
+        pass
 
     jobs = []
     for town, url, kind in CHAMBERS:
@@ -810,10 +846,18 @@ def main() -> None:
                 "img": None if name in NO_IMAGES else e.get("img"),
                 "source": name, "credit": CREDIT.get(name, name), "source_url": e.get("url", ""),
                 "start": dt.isoformat(),
+                "seen_at": now_iso(),
             })
             kept += 1
             if kept >= cap:
                 break
+        if kept == 0 and name in prev_by_source:
+            carried = [e for e in prev_by_source[name]
+                       if _fresh(e, now) and now - timedelta(hours=12) <= datetime.fromisoformat(e["start"]) <= horizon]
+            raw.extend(carried)
+            if carried:
+                print(f"[hermes] {name:16} -> 0 this run; kept {len(carried)} from the last good run", file=sys.stderr)
+            continue
         print(f"[hermes] {name:16} -> {kept} events in window")
 
     raw.extend(markets)
