@@ -1,6 +1,6 @@
 {
  "slug": "provincetown-in-the-off-season",
- "article_updated": "2026-12-01",
+ "article_updated": "2026-12-11",
  "saved": "2026-11-24",
  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
  "sources": [
@@ -110,14 +110,10 @@
    "url": "https://paam.org/visit/",
    "publisher": "Provincetown Art Association and Museum",
    "title": "Visit PAAM",
-   "checked": "2026-11-24",
+   "checked": "2026-12-11",
    "via": "live page",
    "archived": null,
    "excerpts": [
-    {
-     "quote": "PAAM is open Wednesday – Sunday from 12-5pm. Closed Monday and Tuesday.",
-     "supports": "PAAM hours"
-    },
     {
      "quote": "The Museum is closed on Thanksgiving Day and Christmas Day, and open on New Years Day",
      "supports": "holiday closures and New Year's Day"
@@ -125,6 +121,10 @@
     {
      "quote": "General Admission is $15",
      "supports": "admission $15"
+    },
+    {
+     "quote": "PAAM is currently open Thursday- Sunday from 12-5pm",
+     "supports": "Current hours, Thursday-Sunday noon-5 PM"
     }
    ]
   },
