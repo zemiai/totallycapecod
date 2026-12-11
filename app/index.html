@@ -228,7 +228,7 @@
   .modal-bg{ background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); position:fixed; inset:0; z-index:200; display:none; align-items:flex-end; justify-content:center; }
   .modal-bg.show{ display:flex; }
   @media (min-width:768px){ .modal-bg.show{ align-items:center; } }
-  .modal-sheet{ background:white; border-radius:24px 24px 0 0; max-width:480px; width:100%; padding:22px 20px max(22px,env(safe-area-inset-bottom)); box-shadow:0 -10px 40px rgba(0,0,0,0.2); animation:slideUp 0.25s ease; max-height:85vh; overflow-y:auto; }
+  .modal-sheet{ overscroll-behavior:contain; background:white; border-radius:24px 24px 0 0; max-width:480px; width:100%; padding:22px 20px max(22px,env(safe-area-inset-bottom)); box-shadow:0 -10px 40px rgba(0,0,0,0.2); animation:slideUp 0.25s ease; max-height:85vh; overflow-y:auto; }
   @media (min-width:768px){ .modal-sheet{ border-radius:24px; margin:0 16px; max-width:400px; } }
   @keyframes slideUp{ from{transform:translateY(100%)} to{transform:translateY(0)} }
   .modal-handle{ width:40px; height:4px; background:var(--ios-divider); border-radius:2px; margin:-8px auto 16px; }
@@ -3408,6 +3408,57 @@ function nbUseMyLocation(){
 function openModal(id) { document.getElementById(id + 'Modal').classList.add('show'); }
 function closeModal(id) { document.getElementById(id + 'Modal').classList.remove('show'); }
 document.querySelectorAll('.modal-bg').forEach(m => m.addEventListener('click', e => { if (e.target === m) m.classList.remove('show'); }));
+
+// Swipe down to dismiss bottom sheets (phones). Drags start from the top of the
+// sheet's scroll, so scrolling a long sheet still works; taps are untouched.
+document.querySelectorAll('.modal-bg .modal-sheet').forEach(sheet => {
+  const bg = sheet.closest('.modal-bg');
+  let startY = 0, startX = 0, startT = 0, originY = 0, lastY = 0, dy = 0, dragging = false, tracking = false;
+  const reset = () => { sheet.style.transition = ''; sheet.style.transform = ''; bg.style.transition = ''; bg.style.backgroundColor = ''; };
+  sheet.addEventListener('touchstart', e => {
+    if (e.touches.length !== 1 || window.matchMedia('(min-width:768px)').matches) { tracking = false; return; }
+    if (e.target.closest('input, textarea, select, [contenteditable="true"]')) { tracking = false; return; }
+    tracking = true; dragging = false; dy = 0;
+    startY = originY = e.touches[0].clientY; startX = e.touches[0].clientX; startT = Date.now();
+  }, { passive: true });
+  sheet.addEventListener('touchmove', e => {
+    if (!tracking) return;
+    const y = e.touches[0].clientY, x = e.touches[0].clientX;
+    if (!dragging) {
+      const ddy = y - startY, ddx = Math.abs(x - startX);
+      if (Math.abs(ddy) < 8 && ddx < 8) return;
+      // Only a downward, mostly vertical pull from the top of the sheet's scroll.
+      if (ddy <= 0 || ddx > ddy || sheet.scrollTop > 0) { tracking = false; return; }
+      dragging = true; startY = y;
+      sheet.style.transition = 'none'; bg.style.transition = 'none';
+    }
+    dy = Math.max(0, y - startY); lastY = y;
+    sheet.style.transform = `translateY(${dy}px)`;
+    const fade = Math.max(0, 1 - dy / (sheet.offsetHeight || 1));
+    bg.style.backgroundColor = `rgba(0,0,0,${(0.6 * fade).toFixed(3)})`;
+    if (e.cancelable) e.preventDefault();
+  }, { passive: false });
+  const end = () => {
+    if (!dragging) { tracking = false; return; }
+    dragging = tracking = false;
+    const v = (lastY - originY) / Math.max(1, Date.now() - startT); // px per ms, whole gesture
+    if (dy > Math.min(120, sheet.offsetHeight * 0.25) || (v > 0.4 && dy > 30)) {
+      sheet.style.transition = 'transform 0.2s ease-out';
+      sheet.style.transform = 'translateY(100%)';
+      bg.style.transition = 'background-color 0.2s ease-out';
+      bg.style.backgroundColor = 'rgba(0,0,0,0)';
+      setTimeout(() => { bg.classList.remove('show'); reset(); }, 200);
+    } else {
+      sheet.style.transition = 'transform 0.2s ease-out';
+      sheet.style.transform = '';
+      bg.style.transition = 'background-color 0.2s ease-out';
+      bg.style.backgroundColor = '';
+      setTimeout(reset, 200);
+    }
+  };
+  sheet.addEventListener('touchend', end);
+  sheet.addEventListener('touchcancel', end);
+});
 
 // ============ PURCHASE ============
 const _isDev = new URLSearchParams(location.search).has('dev');
