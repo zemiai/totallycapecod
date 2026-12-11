@@ -464,6 +464,8 @@ sources:
 
 Holiday shopping is mostly the art of remembering what was on the list. This guide sets out 32 Cape Cod shops town by town, with each shop’s address, its hours where it publishes them, and the latest sign of activity we found on its own pages. A list is a fine thing to have, particularly when it is not still on the kitchen counter. <!-- nocite -->
 
+Shopping in the last two weeks before Christmas? Our [last-minute list](/guides/last-minute-christmas-shopping-cape-cod-2026/) has the shops we rechecked on December 10, including the five that have posted Christmas Eve hours. <!-- nocite -->
+
 ## How this list was made
 
 Shops come from the gift or shopping categories of town chambers of commerce. The categories are:

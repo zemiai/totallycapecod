@@ -521,9 +521,10 @@ KIND_ICON = {"candy": "candy", "gift shop": "gift", "candles": "candle", "jewelr
              "home and garden": "house", "other": "bag"}
 KIND_GROUP = {"candy": ("candy", "Candy and sweets"), "gift shop": ("gifts", "Gifts and home"),
               "home and garden": ("gifts", "Gifts and home"), "candles": ("makers", "Makers and studios"),
-              "jewelry": ("makers", "Makers and studios"), "pottery": ("makers", "Makers and studios")}
+              "jewelry": ("makers", "Makers and studios"), "pottery": ("makers", "Makers and studios"), "books": ("books", "Bookshops")}
 STATUS = {"hours_dated": ("Hours posted", "posted", "posted"), "hours_undated": ("Hours posted, no date given", "posted", "nodate"),
-          "call": ("No hours published: call ahead", "call", "call"), "reopens": ("Reopens November 27", "call", "reopens")}
+          "call": ("No hours published: call ahead", "call", "call"), "reopens": ("Reopens November 27", "call", "reopens"),
+          "eve": ("Christmas Eve hours posted", "posted", "eve")}
 ICONS = {
     "candy": '<circle cx="12" cy="12" r="4"/><path d="M8.6 9.6 4 7v10l4.6-2.6M15.4 9.6 20 7v10l-4.6-2.6"/>',
     "gift": '<rect x="4" y="10" width="16" height="10" rx="1"/><path d="M3 7h18v3H3zM12 7v13M12 7C10 4 7 4 7 6s3 1 5 1zM12 7c2-3 5-3 5-1s-3 1-5 1z"/>',
@@ -729,7 +730,21 @@ DIR_CSS = """<style>
 .gd-hl{font-weight:600;line-height:1.4}
 .gd-state{font-size:15px;color:var(--sc,var(--mute))}
 .s-posted{--bar:#2F6B57;--sc:#2F6B57}.s-nodate{--bar:#2F6B57;--sc:#2F6B57}.s-call{--bar:#9A6F3C;--sc:#625749}.s-reopens{--bar:#9E2A3F;--sc:#9E2A3F}
+.s-eve{--bar:#2F6B57;--sc:#2F6B57}.s-eve .gd-state{font-weight:700}
 .s-nodate .gd-state,.s-reopens .gd-state{font-weight:600}
+.gd-eve{margin:30px 0 6px;max-width:44rem}
+.gd-eve h2{font-weight:900;font-size:26px;line-height:1.15;margin:0 0 4px}
+.gd-eve>p{margin:0 0 14px;font-size:16px;color:var(--mute)}
+.gd-eve ol{list-style:none;margin:0;padding:0}
+.gd-eve li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:10px 0;border-bottom:1px dashed var(--kraft)}
+.gd-eve .who{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.gd-eve .who a{font-weight:700;color:var(--ink);text-decoration-color:var(--kraftd);text-underline-offset:3px}
+.gd-eve .who span{font-size:15px;color:var(--mute)}
+.gd-eve .when{font-weight:600;color:#2F6B57;font-size:16px}
+.gd-eve .track{position:relative;height:14px;border-radius:7px;background:repeating-linear-gradient(90deg,var(--sand) 0 calc(10% - 1px),#E9D6BE calc(10% - 1px) 10%)}
+.gd-eve .bar{position:absolute;top:0;bottom:0;border-radius:7px;background:#2F6B57}
+.gd-eve .axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+@media(min-width:720px){.gd-eve li{grid-template-columns:15rem minmax(0,1fr);align-items:center;column-gap:20px}.gd-eve .who{grid-row:1/3}.gd-eve .axis{margin-left:calc(15rem + 20px)}}
 .gd-last{margin-top:8px!important;font-size:15px;color:var(--mute)}
 .gd-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .gd-btn{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border:1.5px solid var(--navy);border-radius:22px;color:var(--navy);font:600 16px/1 'Inter',sans-serif;text-decoration:none;background:#fff;cursor:pointer}
@@ -807,7 +822,7 @@ function pull(){saved=L.items().filter(function(i){return i.type==='shop'&&ids.i
 function store(){try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}}
 pull();
 function inOrder(l){return cards.filter(function(c){return l.indexOf(c.id)>-1})}
-function match(c){if(cur==='all')return true;if(cur==='saved')return saved.indexOf(c.id)>-1;if(cur==='shared')return shared.indexOf(c.id)>-1;return c.dataset.hours===cur||c.dataset.group===cur}
+function match(c){if(cur==='all')return true;if(cur==='saved')return saved.indexOf(c.id)>-1;if(cur==='shared')return shared.indexOf(c.id)>-1;return c.dataset.hours===cur||c.dataset.group===cur||(cur==='eve'&&c.dataset.eve==='1')}
 var f=d.getElementById('gd-filters'),cnt=d.getElementById('gd-count'),empty=d.getElementById('gd-empty'),bar=d.getElementById('gd-bar'),bt=d.getElementById('gd-bartext'),lim=d.getElementById('gd-maplimit'),msg=d.getElementById('gd-barmsg'),map=d.getElementById('gd-map'),rs=d.getElementById('gd-railsum');
 function enc(s){return encodeURIComponent(s)}
 function mapsUrl(){var l=inOrder(saved).slice(0,10);if(!l.length)return'';var last=l[l.length-1],w=l.slice(0,-1).map(function(c){return enc(c.dataset.q)});
@@ -848,6 +863,27 @@ else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.
 else say('Copy this link: '+u)})}
 })();
 </script>"""
+
+
+def eve_chart(meta: dict, shops: dict, slug: str, cb: str) -> str:
+    """Optional `eve_hours` front matter: one bar per shop on a Christmas Eve clock.
+    Each row: {shop, open, close, label, cite}; open/close are 24-hour decimals (9.5 = 9:30 AM).
+    The facts also sit, cited, in the shop's own entry; this is a picture of them."""
+    rows = meta.get("eve_hours") or []
+    if not rows:
+        return ""
+    start, end = 8, 18
+    items = []
+    for r in sorted(rows, key=lambda r: (-(r["close"] - r["open"]), r["open"])):
+        e = shops[r["shop"]]
+        left = (r["open"] - start) / (end - start) * 100
+        width = (r["close"] - r["open"]) / (end - start) * 100
+        items.append(f'<li><p class="who"><a href="#{esc(e["anchor"])}">{esc(e["name"])}</a><span>{esc(e["town"])}</span></p>'
+                     f'<p class="when">{esc(r["label"])}{cite_html(" [" + str(r["cite"]) + "]", slug, cb)}</p>'
+                     f'<div class="track" aria-hidden="true"><span class="bar" style="left:{left:.1f}%;width:{width:.1f}%"></span></div></li>')
+    axis = "".join(f"<span>{h if h <= 12 else h - 12}{' AM' if h < 12 else ' PM'}</span>" for h in range(start, end + 1, 2))
+    return (f'<section class="gd-eve" id="christmas-eve"><h2>{esc(meta.get("eve_title") or "Open on Christmas Eve")}</h2>'
+            f'<p>{esc(meta.get("eve_dek") or "")}</p><ol>{"".join(items)}</ol><div class="axis" aria-hidden="true">{axis}</div></section>')
 
 
 def render_directory(meta: dict, body: str, authors: dict, all_articles: list) -> str:
@@ -905,6 +941,8 @@ def render_directory(meta: dict, body: str, authors: dict, all_articles: list) -
         hl = f'<p class="gd-hl">{esc(e["hours_line"])}</p>' if e.get("hours_line") else ""
         full = md_to_html(para_md, slug, cb)
         grp = f' data-group="{g[0]}"' if g else ""
+        if e["status"] == "eve":
+            grp += ' data-eve="1"'
         return (f'<article class="gd-shop" id="{esc(e["anchor"])}" data-hours="{hours_f}" data-town="{tid(e["town"])}" data-q="{esc(qtext)}"{grp}>'
                 f'<div class="gd-st">{icon(KIND_ICON[e["kind"]])}<h3>{esc(name)}</h3>'
                 f'<button class="gd-save" type="button" aria-pressed="false" aria-label="Add to my list: {esc(name)}" hidden>{icon("heart")}<span>Add to my list</span></button></div>'
@@ -945,6 +983,8 @@ def render_directory(meta: dict, body: str, authors: dict, all_articles: list) -
     chips = ['<button class="gd-chip" type="button" data-f="all" aria-pressed="true">All</button>',
              '<button class="gd-chip" type="button" data-f="posted" aria-pressed="false">Hours posted</button>',
              '<button class="gd-chip" type="button" data-f="call" aria-pressed="false">Call ahead</button>']
+    if any(e["status"] == "eve" for e in shops.values()):
+        chips.insert(1, '<button class="gd-chip" type="button" data-f="eve" aria-pressed="false">Open Christmas Eve</button>')
     for (gk, gl) in groups:
         chips.append(f'<button class="gd-chip" type="button" data-f="{gk}" aria-pressed="false">{esc(gl)}</button>')
     chips.append('<button class="gd-chip" type="button" data-f="saved" aria-pressed="false">My list</button>')
@@ -985,6 +1025,7 @@ def render_directory(meta: dict, body: str, authors: dict, all_articles: list) -
 {trust_box(meta, len(sources), True)}
 {shared_html}
 <div class="gd-prose">{intro_html}</div>
+{eve_chart(meta, shops, slug, cb)}
 {live_strip(meta, sorted({v["town"] for v in shops.values()}))}
 <div class="gd-layout">
 <aside class="gd-rail"><nav class="gd-twine" aria-label="Jump to town, side list"><ul>{"".join(rail)}</ul></nav><p class="gd-railsum" id="gd-railsum" hidden></p></aside>
