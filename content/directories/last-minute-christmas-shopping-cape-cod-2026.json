@@ -314,6 +314,19 @@
    "anchor": "snows-home-garden"
   },
   {
+   "name": "Sirens & Sailors",
+   "town": "Eastham",
+   "kind": "gift shop",
+   "address": "4550 State Highway (Route 6), Eastham",
+   "phone": null,
+   "hours_line": "Open every day through the holiday season. Opening and closing times not posted.",
+   "state_text": "Open daily through the holidays, per a December 8 post; times not posted",
+   "status": "hours_dated",
+   "latest_activity": "2026-12-08",
+   "sells_quote": "Open everyday through holiday season",
+   "anchor": "sirens-sailors"
+  },
+  {
    "name": "DRIFT Wellfleet",
    "town": "Wellfleet",
    "kind": "gift shop",

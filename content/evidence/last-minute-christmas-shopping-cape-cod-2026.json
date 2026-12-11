@@ -1,6 +1,6 @@
 {
  "slug": "last-minute-christmas-shopping-cape-cod-2026",
- "article_updated": "2026-12-10",
+ "article_updated": "2026-12-11",
  "saved": "2026-12-10",
  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL for full context.",
  "gaps": [],
@@ -1057,6 +1057,67 @@
   },
   {
    "id": 54,
+   "url": "https://www.sirenscapecod.com/roots",
+   "publisher": "Sirens & Sailors",
+   "title": "About (Roots)",
+   "checked": "2026-12-11",
+   "via": "live page (browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "WELCOME TO SIRENS & SAILORS, A NEW AND VINTAGE LIFESTYLE BOUTIQUE ROOTED IN NOSTALGIA. OUR SHOP IS FILLED WITH BEAUTY, CLOTHING, MENSWEAR, WOMENSWEAR, HOME GOODS, JEWELRY, AND VINTAGE FINDS",
+     "supports": "What the shop sells"
+    },
+    {
+     "quote": "OWNER OF SIRENS AND SAILORS, BORN AND RAISED ON CAPE COD",
+     "supports": "Owner is local"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "url": "https://www.instagram.com/sirensandsailors.cc/",
+   "publisher": "Sirens & Sailors on Instagram",
+   "title": "@sirensandsailors.cc",
+   "checked": "2026-12-11",
+   "via": "live page (browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "⋆ open everyday ⋆ sourced from around the globe",
+     "supports": "Profile bio"
+    },
+    {
+     "quote": "4550 US-6, Eastham, Massachusetts 02642",
+     "supports": "Address in profile"
+    },
+    {
+     "quote": "2026-12-08, 2026-12-07, 2026-12-04, 2026-12-02",
+     "supports": "Post dates on the profile grid, decoded from each post's ID on the check day (December 11, 2026)"
+    },
+    {
+     "quote": "This new boutique in Eastham has the best selection, from an amazing vintage selection to a perfume bar that’s just perfect for the holidays.",
+     "supports": "Caption of a December 7 reel on the shop's grid, marked #paidpartner"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "url": "https://www.instagram.com/p/DgsgW9aoMRo/",
+   "publisher": "Sirens & Sailors on Instagram",
+   "title": "December 8, 2026 post",
+   "checked": "2026-12-11",
+   "via": "live page (browser)",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "My current faves 🧚🏻‍♀️ Open everyday through holiday season 💐",
+     "supports": "Caption, dated December 8, 2026"
+    }
+   ]
+  },
+  {
+   "id": 57,
    "url": "https://www.instagram.com/driftwellfleet/",
    "publisher": "DRIFT Wellfleet on Instagram",
    "title": "@driftwellfleet",
@@ -1079,7 +1140,7 @@
    ]
   },
   {
-   "id": 55,
+   "id": 58,
    "url": "https://www.trurovineyardsofcapecod.com/visit-us/",
    "publisher": "Truro Vineyards of Cape Cod",
    "title": "Visit us",
@@ -1102,7 +1163,7 @@
    ]
   },
   {
-   "id": 56,
+   "id": 59,
    "url": "https://www.instagram.com/p/DgaVob2hz9W/",
    "publisher": "Truro Vineyards on Instagram",
    "title": "December post (December 1, 2026)",
@@ -1117,7 +1178,7 @@
    ]
   },
   {
-   "id": 57,
+   "id": 60,
    "url": "https://www.instagram.com/trurovineyardsofcapecod/",
    "publisher": "Truro Vineyards on Instagram",
    "title": "@trurovineyardsofcapecod",
@@ -1136,7 +1197,7 @@
    ]
   },
   {
-   "id": 58,
+   "id": 61,
    "url": "https://www.instagram.com/cabots_candy/",
    "publisher": "Cabot's Candy on Instagram",
    "title": "@cabots_candy",
@@ -1151,7 +1212,7 @@
    ]
   },
   {
-   "id": 59,
+   "id": 62,
    "url": "https://www.cabotscandy.com/pages/contact",
    "publisher": "Cabot's Candy",
    "title": "Contact",
@@ -1170,7 +1231,7 @@
    ]
   },
   {
-   "id": 60,
+   "id": 63,
    "url": "https://www.eastendbooksptown.com/",
    "publisher": "East End Books",
    "title": "East End Books (shop website)",
@@ -1193,7 +1254,7 @@
    ]
   },
   {
-   "id": 61,
+   "id": 64,
    "url": "https://www.instagram.com/p/Df2Nw2duUO4/",
    "publisher": "East End Books on Instagram",
    "title": "Open year round post (November 17, 2026)",
@@ -1208,7 +1269,7 @@
    ]
   },
   {
-   "id": 62,
+   "id": 65,
    "url": "https://www.instagram.com/eastendbooksptown/",
    "publisher": "East End Books on Instagram",
    "title": "@eastendbooksptown",
@@ -1223,7 +1284,7 @@
    ]
   },
   {
-   "id": 63,
+   "id": 66,
    "url": "https://www.provincetownbookshop.com/",
    "publisher": "Provincetown Bookshop",
    "title": "Provincetown Bookshop (shop website)",
@@ -1254,7 +1315,7 @@
    ]
   },
   {
-   "id": 64,
+   "id": 67,
    "url": "https://www.instagram.com/ptownbookshop/",
    "publisher": "Provincetown Bookshop on Instagram",
    "title": "@ptownbookshop",
@@ -1273,7 +1334,7 @@
    ]
   },
   {
-   "id": 65,
+   "id": 68,
    "url": "https://www.facebook.com/FudgeFactoryMA",
    "publisher": "Provincetown Fudge Factory on Facebook",
    "title": "Provincetown Fudge Factory (Facebook page)",
