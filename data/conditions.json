@@ -1,67 +1,55 @@
 {
   "today": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "weather": {
-      "temp_high": 49,
+      "temp_high": 48,
       "temp_low": 42,
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
-      "wind_mph": 6,
-      "wind_dir": "E"
+      "condition": "Rain",
+      "icon": "\ud83c\udf27\ufe0f",
+      "wind_mph": 10,
+      "wind_dir": "N"
     },
     "sun": {
-      "sunrise": "6:56 AM",
+      "sunrise": "6:57 AM",
       "sunset": "4:09 PM",
       "civil_twilight_end": "4:40 PM",
       "source": "sunrise-sunset.org"
     },
     "tides": [
       {
-        "time": "12:40 AM",
+        "time": "1:20 AM",
         "type": "high",
-        "height_ft": 4.5
+        "height_ft": 4.4
       },
       {
-        "time": "6:43 AM",
+        "time": "7:22 AM",
         "type": "low",
         "height_ft": 0.5
       },
       {
-        "time": "12:34 PM",
+        "time": "1:11 PM",
         "type": "high",
-        "height_ft": 5.5
+        "height_ft": 5.4
       },
       {
-        "time": "7:39 PM",
+        "time": "8:17 PM",
         "type": "low",
         "height_ft": -0.2
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
-    "water_temp_f": 51,
+    "water_temp_f": 50,
     "water_temp_source": "Cape Cod Bay buoy (NDBC 44090)",
     "weather_source": "National Weather Service (api.weather.gov)"
   },
   "forecast_7day": [
     {
-      "date": "2026-12-10",
-      "day": "Thu",
-      "temp_high": 49,
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
-      "temp_low": 42,
-      "sunrise": "6:56 AM",
-      "sunset": "4:09 PM",
-      "low_tide": "6:43 AM",
-      "high_tide": "12:40 AM"
-    },
-    {
       "date": "2026-12-11",
       "day": "Fri",
+      "temp_low": 37,
       "temp_high": 48,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 37,
       "sunrise": "6:57 AM",
       "sunset": "4:09 PM",
       "low_tide": "7:22 AM",
@@ -126,8 +114,19 @@
       "sunset": "4:10 PM",
       "low_tide": "10:59 AM",
       "high_tide": "4:40 AM"
+    },
+    {
+      "date": "2026-12-17",
+      "day": "Thu",
+      "temp_high": 47,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "sunrise": "7:01 AM",
+      "sunset": "4:10 PM",
+      "low_tide": "11:56 AM",
+      "high_tide": "5:25 AM"
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-10T20:46:11Z"
+  "updated_at": "2026-12-11T05:52:23Z"
 }
