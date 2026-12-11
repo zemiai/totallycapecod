@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-10T15:26:48Z",
+  "updated_at": "2026-12-10T21:26:41Z",
   "window_days": 45,
-  "count": 136,
+  "count": 247,
   "_hermes_note": "Real Cape Cod events scraped from chambers + venues. update_events.py",
   "events": [
     {
@@ -21,7 +21,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-10/",
-      "start": "2026-12-10T00:00:00+00:00"
+      "start": "2026-12-10T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "holiday-children-s-room-scavenger-hunt-20261210",
@@ -39,7 +40,65 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-6/",
-      "start": "2026-12-10T00:00:00+00:00"
+      "start": "2026-12-10T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "wheel-throwing-for-all-levels-20261210",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 9:00 AM",
+      "title": "Wheel Throwing for All Levels",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Truro",
+      "info": "",
+      "price": "",
+      "lat": 41.9979,
+      "lng": -70.0492,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/wheel-throwing-for-all-levels/",
+      "start": "2026-12-10T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "falmouth-art-center-presents-small-works-by-fac-members-2026",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Thu Dec 10 \u00b7 9:00 AM",
+      "title": "Falmouth Art Center Presents Small Works by FAC Members",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/falmouth-art-center-presents-small-works-by-fac-members-2/",
+      "start": "2026-12-10T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "twas-the-night-before-christmas-life-above-below-stairs-2026",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "\u2019Twas the Night Before Christmas: Life Above & Below Stairs",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$20 \u2013 $25",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-2026-5x7-1.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/holidays-at-highfield-12-10-26/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     },
     {
       "id": "weekly-mahjong-open-play-20261210",
@@ -57,7 +116,122 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/mahjong-open-play-24/",
-      "start": "2026-12-10T10:00:00-05:00"
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "printmakers-of-cape-cod-celebrating-50-years-of-printmaking-",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "Printmakers of Cape Cod: Celebrating 50 Years of Printmaking",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.7353,
+      "lng": -70.1936,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/printmakers-of-cape-cod-celebrating-50-years-of-printmaking/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "galley-west-art-gallery-winter-2026-show-20261210",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "Galley West Art Gallery Winter 2026 Show",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Orleans",
+      "info": "",
+      "price": "",
+      "lat": 41.7901,
+      "lng": -69.9873,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/galley-west-art-gallery-winter-2026-show/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "naturescape-gallery-presents-plein-air-painters-of-the-cape-",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "Naturescape Gallery presents Plein Air Painters of the Cape Cod Art Center",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Brewster",
+      "info": "",
+      "price": "",
+      "lat": 41.7601,
+      "lng": -70.0819,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/naturescape-gallery-presents-plein-air-painters-of-the-cape-cod-art-center/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "holidays-at-highfield-twas-the-night-before-christmas-life-a",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "Holidays at Highfield: \u2019Twas the Night Before Christmas: Life Above & Below Stairs",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/holidays-at-highfield-twas-the-night-before-christmas-life-above-below-stairs/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "holiday-art-craft-market-20261210",
+      "tag": "\ud83e\udd55 MARKET",
+      "category": "market",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "Holiday Art & Craft Market",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/holiday-art-craft-market/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "special-exhibit-we-remember-jfk-jr-20261210",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Thu Dec 10 \u00b7 10:00 AM",
+      "title": "Special Exhibit: We Remember JFK, Jr.",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/special-exhibit-we-remember-jfk-jr/",
+      "start": "2026-12-10T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "yarmouth-town-libraries-book-group-the-vaster-wilds-20261210",
@@ -75,25 +249,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/15800665",
-      "start": "2026-12-10T10:30:00-05:00"
+      "start": "2026-12-10T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
-      "id": "virtual-comic-strips-and-kimchi-cooking-korean-food-made-eas",
-      "tag": "\ud83c\udf74 FOOD & DRINK",
-      "category": "food",
-      "time": "Thu Dec 10 \u00b7 2:00 PM",
-      "title": "Virtual: Comic Strips and Kimchi: Cooking Korean Food Made Easy with Robin Ha",
-      "venue": "Eldredge Public Library",
-      "town": "Chatham",
+      "id": "play-storytime-and-craft-20261210",
+      "tag": "\ud83c\udfad THEATER",
+      "category": "theater",
+      "time": "Thu Dec 10 \u00b7 10:30 AM",
+      "title": "Play, Storytime and Craft",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
       "info": "",
       "price": "",
-      "lat": 41.6815,
-      "lng": -69.9597,
+      "lat": 41.6553,
+      "lng": -70.1331,
       "img": null,
-      "source": "Eldredge Library",
-      "credit": "Eldredge Public Library",
-      "source_url": "https://eldredgelibrary.libcal.com/event/18044259",
-      "start": "2026-12-10T14:00:00-05:00"
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/play-storytime-and-craft-2/2026-12-10/",
+      "start": "2026-12-10T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "thursdays-at-the-movies-steel-magnolias-20261210",
@@ -111,7 +287,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17479496",
-      "start": "2026-12-10T14:00:00-05:00"
+      "start": "2026-12-10T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "storytime-adventures-at-west-yarmouth-20261210",
@@ -129,7 +306,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942654",
-      "start": "2026-12-10T15:30:00-05:00"
+      "start": "2026-12-10T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "circus-classes-youth-performance-troupe-20261210",
@@ -147,7 +325,27 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-youth-performance-troupe-6/",
-      "start": "2026-12-10T16:30:00-05:00"
+      "start": "2026-12-10T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
+    },
+    {
+      "id": "gardens-aglow-20261210",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 4:30 PM",
+      "title": "Gardens Aglow",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/gardens-aglow/",
+      "start": "2026-12-10T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "town-talk-inside-chatham-s-local-government-20261210",
@@ -165,7 +363,84 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16556272",
-      "start": "2026-12-10T17:30:00-05:00"
+      "start": "2026-12-10T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "gorey-letters-a-workshop-20261210",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Thu Dec 10 \u00b7 5:30 PM",
+      "title": "Gorey Letters: A Workshop",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Yarmouth Port",
+      "info": "",
+      "price": "",
+      "lat": 41.7038,
+      "lng": -70.2419,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/gorey-letters-a-workshop-3/",
+      "start": "2026-12-10T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "thursday-jazz-at-the-dan-l-webster-inn-20261210",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Thu Dec 10 \u00b7 5:30 PM",
+      "title": "Thursday Jazz At The Dan'l Webster Inn",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/thursday-jazz-at-the-danl-webster-inn/",
+      "start": "2026-12-10T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "wheel-throwing-with-izzy-thursday-evenings-20261210",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 6:00 PM",
+      "title": "Wheel Throwing with Izzy, Thursday Evenings",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Truro",
+      "info": "",
+      "price": "",
+      "lat": 41.9979,
+      "lng": -70.0492,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/wheel-throwing-with-izzy-thursday-evenings/",
+      "start": "2026-12-10T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "harmonies-by-candlelight-20261210",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 6:00 PM",
+      "title": "Harmonies by Candlelight",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/harmonies-by-candlelight/",
+      "start": "2026-12-10T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "author-talk-with-jq-louise-historic-maps-of-boston-20261210",
@@ -183,7 +458,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/author-talk-with-jq-louise-historic-maps-of-boston/",
-      "start": "2026-12-10T18:30:00-05:00"
+      "start": "2026-12-10T18:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "holiday-duck-hunt-in-the-children-s-room-20261211",
@@ -201,7 +477,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-11/",
-      "start": "2026-12-11T00:00:00+00:00"
+      "start": "2026-12-11T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "holiday-children-s-room-scavenger-hunt-20261211",
@@ -219,7 +496,65 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-7/",
-      "start": "2026-12-11T00:00:00+00:00"
+      "start": "2026-12-11T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "treehouse-kids-makerspace-20261211",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Fri Dec 11",
+      "title": "Treehouse: Kids Makerspace",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/treehouse-kids-makerspace/",
+      "start": "2026-12-11T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "the-hundred-aker-wood-20261210",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 10 \u00b7 7:30 PM",
+      "title": "The Hundred Aker Wood",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Brewster",
+      "info": "",
+      "price": "",
+      "lat": 41.7601,
+      "lng": -70.0819,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/the-hundred-aker-wood/",
+      "start": "2026-12-10T19:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "the-present-of-presence-live-the-moment-members-juried-exhib",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Fri Dec 11 \u00b7 1:00 AM",
+      "title": "The Present of Presence: Live the Moment Members' Juried Exhibition",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.7353,
+      "lng": -70.1936,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/the-present-of-presence-live-the-moment-members-juried-exhibition/",
+      "start": "2026-12-11T01:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20261211",
@@ -237,7 +572,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/16515686",
-      "start": "2026-12-11T09:00:00-05:00"
+      "start": "2026-12-11T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "library-play-group-20261211",
@@ -255,25 +591,65 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-14/",
-      "start": "2026-12-11T10:00:00-05:00"
+      "start": "2026-12-11T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
-      "id": "virtual-presidential-series-with-doodler-heather-rogers-zach",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Fri Dec 11 \u00b7 10:30 AM",
-      "title": "Virtual - Presidential Series with Doodler Heather Rogers: Zachary Taylor",
-      "venue": "Eldredge Public Library",
-      "town": "Chatham",
+      "id": "galley-west-art-gallery-winter-2026-show-20261211",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Fri Dec 11 \u00b7 10:00 AM",
+      "title": "Galley West Art Gallery Winter 2026 Show",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Orleans",
       "info": "",
       "price": "",
-      "lat": 41.6815,
-      "lng": -69.9597,
+      "lat": 41.7901,
+      "lng": -69.9873,
       "img": null,
-      "source": "Eldredge Library",
-      "credit": "Eldredge Public Library",
-      "source_url": "https://eldredgelibrary.libcal.com/event/15648908",
-      "start": "2026-12-11T10:30:00-05:00"
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/galley-west-art-gallery-winter-2026-show/",
+      "start": "2026-12-11T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "holiday-art-craft-market-20261211",
+      "tag": "\ud83e\udd55 MARKET",
+      "category": "market",
+      "time": "Fri Dec 11 \u00b7 10:00 AM",
+      "title": "Holiday Art & Craft Market",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/holiday-art-craft-market/",
+      "start": "2026-12-11T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "special-exhibit-we-remember-jfk-jr-20261211",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Fri Dec 11 \u00b7 10:00 AM",
+      "title": "Special Exhibit: We Remember JFK, Jr.",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/special-exhibit-we-remember-jfk-jr/",
+      "start": "2026-12-11T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "wee-read-storytime-20261211",
@@ -291,7 +667,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813214",
-      "start": "2026-12-11T10:30:00-05:00"
+      "start": "2026-12-11T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "memoir-group-20261211",
@@ -309,7 +686,27 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825755",
-      "start": "2026-12-11T10:30:00-05:00"
+      "start": "2026-12-11T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "transferware-workshop-in-sandwich-20261211",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Fri Dec 11 \u00b7 11:00 AM",
+      "title": "Transferware Workshop in Sandwich",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/transferware-workshop-in-sandwich/",
+      "start": "2026-12-11T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "circus-classes-little-lions-for-ages-3-4-20261211",
@@ -327,7 +724,8 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-little-lions-for-ages-3-4-12/",
-      "start": "2026-12-11T15:30:00-05:00"
+      "start": "2026-12-11T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
     },
     {
       "id": "3-d-hummingbird-craft-20261211",
@@ -345,7 +743,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17841466",
-      "start": "2026-12-11T15:30:00-05:00"
+      "start": "2026-12-11T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "circus-classes-tiny-tent-for-ages-5-6-20261211",
@@ -363,7 +762,179 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-tiny-tent-for-ages-5-6-6/",
-      "start": "2026-12-11T16:30:00-05:00"
+      "start": "2026-12-11T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
+    },
+    {
+      "id": "twilight-hours-holidays-at-highfield-after-dark-20261211",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 4:30 PM",
+      "title": "Twilight Hours: Holidays at Highfield After Dark",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$35",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-2026-5x7-1.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/twilight-hours-12-11-26/",
+      "start": "2026-12-11T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
+    },
+    {
+      "id": "twilight-hours-holidays-at-highfield-after-dark-twas-the-nig",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 4:30 PM",
+      "title": "Twilight Hours: Holidays at Highfield After Dark - Twas the Night Before Christmas: Life Above and Below Stairs",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/twilight-hours-holidays-at-highfield-after-dark-twas-the-night-before-christmas-life-above-and-below-stairs/",
+      "start": "2026-12-11T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "gardens-aglow-20261211",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 4:30 PM",
+      "title": "Gardens Aglow",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/gardens-aglow/",
+      "start": "2026-12-11T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "holiday-swag-making-workshop-with-the-master-gardener-associ",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Fri Dec 11 \u00b7 5:00 PM",
+      "title": "Holiday Swag Making Workshop with the Master Gardener Association of Cape Cod at the OVL",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/holiday-swag-making-workshop-with-the-master-gardener-association-of-cape-cod-at-the-ovl/",
+      "start": "2026-12-11T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "vinyl-listening-lounge-brazilian-funk-soul-cape-symphony-pre",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Fri Dec 11 \u00b7 5:00 PM",
+      "title": "Vinyl Listening Lounge: Brazilian Funk & Soul (Cape Symphony Presents)",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "West Barnstable",
+      "info": "",
+      "price": "",
+      "lat": 41.7,
+      "lng": -70.37,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/vinyl-listening-lounge-brazilian-funk-soul-cape-symphony-presents/",
+      "start": "2026-12-11T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "christmas-stroll-story-time-with-mrs-claus-at-the-ovl-202612",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Fri Dec 11 \u00b7 5:00 PM",
+      "title": "Christmas Stroll Story Time with Mrs. Claus at the OVL",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/christmas-stroll-story-time-with-mrs-claus-at-the-ovl/",
+      "start": "2026-12-11T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "2026-bass-river-artisan-winter-market-20261211",
+      "tag": "\ud83e\udd55 MARKET",
+      "category": "market",
+      "time": "Fri Dec 11 \u00b7 5:00 PM",
+      "title": "2026 Bass River Artisan Winter Market",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/2026-bass-river-artisan-winter-market-2/",
+      "start": "2026-12-11T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "death-bingo-20261211",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 5:00 PM",
+      "title": "Death Bingo!",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t",
+      "start": "2026-12-11T17:00:00.985000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "live-music-with-the-grab-brothers-20261211",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Fri Dec 11 \u00b7 6:00 PM",
+      "title": "Live Music With The Grab Brothers!",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": "https://capecodbeer.com/wp-content/uploads/931686744_1798470412282033_7970588037133460814_n.jpg",
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/live-music-with-the-grab-brothers-3/",
+      "start": "2026-12-11T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:29Z"
     },
     {
       "id": "gingerbread-house-decorating-20261211",
@@ -381,7 +952,8 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/gingerbread-house-decorating",
-      "start": "2026-12-11T18:00:00.479000-05:00"
+      "start": "2026-12-11T18:00:00.479000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "holiday-duck-hunt-in-the-children-s-room-20261212",
@@ -399,7 +971,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-12/",
-      "start": "2026-12-12T00:00:00+00:00"
+      "start": "2026-12-12T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "holiday-children-s-room-scavenger-hunt-20261212",
@@ -417,7 +990,84 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-8/",
-      "start": "2026-12-12T00:00:00+00:00"
+      "start": "2026-12-12T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "christmas-around-the-world-cape-cod-string-quartet-friends-2",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 7:00 PM",
+      "title": "CHRISTMAS AROUND THE WORLD: Cape Cod String Quartet & Friends",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Barnstable",
+      "info": "",
+      "price": "",
+      "lat": 41.7003,
+      "lng": -70.2995,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/christmas-around-the-world-cape-cod-string-quartet-friends/",
+      "start": "2026-12-11T19:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "treehouse-kids-makerspace-20261212",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Sat Dec 12",
+      "title": "Treehouse: Kids Makerspace",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/treehouse-kids-makerspace/",
+      "start": "2026-12-12T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "the-hundred-aker-wood-20261211",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 7:30 PM",
+      "title": "The Hundred Aker Wood",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Brewster",
+      "info": "",
+      "price": "",
+      "lat": 41.7601,
+      "lng": -70.0819,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/the-hundred-aker-wood/",
+      "start": "2026-12-11T19:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "somewhere-between-not-an-ordinary-life-20261211",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 11 \u00b7 7:30 PM",
+      "title": "Somewhere Between: Not An Ordinary Life",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.7353,
+      "lng": -70.1936,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/somewhere-between-not-an-ordinary-life/",
+      "start": "2026-12-11T19:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "mark-hayden-fineman-memorial-chess-tournament-20261212",
@@ -435,7 +1085,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/15941896",
-      "start": "2026-12-12T10:00:00-05:00"
+      "start": "2026-12-12T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "gingerbread-storytime-and-cookie-decorating-20261212",
@@ -453,7 +1104,84 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/gingerbread-storytime-and-cookie-decorating-2/",
-      "start": "2026-12-12T10:00:00-05:00"
+      "start": "2026-12-12T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "galley-west-art-gallery-winter-2026-show-20261212",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Sat Dec 12 \u00b7 10:00 AM",
+      "title": "Galley West Art Gallery Winter 2026 Show",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Orleans",
+      "info": "",
+      "price": "",
+      "lat": 41.7901,
+      "lng": -69.9873,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/galley-west-art-gallery-winter-2026-show/",
+      "start": "2026-12-12T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "2026-bass-river-artisan-winter-market-20261212",
+      "tag": "\ud83e\udd55 MARKET",
+      "category": "market",
+      "time": "Sat Dec 12 \u00b7 10:00 AM",
+      "title": "2026 Bass River Artisan Winter Market",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/2026-bass-river-artisan-winter-market-2/",
+      "start": "2026-12-12T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "hearthwarming-holiday-celebration-at-the-atwood-museum-20261",
+      "tag": "\ud83c\udfaa FESTIVAL",
+      "category": "festival",
+      "time": "Sat Dec 12 \u00b7 10:00 AM",
+      "title": "Hearthwarming Holiday Celebration at the Atwood Museum",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Chatham",
+      "info": "",
+      "price": "",
+      "lat": 41.6815,
+      "lng": -69.9597,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/hearthwarming-holiday-celebration-at-the-atwood-museum-2/",
+      "start": "2026-12-12T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "special-exhibit-we-remember-jfk-jr-20261212",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Sat Dec 12 \u00b7 10:00 AM",
+      "title": "Special Exhibit: We Remember JFK, Jr.",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/special-exhibit-we-remember-jfk-jr/",
+      "start": "2026-12-12T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "market-orleans-2026-12-12",
@@ -489,7 +1217,255 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17941550",
-      "start": "2026-12-12T11:00:00-05:00"
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "building-a-bestseller-with-paul-kemprecos-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 11:00 AM",
+      "title": "Building a Bestseller with Paul Kemprecos",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/building-a-bestseller-with-paul-kemprecos/",
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "building-a-bestseller-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 11:00 AM",
+      "title": "Building a Bestseller",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/building-a-bestseller/",
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "guild-of-harwich-artists-annual-holiday-ornament-sale-202612",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Sat Dec 12 \u00b7 11:00 AM",
+      "title": "Guild of Harwich Artists Annual Holiday Ornament Sale",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Harwich Port",
+      "info": "",
+      "price": "",
+      "lat": 41.6709,
+      "lng": -70.0772,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/guild-of-harwich-artists-annual-holiday-ornament-sale-2/",
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "osterville-christmas-stroll-dog-parade-20261212",
+      "tag": "\ud83c\udfaa FESTIVAL",
+      "category": "festival",
+      "time": "Sat Dec 12 \u00b7 11:00 AM",
+      "title": "Osterville Christmas Stroll Dog Parade!",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/osterville-christmas-stroll-dog-parade/",
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "sea-glass-holiday-trees-workshop-with-blue-anchor-studio-at-",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Sat Dec 12 \u00b7 11:00 AM",
+      "title": "\u2018Sea Glass Holiday Trees\u2019 Workshop with Blue Anchor Studio at the Osterville Village Library",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/sea-glass-holiday-trees-workshop-with-blue-anchor-studio-at-the-osterville-village-library/",
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "made-with-love-winter-watercolor-card-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 11:00 AM",
+      "title": "Made With Love: Winter Watercolor Card",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "West Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.604,
+      "lng": -70.637,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/made-with-love-winter-watercolor-card/",
+      "start": "2026-12-12T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "peasant-bread-basics-with-gail-blakely-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 12:00 PM",
+      "title": "Peasant Bread Basics with Gail Blakely",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$90 \u2013 $100",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Perfect-Peasant-Bread.png",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/peasant-bread-basics-with-gail-blakely/",
+      "start": "2026-12-12T12:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
+    },
+    {
+      "id": "holiday-art-craft-market-20261212",
+      "tag": "\ud83e\udd55 MARKET",
+      "category": "market",
+      "time": "Sat Dec 12 \u00b7 1:00 PM",
+      "title": "Holiday Art & Craft Market",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/holiday-art-craft-market/",
+      "start": "2026-12-12T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "kwanzaa-celebration-20261212",
+      "tag": "\ud83c\udfaa FESTIVAL",
+      "category": "festival",
+      "time": "Sat Dec 12 \u00b7 1:00 PM",
+      "title": "Kwanzaa Celebration",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "West Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.604,
+      "lng": -70.637,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/kwanzaa-celebration/",
+      "start": "2026-12-12T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "the-hundred-aker-wood-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 2:00 PM",
+      "title": "The Hundred Aker Wood",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Brewster",
+      "info": "",
+      "price": "",
+      "lat": 41.7601,
+      "lng": -70.0819,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/the-hundred-aker-wood/",
+      "start": "2026-12-12T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "somewhere-between-not-an-ordinary-life-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 2:00 PM",
+      "title": "Somewhere Between: Not An Ordinary Life",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.7353,
+      "lng": -70.1936,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/somewhere-between-not-an-ordinary-life/",
+      "start": "2026-12-12T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "holiday-getaway-seasonal-flavor-with-a-global-beat-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 2:00 PM",
+      "title": "Holiday Getaway: Seasonal Flavor with a Global Beat",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/holiday-getaway-seasonal-flavor-with-a-global-beat/",
+      "start": "2026-12-12T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "jim-friends-songs-of-the-seasons-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 2:00 PM",
+      "title": "Jim & Friends \"Songs of the Seasons\"",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "North Truro",
+      "info": "",
+      "price": "",
+      "lat": 42.0392,
+      "lng": -70.09,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/jim-friends-songs-of-the-seasons/",
+      "start": "2026-12-12T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "elves-unite-a-holiday-circus-spectacular-20261212",
@@ -507,7 +1483,8 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/elves-unite-a-holiday-circus-spectacular-2/",
-      "start": "2026-12-12T15:00:00-05:00"
+      "start": "2026-12-12T15:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
     },
     {
       "id": "holiday-artisan-market-20261212",
@@ -525,7 +1502,103 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/holiday-artisan-market",
-      "start": "2026-12-12T15:00:00.284000-05:00"
+      "start": "2026-12-12T15:00:00.284000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "truly-emerging-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 4:00 PM",
+      "title": "Truly Emerging",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Orleans",
+      "info": "",
+      "price": "",
+      "lat": 41.7901,
+      "lng": -69.9873,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/truly-emerging/",
+      "start": "2026-12-12T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "northern-lights-celebrate-the-season-with-music-from-norther",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 4:00 PM",
+      "title": "Northern Lights - Celebrate the Season with Music from Northern Climes, from Alaska to the Hebrides to Scandinavia!",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/northern-lights-celebrate-the-season-with-music-from-northern-climes-from-alaska-to-the-hebrides-to-scandinavia/",
+      "start": "2026-12-12T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "gardens-aglow-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 4:30 PM",
+      "title": "Gardens Aglow",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/gardens-aglow/",
+      "start": "2026-12-12T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "bart-weisman-jazz-group-at-the-vine-in-falmouth-20261212",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Sat Dec 12 \u00b7 5:30 PM",
+      "title": "Bart Weisman Jazz Group at The Vine in Falmouth",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/bart-weisman-jazz-group-at-the-vine-in-falmouth/",
+      "start": "2026-12-12T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "live-music-with-funktapuss-20261212",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Sat Dec 12 \u00b7 6:00 PM",
+      "title": "Live Music With Funktapuss!",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": "https://capecodbeer.com/wp-content/uploads/Live-Music-Graphics-3-1.png",
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/live-music-with-funktapuss-3/",
+      "start": "2026-12-12T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:29Z"
     },
     {
       "id": "christmas-tree-lighting-20261212",
@@ -543,7 +1616,103 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/christmas-tree-lighting-2",
-      "start": "2026-12-12T18:30:00.727000-05:00"
+      "start": "2026-12-12T18:30:00.727000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "dashing-through-the-snow-a-christmas-concert-with-the-dashin",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Sat Dec 12 \u00b7 7:30 PM",
+      "title": "Dashing Through the Snow: A Christmas Concert with the Dashing Rock Celtic Trio",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/dashing-through-the-snow-a-christmas-concert-with-the-dashing-rock-celtic-trio/",
+      "start": "2026-12-12T19:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "ana-gasteyer-s-sugar-booze-holiday-spectacular-20261212",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 12 \u00b7 7:30 PM",
+      "title": "Ana Gasteyer's Sugar & Booze Holiday Spectacular",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/ana-gasteyers-sugar-booze-holiday-spectacular/",
+      "start": "2026-12-12T19:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "the-designers-tour-of-holidays-at-highfield-20261213",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sun Dec 13 \u00b7 9:00 AM",
+      "title": "The Designers\u2019 Tour of Holidays at Highfield",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$40 \u2013 $45",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-5x7-Designers-Tour.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/the-designers-tour-12-13-26/",
+      "start": "2026-12-13T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
+    },
+    {
+      "id": "baked-holiday-treats-with-kate-rickard-20261213",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sun Dec 13 \u00b7 12:00 PM",
+      "title": "Baked Holiday Treats with Kate Rickard",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$90 \u2013 $100",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/12-13-26-baked-holiday-treats-frame.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/baked-holiday-treats-2026/",
+      "start": "2026-12-13T12:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
+    },
+    {
+      "id": "vinyl-sundays-20261213",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sun Dec 13 \u00b7 12:00 PM",
+      "title": "Vinyl Sundays",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75",
+      "start": "2026-12-13T12:00:00.561000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "pick-of-the-literature-friends-of-the-spl-book-store-open-20",
@@ -561,7 +1730,27 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/pick-of-the-literature-friends-of-the-spl-book-store-open/",
-      "start": "2026-12-13T12:30:00-05:00"
+      "start": "2026-12-13T12:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "brentwood-brass-concert-20261213",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Sun Dec 13 \u00b7 1:00 PM",
+      "title": "Brentwood Brass Concert",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/brentwood-brass-concert/",
+      "start": "2026-12-13T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "pok-mon-club-20261213",
@@ -579,7 +1768,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942727",
-      "start": "2026-12-13T14:00:00-05:00"
+      "start": "2026-12-13T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "stanley-grimm-a-celtic-cape-cod-christmas-celebration-202612",
+      "tag": "\ud83c\udfaa FESTIVAL",
+      "category": "festival",
+      "time": "Sun Dec 13 \u00b7 3:00 PM",
+      "title": "Stanley & Grimm: A Celtic Cape Cod Christmas Celebration",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/stanley-grimm-a-celtic-cape-cod-christmas-celebration/",
+      "start": "2026-12-13T15:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "yoga-with-lindsay-20261214",
@@ -597,7 +1806,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17848756",
-      "start": "2026-12-14T10:15:00-05:00"
+      "start": "2026-12-14T10:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "s-is-for-storytime-20261214",
@@ -615,7 +1825,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813132",
-      "start": "2026-12-14T10:30:00-05:00"
+      "start": "2026-12-14T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "chatham-writers-02633-20261214",
@@ -633,7 +1844,27 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825725",
-      "start": "2026-12-14T10:30:00-05:00"
+      "start": "2026-12-14T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "toby-s-dog-walking-club-20261214",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Mon Dec 14 \u00b7 11:00 AM",
+      "title": "Toby\u2019s Dog Walking Club",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "FREE",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/TobyWalkingClub.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/toby-dog-walking-club/2026-12-14/",
+      "start": "2026-12-14T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     },
     {
       "id": "crochet-class-crochet-bookmarks-20261214",
@@ -651,7 +1882,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17836971",
-      "start": "2026-12-14T15:00:00-05:00"
+      "start": "2026-12-14T15:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "treehouse-kids-makerspace-20261215",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Tue Dec 15",
+      "title": "Treehouse: Kids Makerspace",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/treehouse-kids-makerspace/",
+      "start": "2026-12-15T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "storytime-adventures-20261215",
@@ -669,7 +1920,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17941636",
-      "start": "2026-12-15T10:00:00-05:00"
+      "start": "2026-12-15T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "silly-goose-storytime-20261215",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Tue Dec 15 \u00b7 10:00 AM",
+      "title": "Silly Goose Storytime",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "West Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.604,
+      "lng": -70.637,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/silly-goose-storytime-2/",
+      "start": "2026-12-15T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "the-learning-series-ernest-hemingway-short-stories-20261215",
@@ -687,43 +1958,46 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/17564071",
-      "start": "2026-12-15T10:30:00-05:00"
+      "start": "2026-12-15T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
-      "id": "reserve-for-staff-20261215",
+      "id": "holiday-craft-in-the-children-s-room-20261215",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Tue Dec 15 \u00b7 1:00 PM",
+      "title": "Holiday Craft in the Children\u2019s Room",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/holiday-craft-in-the-childrens-room/2026-12-15/",
+      "start": "2026-12-15T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "the-servants-tour-of-holidays-at-highfield-20261215",
       "tag": "\ud83d\udcc5 EVENT",
       "category": "event",
-      "time": "Tue Dec 15 \u00b7 1:15 PM",
-      "title": "Reserve for Staff",
-      "venue": "Sandwich Public Library",
-      "town": "Sandwich",
-      "info": "",
-      "price": "",
-      "lat": 41.759,
-      "lng": -70.494,
-      "img": null,
-      "source": "Sandwich Library",
-      "credit": "Sandwich Public Library",
-      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/reserve-for-staff/",
-      "start": "2026-12-15T13:15:00-05:00"
-    },
-    {
-      "id": "virtual-myths-maps-and-matter-a-history-of-the-moon-with-smi",
-      "tag": "\ud83c\udf99\ufe0f TALK",
-      "category": "talk",
       "time": "Tue Dec 15 \u00b7 2:00 PM",
-      "title": "Virtual: Myths, Maps, and Matter: A History of the Moon with Smithsonian Curator Matthew Shindell",
-      "venue": "Eldredge Public Library",
-      "town": "Chatham",
+      "title": "The Servants\u2019 Tour of Holidays at Highfield",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
       "info": "",
-      "price": "",
-      "lat": 41.6815,
-      "lng": -69.9597,
-      "img": null,
-      "source": "Eldredge Library",
-      "credit": "Eldredge Public Library",
-      "source_url": "https://eldredgelibrary.libcal.com/event/18044264",
-      "start": "2026-12-15T14:00:00-05:00"
+      "price": "$40 \u2013 $45",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-5x7-Servants-Tour.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/the-servants-tour-12-15-26/",
+      "start": "2026-12-15T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     },
     {
       "id": "chatham-great-books-discussion-group-20261215",
@@ -741,7 +2015,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825812",
-      "start": "2026-12-15T15:30:00-05:00"
+      "start": "2026-12-15T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "the-friends-of-eldredge-public-library-book-discussion-group",
@@ -759,7 +2034,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825823",
-      "start": "2026-12-15T16:00:00-05:00"
+      "start": "2026-12-15T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "circus-classes-open-skills-for-ages-7-12-20261215",
@@ -777,7 +2053,27 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-open-skills-for-ages-7-12-14/",
-      "start": "2026-12-15T16:15:00-05:00"
+      "start": "2026-12-15T16:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
+    },
+    {
+      "id": "girls-who-code-20261215",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Tue Dec 15 \u00b7 4:30 PM",
+      "title": "Girls Who Code",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/girls-who-code/2026-12-15/",
+      "start": "2026-12-15T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "eager-readers-book-club-20261215",
@@ -795,7 +2091,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/eager-readers-book-club-50/",
-      "start": "2026-12-15T16:30:00-05:00"
+      "start": "2026-12-15T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "west-yarmouth-knitting-group-20261215",
@@ -813,7 +2110,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/15818815",
-      "start": "2026-12-15T17:00:00-05:00"
+      "start": "2026-12-15T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "treehouse-a-craft-open-studio-for-the-grown-ups-20261215",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Tue Dec 15 \u00b7 5:30 PM",
+      "title": "Treehouse: A Craft Open Studio for the Grown-Ups",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/treehouse-a-craft-open-studio-for-the-grown-ups/",
+      "start": "2026-12-15T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "knit-lits-knitting-group-20261215",
@@ -831,7 +2148,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-137/",
-      "start": "2026-12-15T18:00:00-05:00"
+      "start": "2026-12-15T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "cape-cod-healthcare-blood-drive-20261216",
@@ -849,7 +2167,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/cape-cod-healthcare-blood-drive-17/",
-      "start": "2026-12-16T09:30:00-05:00"
+      "start": "2026-12-16T09:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "baby-bookworms-20261216",
@@ -867,7 +2186,46 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813178",
-      "start": "2026-12-16T11:00:00-05:00"
+      "start": "2026-12-16T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "glass-etching-workshop-sandwich-20261216",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Wed Dec 16 \u00b7 11:00 AM",
+      "title": "Glass Etching Workshop (Sandwich)",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/glass-etching-workshop-sandwich-2/",
+      "start": "2026-12-16T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "blood-pressure-and-wellness-checks-20261216",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 16 \u00b7 11:15 AM",
+      "title": "Blood Pressure and Wellness Checks",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/blood-pressure-and-wellness-checks/2026-12-16/",
+      "start": "2026-12-16T11:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "third-wednesday-book-club-20261216",
@@ -885,7 +2243,84 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/third-wednesday-book-club-14/",
-      "start": "2026-12-16T13:15:00-05:00"
+      "start": "2026-12-16T13:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "the-servants-tour-of-holidays-at-highfield-20261216",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 16 \u00b7 2:00 PM",
+      "title": "The Servants\u2019 Tour of Holidays at Highfield",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$40 \u2013 $45",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-5x7-Servants-Tour.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/the-servants-tour-12-16-26/",
+      "start": "2026-12-16T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
+    },
+    {
+      "id": "dpl-book-club-20261216",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 16 \u00b7 2:00 PM",
+      "title": "DPL Book Club",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/dpl-book-club/",
+      "start": "2026-12-16T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "figure-drawing-from-a-live-model-with-joy-george-20261216",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 16 \u00b7 2:00 PM",
+      "title": "Figure Drawing from a Live Model with Joy George",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.7353,
+      "lng": -70.1936,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/figure-drawing-from-a-live-model-with-joy-george/",
+      "start": "2026-12-16T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "books-please-the-edward-gorey-house-book-club-20261216",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 16 \u00b7 4:15 PM",
+      "title": "Books, Please!: The Edward Gorey House Book Club",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Yarmouth Port",
+      "info": "",
+      "price": "",
+      "lat": 41.7038,
+      "lng": -70.2419,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/books-please-the-edward-gorey-house-book-club/",
+      "start": "2026-12-16T16:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "bookworms-20261216",
@@ -903,7 +2338,84 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/bookworms-41/",
-      "start": "2026-12-16T16:30:00-05:00"
+      "start": "2026-12-16T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "gourmet-dining-with-chef-joe-a-christmas-carol-dinner-202612",
+      "tag": "\ud83c\udf74 FOOD & DRINK",
+      "category": "food",
+      "time": "Wed Dec 16 \u00b7 6:00 PM",
+      "title": "Gourmet Dining with Chef Joe: A Christmas Carol Dinner",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/gourmet-dining-with-chef-joe-a-christmas-carol-dinner-2/",
+      "start": "2026-12-16T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "annual-holiday-caroling-20261216",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 16 \u00b7 7:00 PM",
+      "title": "Annual Holiday Caroling",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Yarmouth Port",
+      "info": "",
+      "price": "",
+      "lat": 41.7038,
+      "lng": -70.2419,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/annual-holiday-caroling/",
+      "start": "2026-12-16T19:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "wheel-throwing-for-all-levels-20261217",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 17 \u00b7 9:00 AM",
+      "title": "Wheel Throwing for All Levels",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Truro",
+      "info": "",
+      "price": "",
+      "lat": 41.9979,
+      "lng": -70.0492,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/wheel-throwing-for-all-levels/",
+      "start": "2026-12-17T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "classic-holiday-centerpiece-workshop-with-anna-holmes-202612",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Thu Dec 17 \u00b7 10:00 AM",
+      "title": "Classic Holiday Centerpiece Workshop with Anna Holmes",
+      "venue": "Stomping Grounds II Restaurant at the Iris Hotel",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$75 \u2013 $85",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/12-17-26-Holiday-Centerpiece-frame.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/holiday-centerpiece-2026/",
+      "start": "2026-12-17T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     },
     {
       "id": "weekly-mahjong-open-play-20261217",
@@ -921,7 +2433,27 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/mahjong-open-play-25/",
-      "start": "2026-12-17T10:00:00-05:00"
+      "start": "2026-12-17T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "play-storytime-and-craft-20261217",
+      "tag": "\ud83c\udfad THEATER",
+      "category": "theater",
+      "time": "Thu Dec 17 \u00b7 10:30 AM",
+      "title": "Play, Storytime and Craft",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/play-storytime-and-craft-2/2026-12-17/",
+      "start": "2026-12-17T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "adult-safety-series-with-the-chatham-fire-department-prepari",
@@ -939,7 +2471,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/17011906",
-      "start": "2026-12-17T11:30:00-05:00"
+      "start": "2026-12-17T11:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "storytime-adventures-at-west-yarmouth-20261217",
@@ -957,7 +2490,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942655",
-      "start": "2026-12-17T15:30:00-05:00"
+      "start": "2026-12-17T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "jewelry-with-kim-fix-upcycle-your-old-broken-jewelry-worksho",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Thu Dec 17 \u00b7 4:00 PM",
+      "title": "Jewelry with Kim: Fix & Upcycle Your Old & Broken Jewelry Workshop",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/jewelry-with-kim-fix-upcycle-your-old-broken-jewelry-workshop/",
+      "start": "2026-12-17T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "circus-classes-youth-performance-troupe-20261217",
@@ -975,7 +2528,8 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-youth-performance-troupe-7/",
-      "start": "2026-12-17T16:30:00-05:00"
+      "start": "2026-12-17T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
     },
     {
       "id": "any-book-club-20261217",
@@ -993,7 +2547,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16823548",
-      "start": "2026-12-17T17:15:00-05:00"
+      "start": "2026-12-17T17:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "j-lab-kafl-christmas-book-flood-20261217",
@@ -1011,25 +2566,46 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17864558",
-      "start": "2026-12-17T17:30:00-05:00"
+      "start": "2026-12-17T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
-      "id": "zoom-event-mystery-thriller-book-recommendations-with-author",
-      "tag": "\ud83c\udf99\ufe0f TALK",
-      "category": "talk",
-      "time": "Thu Dec 17 \u00b7 6:30 PM",
-      "title": "Zoom Event: Mystery & Thriller Book Recommendations with author Hank Phillippi Ryan",
-      "venue": "Yarmouth Town Libraries",
-      "town": "Yarmouth",
+      "id": "thursday-jazz-at-the-dan-l-webster-inn-20261217",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Thu Dec 17 \u00b7 5:30 PM",
+      "title": "Thursday Jazz At The Dan'l Webster Inn",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
       "info": "",
       "price": "",
-      "lat": 41.7038,
-      "lng": -70.2286,
+      "lat": 41.759,
+      "lng": -70.494,
       "img": null,
-      "source": "Yarmouth Libraries",
-      "credit": "Yarmouth Town Libraries",
-      "source_url": "https://yarmouthlibraries.libcal.com/event/16338509",
-      "start": "2026-12-17T18:30:00-05:00"
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/thursday-jazz-at-the-danl-webster-inn/",
+      "start": "2026-12-17T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "wheel-throwing-with-izzy-thursday-evenings-20261217",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 17 \u00b7 6:00 PM",
+      "title": "Wheel Throwing with Izzy, Thursday Evenings",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Truro",
+      "info": "",
+      "price": "",
+      "lat": 41.9979,
+      "lng": -70.0492,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/wheel-throwing-with-izzy-thursday-evenings/",
+      "start": "2026-12-17T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20261218",
@@ -1047,7 +2623,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/16515688",
-      "start": "2026-12-18T09:00:00-05:00"
+      "start": "2026-12-18T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "library-play-group-20261218",
@@ -1065,7 +2642,27 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-15/",
-      "start": "2026-12-18T10:00:00-05:00"
+      "start": "2026-12-18T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "kim-savoie-fused-glass-pendant-set-class-in-sandwich-2026121",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 18 \u00b7 10:00 AM",
+      "title": "Kim Savoie: Fused Glass Pendant Set Class in Sandwich",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/kim-savoie-fused-glass-pendant-set-class-in-sandwich/",
+      "start": "2026-12-18T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "wee-read-storytime-20261218",
@@ -1083,7 +2680,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813215",
-      "start": "2026-12-18T10:30:00-05:00"
+      "start": "2026-12-18T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "memoir-group-20261218",
@@ -1101,7 +2699,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825756",
-      "start": "2026-12-18T10:30:00-05:00"
+      "start": "2026-12-18T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "circus-classes-little-lions-for-ages-3-4-20261218",
@@ -1119,7 +2718,8 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-little-lions-for-ages-3-4-13/",
-      "start": "2026-12-18T15:30:00-05:00"
+      "start": "2026-12-18T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
     },
     {
       "id": "circus-classes-tiny-tent-for-ages-5-6-20261218",
@@ -1137,7 +2737,84 @@
       "source": "Payomet",
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/circus-classes-tiny-tent-for-ages-5-6-7/",
-      "start": "2026-12-18T16:30:00-05:00"
+      "start": "2026-12-18T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:28Z"
+    },
+    {
+      "id": "twilight-hours-holidays-at-highfield-after-dark-20261218",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 18 \u00b7 4:30 PM",
+      "title": "Twilight Hours: Holidays at Highfield After Dark",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$35",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-2026-5x7-1.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/twilight-hours-12-18-26/",
+      "start": "2026-12-18T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
+    },
+    {
+      "id": "death-bingo-20261218",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 18 \u00b7 5:00 PM",
+      "title": "Death Bingo!",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t-2p4et",
+      "start": "2026-12-18T17:00:00.810000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "live-music-with-flydown-20261218",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Fri Dec 18 \u00b7 6:00 PM",
+      "title": "Live Music With Flydown!",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": "https://capecodbeer.com/wp-content/uploads/flydown-eb-1.png",
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/live-music-with-flydown-2/",
+      "start": "2026-12-18T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:29Z"
+    },
+    {
+      "id": "relive-the-story-songs-of-the-70s-with-tom-dimenna-vol-1-202",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Dec 18 \u00b7 7:30 PM",
+      "title": "Relive the Story Songs of the '70s with Tom DiMenna Vol. 1",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/relive-the-story-songs-of-the-70s-with-tom-dimenna-vol-1/",
+      "start": "2026-12-18T19:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "musical-discoveries-20261219",
@@ -1155,7 +2832,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/16968612",
-      "start": "2026-12-19T10:00:00-05:00"
+      "start": "2026-12-19T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "make-a-mosaic-workshop-sandwich-20261219",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Sat Dec 19 \u00b7 10:00 AM",
+      "title": "Make a Mosaic Workshop (Sandwich)",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/make-a-mosaic-workshop-sandwich/",
+      "start": "2026-12-19T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
     },
     {
       "id": "market-orleans-2026-12-19",
@@ -1191,7 +2888,84 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16867652",
-      "start": "2026-12-19T11:00:00-05:00"
+      "start": "2026-12-19T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "resin-sea-scape-workshop-with-hammer-stain-at-the-ovl-202612",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Sat Dec 19 \u00b7 11:00 AM",
+      "title": "Resin Sea Scape Workshop with Hammer & Stain at the OVL",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Osterville",
+      "info": "",
+      "price": "",
+      "lat": 41.6281,
+      "lng": -70.3858,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/resin-sea-scape-workshop-with-hammer-stain-at-the-ovl/",
+      "start": "2026-12-19T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "made-with-love-hoop-earrings-20261219",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 19 \u00b7 11:00 AM",
+      "title": "Made With Love: Hoop Earrings",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "West Falmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.604,
+      "lng": -70.637,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/made-with-love-hoop-earrings/",
+      "start": "2026-12-19T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:41Z"
+    },
+    {
+      "id": "a-very-merry-market-20261219",
+      "tag": "\ud83e\udd55 MARKET",
+      "category": "market",
+      "time": "Sat Dec 19 \u00b7 12:00 PM",
+      "title": "A Very Merry Market!",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": "https://capecodbeer.com/wp-content/uploads/935474089_1591032303061595_1877990550136563307_n.jpg",
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/a-very-merry-market-3/",
+      "start": "2026-12-19T12:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:29Z"
+    },
+    {
+      "id": "holiday-concert-with-cape-cod-saxtet-20261219",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Sat Dec 19 \u00b7 12:30 PM",
+      "title": "Holiday Concert with Cape Cod Saxtet",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/holiday-concert-with-cape-cod-saxtet/",
+      "start": "2026-12-19T12:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "festive-family-movie-afternoon-20261219",
@@ -1209,7 +2983,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/festive-family-movie-afternoon-5/",
-      "start": "2026-12-19T13:30:00-05:00"
+      "start": "2026-12-19T13:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "christmas-pajamas-pinot-day-20261219",
@@ -1227,7 +3002,8 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/christmas-pajamas-pinot",
-      "start": "2026-12-19T15:00:00.881000-05:00"
+      "start": "2026-12-19T15:00:00.881000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "live-music-with-liam-jonny-20261219",
@@ -1245,7 +3021,8 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/exwlrrt7bse6reegfrh78c9f52kktg",
-      "start": "2026-12-19T16:00:00.870000-05:00"
+      "start": "2026-12-19T16:00:00.870000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "gingerbread-house-decorating-20261219",
@@ -1263,7 +3040,46 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/gingerbread-house-decorating-1",
-      "start": "2026-12-19T17:00:00.405000-05:00"
+      "start": "2026-12-19T17:00:00.405000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "local-s-christmas-party-with-the-boston-naturals-20261219",
+      "tag": "\ud83c\udf74 FOOD & DRINK",
+      "category": "food",
+      "time": "Sat Dec 19 \u00b7 6:00 PM",
+      "title": "Local\u2019s Christmas Party with The Boston Naturals!",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": "https://capecodbeer.com/wp-content/uploads/926129607_1599091308922361_114340615631508879_n.jpg",
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/live-music-with-boston-naturals-7/",
+      "start": "2026-12-19T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:29Z"
+    },
+    {
+      "id": "the-servants-tour-of-holidays-at-highfield-20261220",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sun Dec 20 \u00b7 9:00 AM",
+      "title": "The Servants\u2019 Tour of Holidays at Highfield",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$40 \u2013 $45",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Holidays-at-Highfield-5x7-Servants-Tour.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/the-servants-tour-12-20-26/",
+      "start": "2026-12-20T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     },
     {
       "id": "yoga-with-lindsay-20261221",
@@ -1281,7 +3097,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17848840",
-      "start": "2026-12-21T10:15:00-05:00"
+      "start": "2026-12-21T10:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "drop-in-seasonal-storytime-20261221",
@@ -1299,7 +3116,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813133",
-      "start": "2026-12-21T10:30:00-05:00"
+      "start": "2026-12-21T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "chatham-writers-02633-20261221",
@@ -1317,7 +3135,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825726",
-      "start": "2026-12-21T10:30:00-05:00"
+      "start": "2026-12-21T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "storytime-adventures-20261222",
@@ -1335,7 +3154,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17941638",
-      "start": "2026-12-22T10:00:00-05:00"
+      "start": "2026-12-22T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "caregivers-support-group-alzheimer-s-family-support-center-2",
@@ -1353,7 +3173,27 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16251376",
-      "start": "2026-12-22T10:30:00-05:00"
+      "start": "2026-12-22T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "holiday-craft-in-the-children-s-room-20261222",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Tue Dec 22 \u00b7 1:00 PM",
+      "title": "Holiday Craft in the Children\u2019s Room",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/holiday-craft-in-the-childrens-room/2026-12-22/",
+      "start": "2026-12-22T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "senior-center-book-club-my-beloved-20261222",
@@ -1371,7 +3211,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/15800722",
-      "start": "2026-12-22T14:00:00-05:00"
+      "start": "2026-12-22T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "lantern-craft-for-a-winter-night-20261222",
@@ -1389,7 +3230,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17838077",
-      "start": "2026-12-22T15:00:00-05:00"
+      "start": "2026-12-22T15:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "scrabble-open-play-20261222",
@@ -1407,7 +3249,27 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-13/",
-      "start": "2026-12-22T16:00:00-05:00"
+      "start": "2026-12-22T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "girls-who-code-20261222",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Tue Dec 22 \u00b7 4:30 PM",
+      "title": "Girls Who Code",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/girls-who-code/2026-12-22/",
+      "start": "2026-12-22T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "west-yarmouth-knitting-group-20261222",
@@ -1425,7 +3287,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/15818816",
-      "start": "2026-12-22T17:00:00-05:00"
+      "start": "2026-12-22T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "knit-lits-knitting-group-20261222",
@@ -1443,7 +3306,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-138/",
-      "start": "2026-12-22T18:00:00-05:00"
+      "start": "2026-12-22T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "baby-bookworms-20261223",
@@ -1461,25 +3325,46 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813179",
-      "start": "2026-12-23T11:00:00-05:00"
+      "start": "2026-12-23T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
-      "id": "libraries-closing-at-4-00-p-m-20261224",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
+      "id": "brewery-closed-12-24-12-25-merry-christmas-20261224",
+      "tag": "\ud83c\udf74 FOOD & DRINK",
+      "category": "food",
       "time": "Thu Dec 24",
-      "title": "Libraries closing at 4:00 p.m.",
-      "venue": "Yarmouth Town Libraries",
-      "town": "Yarmouth",
+      "title": "BREWERY CLOSED 12/24 + 12/25: Merry Christmas!",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
       "info": "",
       "price": "",
-      "lat": 41.7038,
-      "lng": -70.2286,
+      "lat": 41.652,
+      "lng": -70.2828,
       "img": null,
-      "source": "Yarmouth Libraries",
-      "credit": "Yarmouth Town Libraries",
-      "source_url": "https://yarmouthlibraries.libcal.com/event/18110843",
-      "start": "2026-12-24T00:00:00+00:00"
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/brewery-closed-merry-christmas/",
+      "start": "2026-12-24T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:29Z"
+    },
+    {
+      "id": "play-storytime-and-craft-20261224",
+      "tag": "\ud83c\udfad THEATER",
+      "category": "theater",
+      "time": "Thu Dec 24 \u00b7 10:30 AM",
+      "title": "Play, Storytime and Craft",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/play-storytime-and-craft-2/2026-12-24/",
+      "start": "2026-12-24T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "market-orleans-2026-12-26",
@@ -1500,6 +3385,25 @@
       "img": null
     },
     {
+      "id": "vinyl-bingo-20261226",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Dec 26 \u00b7 4:00 PM",
+      "title": "Vinyl Bingo",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/28/vinyl-bingo-86sza",
+      "start": "2026-12-26T16:00:00.569000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
       "id": "live-music-with-liam-jonny-20261226",
       "tag": "\ud83c\udfb5 LIVE MUSIC",
       "category": "music",
@@ -1515,7 +3419,27 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/ckg68pn3k2g88ygf6mg85fccttj94a",
-      "start": "2026-12-26T16:00:00.975000-05:00"
+      "start": "2026-12-26T16:00:00.975000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "vinyl-sundays-20261227",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sun Dec 27 \u00b7 12:00 PM",
+      "title": "Vinyl Sundays",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd",
+      "start": "2026-12-27T12:00:00.469000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "live-music-with-clyde-mitchell-leaman-20261227",
@@ -1533,7 +3457,27 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/k726sxbbhxjgxx8jpsrkezghy94xre",
-      "start": "2026-12-27T15:00:00.786000-05:00"
+      "start": "2026-12-27T15:00:00.786000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "brewery-open-dec-28-dec-30th-12-7-pm-school-vaca-20261228",
+      "tag": "\ud83c\udf74 FOOD & DRINK",
+      "category": "food",
+      "time": "Mon Dec 28",
+      "title": "BREWERY OPEN Dec. 28-Dec. 30th 12-7 PM: School Vaca",
+      "venue": "Cape Cod Beer",
+      "town": "Hyannis",
+      "info": "",
+      "price": "",
+      "lat": 41.652,
+      "lng": -70.2828,
+      "img": null,
+      "source": "Cape Cod Beer",
+      "credit": "Cape Cod Beer",
+      "source_url": "https://capecodbeer.com/event/brewery-open-12-7-pm-school-vaca/",
+      "start": "2026-12-28T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:29Z"
     },
     {
       "id": "chatham-writers-02633-20261228",
@@ -1551,7 +3495,27 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16825727",
-      "start": "2026-12-28T10:30:00-05:00"
+      "start": "2026-12-28T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "toby-s-dog-walking-club-20261228",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Mon Dec 28 \u00b7 11:00 AM",
+      "title": "Toby\u2019s Dog Walking Club",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "FREE",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/TobyWalkingClub.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/toby-dog-walking-club/2026-12-28/",
+      "start": "2026-12-28T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     },
     {
       "id": "my-own-creation-club-20261228",
@@ -1569,25 +3533,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942704",
-      "start": "2026-12-28T12:00:00-05:00"
-    },
-    {
-      "id": "school-vacation-week-20261229",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Tue Dec 29",
-      "title": "School Vacation Week",
-      "venue": "Sandwich Public Library",
-      "town": "Sandwich",
-      "info": "",
-      "price": "",
-      "lat": 41.759,
-      "lng": -70.494,
-      "img": null,
-      "source": "Sandwich Library",
-      "credit": "Sandwich Public Library",
-      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/school-vacation-week-5/",
-      "start": "2026-12-29T00:00:00+00:00"
+      "start": "2026-12-28T12:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "storytime-adventures-20261229",
@@ -1605,7 +3552,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17941639",
-      "start": "2026-12-29T10:00:00-05:00"
+      "start": "2026-12-29T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "music-wiggles-and-giggles-20261229",
@@ -1623,7 +3571,46 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-151/",
-      "start": "2026-12-29T10:00:00-05:00"
+      "start": "2026-12-29T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "holiday-craft-in-the-children-s-room-20261229",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Tue Dec 29 \u00b7 1:00 PM",
+      "title": "Holiday Craft in the Children\u2019s Room",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/holiday-craft-in-the-childrens-room/2026-12-29/",
+      "start": "2026-12-29T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "girls-who-code-20261229",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Tue Dec 29 \u00b7 4:30 PM",
+      "title": "Girls Who Code",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/girls-who-code/2026-12-29/",
+      "start": "2026-12-29T16:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "west-yarmouth-knitting-group-20261229",
@@ -1641,7 +3628,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/15818817",
-      "start": "2026-12-29T17:00:00-05:00"
+      "start": "2026-12-29T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "knit-lits-knitting-group-20261229",
@@ -1659,7 +3647,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-139/",
-      "start": "2026-12-29T18:00:00-05:00"
+      "start": "2026-12-29T18:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "little-elves-craft-corner-20261230",
@@ -1677,7 +3666,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18028037",
-      "start": "2026-12-30T11:00:00-05:00"
+      "start": "2026-12-30T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "lego-fun-elevated-20261230",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Dec 30 \u00b7 11:00 AM",
+      "title": "LEGO Fun Elevated",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/lego-fun-elevated/",
+      "start": "2026-12-30T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "new-year-s-eve-light-bright-bike-ride-20261231",
@@ -1695,25 +3704,8 @@
       "source": "Provincetown",
       "credit": "Provincetown Chamber of Commerce",
       "source_url": "https://ptownchamber.com/events/new-years-eve-light-bright-bike-ride/",
-      "start": "2026-12-31T00:00:00+00:00"
-    },
-    {
-      "id": "library-is-closed-20261231",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Thu Dec 31",
-      "title": "Library is Closed",
-      "venue": "Eldredge Public Library",
-      "town": "Chatham",
-      "info": "",
-      "price": "",
-      "lat": 41.6815,
-      "lng": -69.9597,
-      "img": null,
-      "source": "Eldredge Library",
-      "credit": "Eldredge Public Library",
-      "source_url": "https://eldredgelibrary.libcal.com/event/18031573",
-      "start": "2026-12-31T00:00:00+00:00"
+      "start": "2026-12-31T00:00:00+00:00",
+      "seen_at": "2026-12-10T21:26:21Z"
     },
     {
       "id": "noon-years-eve-party-for-middle-graders-20261231",
@@ -1731,7 +3723,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/reserve-for-childrens-program/",
-      "start": "2026-12-31T11:00:00-05:00"
+      "start": "2026-12-31T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "noon-years-eve-party-20261231",
@@ -1749,7 +3742,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942722",
-      "start": "2026-12-31T11:30:00-05:00"
+      "start": "2026-12-31T11:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "live-music-with-liam-jonny-20261231",
@@ -1767,7 +3761,27 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/jcbpcpsrykgyhpr6gx7e276dek9d3c",
-      "start": "2026-12-31T17:00:00.877000-05:00"
+      "start": "2026-12-31T17:00:00.877000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "new-year-s-eve-at-uncommoner-hotel-20261231",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Thu Dec 31 \u00b7 9:00 PM",
+      "title": "New Year's Eve at Uncommoner Hotel",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/12/31/new-years-eve-at-uncommoner-hotel",
+      "start": "2026-12-31T21:00:00.095000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "live-music-with-cylde-mitchell-leaman-20270101",
@@ -1785,7 +3799,27 @@
       "source": "Cape Cod Winery",
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/live-music-with-cylde-mitchell-leaman",
-      "start": "2027-01-01T16:00:00.537000-05:00"
+      "start": "2027-01-01T16:00:00.537000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "ultimate-death-bingo-20270101",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Jan 1 \u00b7 5:00 PM",
+      "title": "Ultimate Death Bingo!",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-alzbp",
+      "start": "2027-01-01T17:00:00.535000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "market-orleans-2027-01-02",
@@ -1806,6 +3840,63 @@
       "img": null
     },
     {
+      "id": "pokemon-club-20270102",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Jan 2 \u00b7 11:00 AM",
+      "title": "Pokemon Club",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/pokemon-club/2027-01-02/",
+      "start": "2027-01-02T11:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "vinyl-sundays-20270103",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sun Jan 3 \u00b7 12:00 PM",
+      "title": "Vinyl Sundays",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.69,
+      "lng": -70.15,
+      "img": null,
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd-w8zra",
+      "start": "2027-01-03T12:00:00.224000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
+    },
+    {
+      "id": "yoga-with-lindsay-20270104",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Mon Jan 4 \u00b7 10:15 AM",
+      "title": "Yoga with Lindsay",
+      "venue": "South Yarmouth Library",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Yarmouth Libraries",
+      "credit": "Yarmouth Town Libraries",
+      "source_url": "https://yarmouthlibraries.libcal.com/event/17879692",
+      "start": "2027-01-04T10:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
       "id": "s-is-for-storytime-20270104",
       "tag": "\ud83d\udcc5 EVENT",
       "category": "event",
@@ -1821,7 +3912,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813135",
-      "start": "2027-01-04T10:30:00-05:00"
+      "start": "2027-01-04T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "scrabble-open-play-20270105",
@@ -1839,7 +3931,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-14/",
-      "start": "2027-01-05T16:00:00-05:00"
+      "start": "2027-01-05T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "lap-babies-20270106",
@@ -1857,7 +3950,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-90/",
-      "start": "2027-01-06T09:45:00-05:00"
+      "start": "2027-01-06T09:45:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "cookbook-club-potluck-20270106",
@@ -1875,7 +3969,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17903609",
-      "start": "2027-01-06T16:00:00-05:00"
+      "start": "2027-01-06T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "teen-book-club-20270106",
@@ -1893,7 +3988,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/teen-book-club-19/",
-      "start": "2027-01-06T19:00:00-05:00"
+      "start": "2027-01-06T19:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270107",
@@ -1911,7 +4007,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-130/",
-      "start": "2027-01-07T10:00:00-05:00"
+      "start": "2027-01-07T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "weekly-mahjong-open-play-20270107",
@@ -1929,7 +4026,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-78/",
-      "start": "2027-01-07T10:00:00-05:00"
+      "start": "2027-01-07T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "beaded-jewelry-with-lotus-beads-20270107",
@@ -1947,7 +4045,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17733552",
-      "start": "2027-01-07T13:00:00-05:00"
+      "start": "2027-01-07T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20270108",
@@ -1965,7 +4064,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053282",
-      "start": "2027-01-08T09:00:00-05:00"
+      "start": "2027-01-08T09:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "yarmouth-select-board-member-mark-forest-20270108",
@@ -1983,7 +4083,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053251",
-      "start": "2027-01-08T10:00:00-05:00"
+      "start": "2027-01-08T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "wee-read-storytime-20270108",
@@ -2001,7 +4102,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813218",
-      "start": "2027-01-08T10:30:00-05:00"
+      "start": "2027-01-08T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "memoir-group-20270108",
@@ -2019,25 +4121,27 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/17856786",
-      "start": "2027-01-08T10:30:00-05:00"
+      "start": "2027-01-08T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
-      "id": "zoom-event-beyond-the-spine-series-on-writing-writing-queer-",
-      "tag": "\ud83c\udf99\ufe0f TALK",
-      "category": "talk",
-      "time": "Sat Jan 9 \u00b7 10:00 AM",
-      "title": "Zoom Event: Beyond the Spine Series on Writing: Writing Queer Sci/Fi Fantasy 101 with author Everina Maxwell",
-      "venue": "Yarmouth Town Libraries",
-      "town": "Yarmouth",
+      "id": "death-bingo-20270108",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Fri Jan 8 \u00b7 5:00 PM",
+      "title": "Death Bingo!",
+      "venue": "Devil's Purse",
+      "town": "South Dennis",
       "info": "",
       "price": "",
-      "lat": 41.7038,
-      "lng": -70.2286,
+      "lat": 41.69,
+      "lng": -70.15,
       "img": null,
-      "source": "Yarmouth Libraries",
-      "credit": "Yarmouth Town Libraries",
-      "source_url": "https://yarmouthlibraries.libcal.com/event/18071748",
-      "start": "2027-01-09T10:00:00-05:00"
+      "source": "Devil's Purse",
+      "credit": "Devil's Purse",
+      "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t-2p4et-w4ctl",
+      "start": "2027-01-08T17:00:00.616000-05:00",
+      "seen_at": "2026-12-10T21:26:32Z"
     },
     {
       "id": "saturday-storytime-20270109",
@@ -2055,7 +4159,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/saturday-storytime/",
-      "start": "2027-01-09T10:00:00-05:00"
+      "start": "2027-01-09T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "market-orleans-2027-01-09",
@@ -2091,7 +4196,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17542116",
-      "start": "2027-01-10T14:00:00-05:00"
+      "start": "2027-01-10T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "s-is-for-storytime-20270111",
@@ -2109,7 +4215,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16813136",
-      "start": "2027-01-11T10:30:00-05:00"
+      "start": "2027-01-11T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "easy-meals-for-for-one-or-two-20270111",
@@ -2127,7 +4234,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18011781",
-      "start": "2027-01-11T15:00:00-05:00"
+      "start": "2027-01-11T15:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "toddler-storytime-20270112",
@@ -2145,25 +4253,46 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-83/",
-      "start": "2027-01-12T10:30:00-05:00"
+      "start": "2027-01-12T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
-      "id": "zoom-event-historical-fiction-recommendations-with-bestselli",
-      "tag": "\ud83c\udf99\ufe0f TALK",
-      "category": "talk",
-      "time": "Tue Jan 12 \u00b7 6:30 PM",
-      "title": "Zoom Event: Historical Fiction Recommendations with Bestselling Authors",
-      "venue": "Yarmouth Town Libraries",
-      "town": "Yarmouth",
+      "id": "crusader-tech-fair-20270112",
+      "tag": "\ud83c\udfaa FESTIVAL",
+      "category": "festival",
+      "time": "Tue Jan 12 \u00b7 12:00 PM",
+      "title": "Crusader Tech Fair",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
       "info": "",
       "price": "",
-      "lat": 41.7038,
-      "lng": -70.2286,
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/crusader-tech-fair/2027-01-12/",
+      "start": "2027-01-12T12:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "writing-group-led-by-judith-partelow-20270112",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Tue Jan 12 \u00b7 1:00 PM",
+      "title": "Writing Group Led By Judith Partelow",
+      "venue": "South Yarmouth Library",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
       "img": null,
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
-      "source_url": "https://yarmouthlibraries.libcal.com/event/17963758",
-      "start": "2027-01-12T18:30:00-05:00"
+      "source_url": "https://yarmouthlibraries.libcal.com/event/17711602",
+      "start": "2027-01-12T13:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "lap-babies-20270113",
@@ -2181,7 +4310,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-91/",
-      "start": "2027-01-13T09:45:00-05:00"
+      "start": "2027-01-13T09:45:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "5th-and-6th-grade-mcba-book-discussion-20270113",
@@ -2199,7 +4329,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/5th-and-6th-grade-mcba-book-discussion-5/",
-      "start": "2027-01-13T17:00:00-05:00"
+      "start": "2027-01-13T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270114",
@@ -2217,7 +4348,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-131/",
-      "start": "2027-01-14T10:00:00-05:00"
+      "start": "2027-01-14T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "yarmouth-town-libraries-book-group-harlem-shuffle-20270114",
@@ -2235,7 +4367,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17522600",
-      "start": "2027-01-14T10:30:00-05:00"
+      "start": "2027-01-14T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "thursdays-at-the-movies-dirty-rotten-scoundrels-20270114",
@@ -2253,7 +4386,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18144792",
-      "start": "2027-01-14T14:00:00-05:00"
+      "start": "2027-01-14T14:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "library-play-group-20270115",
@@ -2271,7 +4405,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-16/",
-      "start": "2027-01-15T10:00:00-05:00"
+      "start": "2027-01-15T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "modern-calligraphy-20270115",
@@ -2289,7 +4424,27 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18129243",
-      "start": "2027-01-15T15:00:00-05:00"
+      "start": "2027-01-15T15:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
+    },
+    {
+      "id": "select-board-drop-in-office-hours-20270116",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Jan 16 \u00b7 10:00 AM",
+      "title": "Select Board Drop-In Office Hours",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/select-board-drop-in-office-hours-5/",
+      "start": "2027-01-16T10:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
     },
     {
       "id": "market-orleans-2027-01-16",
@@ -2325,7 +4480,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-84/",
-      "start": "2027-01-19T10:30:00-05:00"
+      "start": "2027-01-19T10:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "chatham-great-books-discussion-group-20270119",
@@ -2343,7 +4499,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/17856904",
-      "start": "2027-01-19T15:30:00-05:00"
+      "start": "2027-01-19T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "scrabble-open-play-20270119",
@@ -2361,7 +4518,8 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-15/",
-      "start": "2027-01-19T16:00:00-05:00"
+      "start": "2027-01-19T16:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "lap-babies-20270120",
@@ -2379,7 +4537,65 @@
       "source": "Sandwich Library",
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-92/",
-      "start": "2027-01-20T09:45:00-05:00"
+      "start": "2027-01-20T09:45:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "blood-pressure-and-wellness-checks-20270120",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Jan 20 \u00b7 11:15 AM",
+      "title": "Blood Pressure and Wellness Checks",
+      "venue": "Dennis Public Library",
+      "town": "Dennisport",
+      "info": "",
+      "price": "",
+      "lat": 41.6553,
+      "lng": -70.1331,
+      "img": null,
+      "source": "Dennis Library",
+      "credit": "Dennis Public Library",
+      "source_url": "https://dennispubliclibrary.org/event/blood-pressure-and-wellness-checks/2027-01-20/",
+      "start": "2027-01-20T11:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:39Z"
+    },
+    {
+      "id": "preschool-picnic-storytime-20270120",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Jan 20 \u00b7 12:30 PM",
+      "title": "Preschool Picnic Storytime",
+      "venue": "Sandwich Public Library",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Sandwich Library",
+      "credit": "Sandwich Public Library",
+      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/preschool-picnic-storytime-10/",
+      "start": "2027-01-20T12:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
+    },
+    {
+      "id": "third-wednesday-book-club-20270120",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Wed Jan 20 \u00b7 1:15 PM",
+      "title": "Third Wednesday Book Club",
+      "venue": "Sandwich Public Library",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Sandwich Library",
+      "credit": "Sandwich Public Library",
+      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/third-wednesday-book-club-15/",
+      "start": "2027-01-20T13:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:40Z"
     },
     {
       "id": "sound-journey-20270120",
@@ -2397,7 +4613,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18059900",
-      "start": "2027-01-20T17:30:00-05:00"
+      "start": "2027-01-20T17:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "bookteasers-20270121",
@@ -2415,7 +4632,8 @@
       "source": "Yarmouth Libraries",
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17812114",
-      "start": "2027-01-21T15:30:00-05:00"
+      "start": "2027-01-21T15:30:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "any-book-club-20270121",
@@ -2433,7 +4651,8 @@
       "source": "Eldredge Library",
       "credit": "Eldredge Public Library",
       "source_url": "https://eldredgelibrary.libcal.com/event/16823549",
-      "start": "2027-01-21T17:15:00-05:00"
+      "start": "2027-01-21T17:15:00-05:00",
+      "seen_at": "2026-12-10T21:26:38Z"
     },
     {
       "id": "market-orleans-2027-01-23",
@@ -2452,6 +4671,25 @@
       "credit": "Orleans Farmers Market",
       "source_url": "https://www.orleansfarmersmarket.org",
       "img": null
+    },
+    {
+      "id": "the-11th-annual-robert-burns-supper-20270123",
+      "tag": "\ud83d\udcc5 EVENT",
+      "category": "event",
+      "time": "Sat Jan 23 \u00b7 5:00 PM",
+      "title": "The 11th Annual Robert Burns Supper",
+      "venue": "Highfield Hall",
+      "town": "Falmouth",
+      "info": "",
+      "price": "$140 \u2013 $150",
+      "lat": 41.5515,
+      "lng": -70.6148,
+      "img": "https://highfieldhallandgardens.org/wp-content/uploads/Robert-Burns-2026.jpg",
+      "source": "Highfield Hall",
+      "credit": "Highfield Hall & Gardens",
+      "source_url": "https://highfieldhallandgardens.org/event/robert-burns-2027/",
+      "start": "2027-01-23T17:00:00-05:00",
+      "seen_at": "2026-12-10T21:26:30Z"
     }
   ]
 }
