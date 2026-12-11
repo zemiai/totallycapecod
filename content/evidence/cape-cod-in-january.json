@@ -1,0 +1,805 @@
+{
+ "slug": "cape-cod-in-january",
+ "article_updated": "2026-12-11",
+ "saved": "2026-12-11",
+ "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00094720&format=json&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL,MLY-TAVG-NORMAL,MLY-PRCP-NORMAL&includeStationName=true",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "U.S. Climate Normals 1991–2020, monthly: Hyannis Barnstable Muni AP (USW00094720)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "{\"DATE\":\"01\",\"MLY-TAVG-NORMAL\":\"    32.0\",\"MLY-TMIN-NORMAL\":\"    24.1\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.90\",\"MLY-TMAX-NORMAL\":\"    39.9\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "January normals at Hyannis: avg high 39.9 F, low 24.1 F, mean 32.0 F, precipitation 3.90 in"
+    },
+    {
+     "quote": "{\"DATE\":\"02\",\"MLY-TAVG-NORMAL\":\"    32.9\",\"MLY-TMIN-NORMAL\":\"    24.8\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    3.17\",\"MLY-TMAX-NORMAL\":\"    41.0\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "February normals: avg high 41.0 F, low 24.8 F, precipitation 3.17 in"
+    },
+    {
+     "quote": "{\"DATE\":\"12\",\"MLY-TAVG-NORMAL\":\"    37.2\",\"MLY-TMIN-NORMAL\":\"    29.3\",\"STATION\":\"USW00094720\",\"MLY-PRCP-NORMAL\":\"    4.68\",\"MLY-TMAX-NORMAL\":\"    45.2\",\"NAME\":\"HYANNIS BARNSTABLE MUNI AP, MA US\"}",
+     "supports": "December normals: avg high 45.2 F, low 29.3 F, precipitation 4.68 in"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USC00193821&format=json&dataTypes=MLY-SNOW-NORMAL&includeStationName=true",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "U.S. Climate Normals 1991–2020, monthly snowfall: Hyannis (USC00193821)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "{\"DATE\":\"01\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     9.5\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "January normal snowfall at Hyannis co-op station: 9.5 in (highest month)"
+    },
+    {
+     "quote": "{\"DATE\":\"02\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     6.3\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "February normal snowfall: 6.3 in"
+    },
+    {
+     "quote": "{\"DATE\":\"12\",\"STATION\":\"USC00193821\",\"MLY-SNOW-NORMAL\":\"     2.1\",\"NAME\":\"HYANNIS, MA US\"}",
+     "supports": "December normal snowfall: 2.1 in"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-01&coords=41.65,-70.28&tz=-5",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: January 1, 2027, Hyannis area",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"07:08\" ... \"phen\": \"Set\", \"time\": \"16:21\" ... \"phen\": \"End Civil Twilight\", \"time\": \"16:53\"",
+     "supports": "Jan 1, 2027, Hyannis, EST: sunrise 7:08 AM, sunset 4:21 PM, civil twilight ends 4:53 PM"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-15&coords=41.65,-70.28&tz=-5",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: January 15, 2027, Hyannis area",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"07:06\" ... \"phen\": \"Set\", \"time\": \"16:36\" ... \"phen\": \"End Civil Twilight\", \"time\": \"17:06\"",
+     "supports": "Jan 15, 2027, Hyannis, EST: sunrise 7:06 AM, sunset 4:36 PM, civil twilight ends 5:06 PM"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-31&coords=41.65,-70.28&tz=-5",
+   "publisher": "U.S. Naval Observatory, Astronomical Applications Department",
+   "title": "Sun and Moon Data for One Day: January 31, 2027, Hyannis area",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "\"phen\": \"Rise\", \"time\": \"06:54\" ... \"phen\": \"Set\", \"time\": \"16:55\" ... \"phen\": \"End Civil Twilight\", \"time\": \"17:25\"",
+     "supports": "Jan 31, 2027, Hyannis, EST: sunrise 6:54 AM, sunset 4:55 PM, civil twilight ends 5:25 PM"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "url": "https://www.weather.gov/safety/winter-noreaster",
+   "publisher": "NOAA National Weather Service",
+   "title": "Nor'easters",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "may occur at any time of year but are most frequent and most violent between September and April",
+     "supports": "Nor'easters most frequent and violent September-April"
+    },
+    {
+     "quote": "so called because the winds over the coastal area are typically from the northeast",
+     "supports": "Origin of the name"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "url": "https://www.nps.gov/caco/planyourvisit/hours.htm",
+   "publisher": "National Park Service, Cape Cod National Seashore",
+   "title": "Operating Hours & Seasons",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Cape Cod National Seashore is open year-round.",
+     "supports": "Seashore open year-round"
+    },
+    {
+     "quote": "From November through April, some visitor facilities are closed.",
+     "supports": "Some facilities closed November-April"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "url": "https://www.nps.gov/caco/planyourvisit/conditions.htm",
+   "publisher": "National Park Service, Cape Cod National Seashore",
+   "title": "Current Park Conditions",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Salt Pond Visitor Center Open: Staff and volunteers are on duty to assist with orientation information and provide maps and brochures. Films and exhibits are available. Open 9 am to 4:30 pm.",
+     "supports": "Salt Pond Visitor Center open 9 AM-4:30 PM"
+    },
+    {
+     "quote": "Province Lands Visitor Center Closed: The visitor center has closed for the season. ... Open: Restrooms in the parking area are open year-round.",
+     "supports": "Province Lands VC closed; parking-area restrooms open year-round"
+    },
+    {
+     "quote": "Closed: Restrooms and showers Closed: Beach entrance fee collection and annual pass sales have ended for the season.",
+     "supports": "Beaches open, fee collection ended (beaches listed: Coast Guard, Nauset Light, Marconi, Head of the Meadow, Race Point, Herring Cove)"
+    },
+    {
+     "quote": "Head of the Meadow Beach Open: Vault toilets in parking lot are open year-round. ... Herring Cove Beach Open: Vault toilets in parking lot are open year-round.",
+     "supports": "Vault toilets open year-round at two lots"
+    },
+    {
+     "quote": "Open: All eleven walking trails in the park are open for use. ... Open: All three bike trails in the park are open for use.",
+     "supports": "All trails open"
+    },
+    {
+     "quote": "Leashed pets are permitted on Head of the Meadow Bike Trail year-round, and on the Nauset and Province Lands bike trails from November 1 through April 30. ... The corridor will reopen in April 2027.",
+     "supports": "Pets on bike trails; ORV corridor reopens April 2027"
+    },
+    {
+     "quote": "Beginning November 30, a small stretch of the Nauset Marsh trail around the bridge will be closed for approximately one month while park staff replace the wooden planks.",
+     "supports": "Nauset Marsh Trail partial closure"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "url": "https://www.nps.gov/caco/planyourvisit/visitorcenters.htm",
+   "publisher": "National Park Service, Cape Cod National Seashore",
+   "title": "Visitor Centers",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Salt Pond Visitor Center is Cape Cod National Seashore's year-round visitor orientation facility.",
+     "supports": "Salt Pond is the year-round visitor center"
+    },
+    {
+     "quote": "The Province Lands Visitor Center is open from May through October.",
+     "supports": "Province Lands season"
+    },
+    {
+     "quote": "The outdoor decks are open all year, weather-permitting.",
+     "supports": "Decks open all year"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "url": "https://www.fisheries.noaa.gov/national/endangered-species-conservation/reducing-vessel-strikes-north-atlantic-right-whales",
+   "publisher": "NOAA Fisheries",
+   "title": "Reducing Vessel Strikes to North Atlantic Right Whales",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Most vessels 65 feet or longer must travel at 10 knots or less in certain locations (called Seasonal Management Areas) ... Cape Cod Bay, January 1–May 15",
+     "supports": "Cape Cod Bay SMA Jan 1-May 15, 10 knots, vessels 65 ft+"
+    },
+    {
+     "quote": "For a period of 15 days after a whale is detected, mariners are encouraged to avoid these areas or reduce speeds to 10 knots or less while transiting through these areas.",
+     "supports": "Slow Zones last 15 days"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "url": "https://coastalstudies.org/news/ccs-researchers-make-seasons-first-sighting-of-north-atlantic-right-whales-in-cape-cod-bay-2/",
+   "publisher": "Center for Coastal Studies",
+   "title": "CCS researchers make season's first sighting of North Atlantic right whales in Cape Cod Bay (Dec. 8, 2025)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "They typically arrive in Cape Cod Bay in early winter, with many remaining through mid-May.",
+     "supports": "Right whale timing in Cape Cod Bay"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "url": "https://coastalstudies.org/our-work/seal-research/cape-cod-seals/",
+   "publisher": "Center for Coastal Studies",
+   "title": "Cape Cod Seals",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Females in this area, such as Monomoy Island in Nantucket Sound, give birth to one, white-coated pup from late December to mid February.",
+     "supports": "Gray seal pupping late December to mid-February"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "url": "https://www.massaudubon.org/places-to-explore/wildlife-sanctuaries/wellfleet-bay/projects/sea-turtles",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Protecting Sea Turtles on Cape Cod",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Cold-stunned sea turtle strandings mainly take place from November to mid-January",
+     "supports": "Stranding season"
+    },
+    {
+     "quote": "Onshore winds wash them onto beaches, mostly along the shore of Cape Cod Bay.",
+     "supports": "Where strandings happen"
+    },
+    {
+     "quote": "Do not assume a turtle is dead and do not put it back in the water",
+     "supports": "Don't put it back in the water"
+    },
+    {
+     "quote": "Carefully move the turtle above the high tide line. Never grab or hold the turtle by the head or flippers. Cover it completely with seaweed or wrack—never cover it with sand.",
+     "supports": "Move above high tide line, cover with seaweed or wrack, never sand"
+    },
+    {
+     "quote": "Mark it with an obvious piece of debris like buoys, or driftwood, or draw a big arrow in the sand. Call the Wellfleet Bay hotline at 508-349-2615, Option 2",
+     "supports": "Mark the spot and call the hotline"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "url": "https://www.massaudubon.org/places-to-explore/wildlife-sanctuaries/wellfleet-bay",
+   "publisher": "Mass Audubon",
+   "title": "Wellfleet Bay Wildlife Sanctuary",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Nature Center Daily 9:00 am-5:00 pm Trails Daily dawn to dusk 5 miles",
+     "supports": "Wellfleet Bay hours and trail length"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "url": "https://sandwichglassmuseum.org/pages/plan-your-visit",
+   "publisher": "Sandwich Glass Museum",
+   "title": "Plan Your Visit",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "January: Closed The museum galleries will be open by appointment only in January while we conduct annual maintenance.",
+     "supports": "Galleries by appointment only in January"
+    },
+    {
+     "quote": "February 1 - March 30 Monday – Tuesday: Closed Wednesday – Sunday: 9:30 – 4:00",
+     "supports": "Winter hours from February 1"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "url": "https://jfkhyannismuseum.org/hours-admissions-directions/",
+   "publisher": "JFK Hyannis Museum",
+   "title": "Museum Admission & Hours",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "January 2027 through mid-April we are open Thursday, Friday and Saturday from 10 a.m. to 4 p.m.",
+     "supports": "January 2027 hours"
+    },
+    {
+     "quote": "Adults (18-64) $14",
+     "supports": "Adult admission"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "url": "https://www.ccmoa.org/visitus",
+   "publisher": "Cape Cod Museum of Art",
+   "title": "Visit Us",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "We are open 52 weeks a year!",
+     "supports": "Open year-round"
+    },
+    {
+     "quote": "Tuesdays - Saturdays 10:00 am to 4:00 pm Sundays 12:00 pm - 4:00 pm",
+     "supports": "Hours"
+    },
+    {
+     "quote": "Adults: $15 Seniors, 62+: $12 Age 21 & Younger: FREE!",
+     "supports": "Admission"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "url": "https://www.ccmoa.org/upcoming-exhibitions",
+   "publisher": "Cape Cod Museum of Art",
+   "title": "Upcoming Exhibitions",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Wrap it Up!: CCMoA Members' Annual Holiday Show & Sale 11/12/2026 - 01/03/2027",
+     "supports": "Wrap It Up! through Jan 3, 2027"
+    },
+    {
+     "quote": "11/19/26 – 2/28/27 BothAnd",
+     "supports": "BothAnd through Feb 28, 2027"
+    },
+    {
+     "quote": "collaborative exhibition of poetry by Brett Warren and visual art by Lauren Wolk",
+     "supports": "BothAnd description"
+    },
+    {
+     "quote": "12/17/26 – 03/07/2 New Ground: Recent Acquisitions to the CCMoA Permanent Collection",
+     "supports": "New Ground opens Dec 17, 2026; end date shown as 03/07/2 (truncated on page), i.e. into March 2027"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "url": "https://paam.org/visit/",
+   "publisher": "Provincetown Art Association and Museum",
+   "title": "Visit",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "PAAM is currently open Thursday- Sunday from 12-5pm",
+     "supports": "Current hours Thursday-Sunday noon-5"
+    },
+    {
+     "quote": "open on New Years Day and Monday holidays (Martin Luther King Jr. Day,",
+     "supports": "Open New Year's Day and MLK Day"
+    },
+    {
+     "quote": "General Admission is $15",
+     "supports": "General admission"
+    },
+    {
+     "quote": "Youth 17-years old and under: Free admission",
+     "supports": "Youth free"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "url": "https://paam.org/exhibitions/",
+   "publisher": "Provincetown Art Association and Museum",
+   "title": "Exhibitions",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Recent Gifts to the Collection: Part II December 4, 2026 – January 24, 2027",
+     "supports": "Exhibition dates"
+    },
+    {
+     "quote": "The Thinking Hand: Drawings and Works on Paper from the PAAM Collection November 20, 2026 – February 7, 2027",
+     "supports": "Exhibition dates"
+    },
+    {
+     "quote": "Members’ Open: Small Works November 6, 2026 – January 10, 2027",
+     "supports": "Exhibition dates"
+    },
+    {
+     "quote": "Members’ Juried November 6, 2026 – January 17, 2027",
+     "supports": "Exhibition dates"
+    },
+    {
+     "quote": "Recent Gifts to the Collection October 23, 2026 – January 31, 2027",
+     "supports": "Exhibition dates"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "url": "https://capecodmaritimemuseum.org/",
+   "publisher": "Cape Cod Maritime Museum",
+   "title": "Cape Cod Maritime Museum (home page)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "winter Museum Hours: Wed-Sat 10AM - 4PM",
+     "supports": "Winter hours"
+    },
+    {
+     "quote": "Adults (18+): $10.00",
+     "supports": "Adult admission"
+    },
+    {
+     "quote": "January 7, 2027 Whale Biology, Conservation, and Migration: A Naturalist’s Perspective",
+     "supports": "Jan 7 talk"
+    },
+    {
+     "quote": "January 21, 2027 Time At Sea: The Story of Marine Chronometers",
+     "supports": "Jan 21 talk"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "url": "https://ccmnh.org/hours",
+   "publisher": "Cape Cod Museum of Natural History",
+   "title": "Hours",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Thursday, December 31st - Friday, February 12th",
+     "supports": "Closed Dec 31, 2026 - Feb 12, 2027 (listed under CLOSED)"
+    },
+    {
+     "quote": "Hours are subject to change.",
+     "supports": "Hours may change"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "url": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/outreach-and-education/woods-hole-science-aquarium-visiting",
+   "publisher": "NOAA Fisheries",
+   "title": "Visiting the Woods Hole Science Aquarium",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The aquarium is closed through early 2027 for major repairs to the basement foundation and exhibit renovations.",
+     "supports": "Closed through early 2027"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "url": "https://www.orleansfarmersmarket.org/",
+   "publisher": "Orleans Farmers' Market",
+   "title": "Orleans Farmers' Market",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Every Saturday December through April 10 am to noon at 5 Namskaket Road Orleans, MA",
+     "supports": "Winter indoor market"
+    },
+    {
+     "quote": "Our market is year round, operating 50 weeks a year, taking a break the week after Thanksgiving and Christmas.",
+     "supports": "Holiday breaks"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "url": "https://www.steamshipauthority.com/schedules",
+   "publisher": "The Steamship Authority",
+   "title": "Ferry Schedules for Nantucket & Martha's Vineyard",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "We provide the most frequent daily service, year-round, between the mainland of Cape Cod and the Islands of Martha’s Vineyard and Nantucket.",
+     "supports": "Daily year-round service"
+    },
+    {
+     "quote": "Martha's Vineyard ... October 23, 2026-January 5, 2027 ... Nantucket ... September 11, 2026-January 5, 2027",
+     "supports": "Latest posted schedules end Jan 5, 2027"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "url": "https://www.hylinecruises.com/nantucket-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Nantucket Ferry",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "we’ve been providing seasonal ferry service since 1973 and year-round service since December 1995.",
+     "supports": "Year-round Hyannis-Nantucket service"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "url": "https://capecodrta.org/bus_routes/flex/",
+   "publisher": "Cape Cod Regional Transit Authority",
+   "title": "FLEX: Harwich ⇄ Provincetown",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Sept 8, 2026 – Jan 22, 2027 Monday through Saturday",
+     "supports": "Schedule dates and days"
+    },
+    {
+     "quote": "Saturday schedule on Columbus Day (Oct 12), Veterans Day (Nov 11) and Martin Luther King Jr. Day (Jan 18). No service on Thanksgiving, Christmas or New Year’s Day.",
+     "supports": "MLK Day Saturday schedule; no New Year's Day service"
+    },
+    {
+     "quote": "Ride free on all CCRTA fixed routes.",
+     "supports": "Free fares"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "url": "https://www.massaudubon.org/programs/long-pasture/104384-owl-prowl",
+   "publisher": "Mass Audubon, Long Pasture Wildlife Sanctuary",
+   "title": "Owl Prowl (Long Pasture, January 8, 2027)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Fri, Jan 08, 2027 4:00 pm - 5:30 pm",
+     "supports": "Date/time"
+    },
+    {
+     "quote": "Long Pasture Wildlife Sanctuary, Cummaquid",
+     "supports": "Location"
+    },
+    {
+     "quote": "Adults & Families with children 10 and older",
+     "supports": "Audience"
+    },
+    {
+     "quote": "Adult Members $14 Adult Nonmembers $18",
+     "supports": "Prices"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "url": "https://www.massaudubon.org/programs/wellfleet-bay/104494-owl-prowl",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Owl Prowl (Wellfleet Bay, January 15, 2027)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Fri, Jan 15, 2027 4:00 pm - 5:30 pm",
+     "supports": "Date/time"
+    },
+    {
+     "quote": "listening and watching for Great Horned Owls, Eastern Screech-Owls, and other nocturnal wildlife stirring in the winter woods.",
+     "supports": "Description"
+    },
+    {
+     "quote": "Adults & Families with children 10 and older",
+     "supports": "Audience"
+    },
+    {
+     "quote": "Adult Members $14 Adult Nonmembers $18",
+     "supports": "Prices"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "url": "https://www.massaudubon.org/programs/wellfleet-bay/104499-twilight-trek-full-moon-over-wellfleet-bay",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Twilight Trek: Full Moon over Wellfleet Bay (January 22, 2027)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Fri, Jan 22, 2027 4:15 pm - 5:45 pm",
+     "supports": "Date/time"
+    },
+    {
+     "quote": "Adults",
+     "supports": "Audience"
+    },
+    {
+     "quote": "Adult Members $14 Adult Nonmembers $18",
+     "supports": "Prices"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "url": "https://www.massaudubon.org/programs/wellfleet-bay/104505-cheep-eats-winter-owls",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Cheep Eats: Winter Owls (January 24, 2027)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Sun, Jan 24, 2027 2:00 pm - 2:45 pm",
+     "supports": "Date/time"
+    },
+    {
+     "quote": "The full program takes place indoors.",
+     "supports": "Indoors"
+    },
+    {
+     "quote": "Adult Members $7 Adult Nonmembers $9",
+     "supports": "Prices"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "url": "https://www.massaudubon.org/programs/wellfleet-bay/104488-winter-birding-ducks-loons-grebes",
+   "publisher": "Mass Audubon, Wellfleet Bay Wildlife Sanctuary",
+   "title": "Winter Birding: Ducks, Loons & Grebes (January 2, 2027)",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Sat, Jan 02, 2027 9:00 am - 10:00 am",
+     "supports": "Date/time"
+    },
+    {
+     "quote": "This program meets at Macmillan Wharf in Provincetown, 81 Macmillan Wharf, Provincetown, MA 02657.",
+     "supports": "Location"
+    },
+    {
+     "quote": "Adult Members $10 Adult Nonmembers $12",
+     "supports": "Prices"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "url": "https://www.capesymphony.org/orchestra/2026-27-season/passport-to-spain",
+   "publisher": "Cape Symphony",
+   "title": "Passport to Spain",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "January 23 & 24, 2027",
+     "supports": "Dates"
+    },
+    {
+     "quote": "Sat 4:00 PM, Sun 3:00 PM",
+     "supports": "Times"
+    },
+    {
+     "quote": "Barnstable Performing Arts Center 744 West Main Street, Hyannis, MA 02601",
+     "supports": "Venue"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "url": "https://falmouththeatreguild.org/our-2026-2027-season/cuckoos-nest/",
+   "publisher": "Falmouth Theatre Guild",
+   "title": "One Flew Over the Cuckoo's Nest",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "January 22 – February 6, 2027",
+     "supports": "Run dates"
+    },
+    {
+     "quote": "Friday 7:30pm Saturday 2:00pm Sunday 2:00pm",
+     "supports": "Show times"
+    },
+    {
+     "quote": "$30* adults | $28* seniors (62+) | $25* under 18 * Includes $3 service fee",
+     "supports": "Prices"
+    },
+    {
+     "quote": "58 Highfield Drive",
+     "supports": "Address"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "url": "https://cotuit.org/shows-events/an-evening-with-tom-rush-accompanied-by-matt-nakoa-2",
+   "publisher": "Cotuit Center for the Arts",
+   "title": "An Evening with Tom Rush, accompanied by Matt Nakoa",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "2 shows, Tuesday-Wednesday",
+     "supports": "Two shows Tue-Wed"
+    },
+    {
+     "quote": "January 12 and 13 at 7:30",
+     "supports": "Dates and time"
+    },
+    {
+     "quote": "coming January 2027!",
+     "supports": "Year (page meta description)"
+    },
+    {
+     "quote": "This concert series has been moved from its original dates in December.",
+     "supports": "Moved from December"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "url": "https://highfieldhallandgardens.org/event/robert-burns-2027/",
+   "publisher": "Highfield Hall & Gardens",
+   "title": "The 11th Annual Robert Burns Supper",
+   "checked": "2026-12-11",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The 11th Annual Robert Burns Supper",
+     "supports": "Event name"
+    },
+    {
+     "quote": "January 23, 2027 @ 5:00 pm - 9:00 pm",
+     "supports": "Date and time"
+    },
+    {
+     "quote": "Highfield Hall, 56 Highfield Drive, Falmouth, MA 02540",
+     "supports": "Location"
+    },
+    {
+     "quote": "$140 – $150",
+     "supports": "Price"
+    }
+   ]
+  }
+ ],
+ "gaps": []
+}

@@ -5,7 +5,7 @@ slug: provincetown-in-the-off-season
 kicker: "Town guide"
 description: "Provincetown in winter 2026–27: what's open, ferry and Cape Air schedules, parking, Pilgrim Monument and PAAM hours, Seashore trails and dated events."
 date: 2026-11-24
-updated: 2026-12-01
+updated: 2026-12-11
 author: versel-johnson
 cluster: towns
 keywords:
@@ -49,7 +49,7 @@ sources:
     title: "Visit PAAM"
     publisher: "Provincetown Art Association and Museum"
     url: "https://paam.org/visit/"
-    accessed: 2026-11-24
+    accessed: 2026-12-11
   - id: 5
     title: "Current Exhibitions"
     publisher: "Provincetown Art Association and Museum"
@@ -306,7 +306,7 @@ The museum hasn't posted a 2027 reopening date that we could find. <!-- nocite -
 
 ## Art, theater, film and the library
 
-- **Provincetown Art Association and Museum (PAAM):** open Wednesday through Sunday from noon to 5 p.m., closed Monday and Tuesday, closed Thanksgiving and Christmas Day, and open on New Year's Day [4]. General admission is $15 [4].
+- **Provincetown Art Association and Museum (PAAM):** open Thursday through Sunday from noon to 5 p.m., closed Thanksgiving and Christmas Day, and open on New Year's Day [4]. General admission is $15 [4].
 - **On view at PAAM:** *The Thinking Hand: Drawings and Works on Paper from the PAAM Collection* (November 20, 2026–February 7, 2027), *Members' Open: Small Works* (through January 10, 2027), *Members' Juried* (through January 17, 2027) and *Recent Gifts to the Collection* (through January 31, 2027) [5].
 - **Coming to PAAM:** *Recent Gifts to the Collection: Part II* (December 4, 2026–January 24, 2027), and *The Fine Arts Work Center Fellows* (January 15–March 7, 2027), with an opening reception on Friday, January 22, 2027, at 6 p.m. [6].
 - **Provincetown Theater:** *The Search for Signs of Intelligent Life in the Universe* plays through December 6, Thursdays through Saturdays at 7 p.m. and Sundays at 2 p.m. [8]. The 2026 Townie Holiday Extravaganza, a variety show, runs Thursday through Saturday, December 17–19, at 7 p.m., and Sunday, December 20, at 2 p.m. [7].

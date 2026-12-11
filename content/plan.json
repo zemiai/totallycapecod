@@ -182,7 +182,8 @@
       "keywords": ["cape cod in january", "cape cod in january weather", "cape cod winter weather"],
       "window": {"from": "12-10", "to": "01-20"},
       "priority": 30,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-11",
       "brief": "January planning: NOAA/NWS normals, right whale season (mass.gov), winter markets, confirmed January events with organizers, year-round attractions' official hours.",
       "data": ["events"],
       "min_notes": 10
