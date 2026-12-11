@@ -3,7 +3,7 @@
     "date": "2026-12-11",
     "weather": {
       "temp_high": 48,
-      "temp_low": 43,
+      "temp_low": 39,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
       "wind_mph": 7,
@@ -38,7 +38,7 @@
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
-    "water_temp_f": 50,
+    "water_temp_f": 51,
     "water_temp_source": "Cape Cod Bay buoy (NDBC 44090)",
     "weather_source": "National Weather Service (api.weather.gov)"
   },
@@ -46,10 +46,10 @@
     {
       "date": "2026-12-11",
       "day": "Fri",
-      "temp_low": 39,
       "temp_high": 48,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
+      "temp_low": 39,
       "sunrise": "6:57 AM",
       "sunset": "4:09 PM",
       "low_tide": "7:22 AM",
@@ -121,6 +121,7 @@
       "temp_high": 48,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
+      "temp_low": 39,
       "sunrise": "7:01 AM",
       "sunset": "4:10 PM",
       "low_tide": "11:56 AM",
@@ -128,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-11T08:52:27Z"
+  "updated_at": "2026-12-11T11:52:27Z"
 }
