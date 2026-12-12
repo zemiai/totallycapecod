@@ -2,11 +2,11 @@
   "today": {
     "date": "2026-12-12",
     "weather": {
-      "temp_high": 46,
-      "temp_low": 38,
+      "temp_high": 45,
+      "temp_low": 39,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "wind_mph": 6,
+      "wind_mph": 7,
       "wind_dir": "NW"
     },
     "sun": {
@@ -46,8 +46,8 @@
     {
       "date": "2026-12-12",
       "day": "Sat",
-      "temp_low": 34,
-      "temp_high": 46,
+      "temp_low": 35,
+      "temp_high": 45,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "sunrise": "6:58 AM",
@@ -58,10 +58,10 @@
     {
       "date": "2026-12-13",
       "day": "Sun",
-      "temp_high": 52,
+      "temp_high": 50,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 47,
+      "temp_low": 45,
       "sunrise": "6:58 AM",
       "sunset": "4:09 PM",
       "low_tide": "8:42 AM",
@@ -70,7 +70,7 @@
     {
       "date": "2026-12-14",
       "day": "Mon",
-      "temp_high": 60,
+      "temp_high": 58,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
       "temp_low": 53,
@@ -82,10 +82,10 @@
     {
       "date": "2026-12-15",
       "day": "Tue",
-      "temp_high": 62,
+      "temp_high": 61,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 41,
+      "temp_low": 43,
       "sunrise": "7:00 AM",
       "sunset": "4:10 PM",
       "low_tide": "10:09 AM",
@@ -94,7 +94,7 @@
     {
       "date": "2026-12-16",
       "day": "Wed",
-      "temp_high": 47,
+      "temp_high": 48,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
       "temp_low": 35,
@@ -106,10 +106,10 @@
     {
       "date": "2026-12-17",
       "day": "Thu",
-      "temp_high": 46,
+      "temp_high": 45,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 38,
+      "temp_low": 39,
       "sunrise": "7:01 AM",
       "sunset": "4:10 PM",
       "low_tide": "11:56 AM",
@@ -128,5 +128,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-12T05:52:24Z"
+  "updated_at": "2026-12-12T08:52:25Z"
 }
