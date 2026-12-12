@@ -1,40 +1,40 @@
 {
   "today": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "weather": {
-      "temp_high": 47,
+      "temp_high": 46,
       "temp_low": 38,
-      "condition": "Cloudy",
-      "icon": "\u2601\ufe0f",
-      "wind_mph": 9,
-      "wind_dir": "N"
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "wind_mph": 6,
+      "wind_dir": "NW"
     },
     "sun": {
-      "sunrise": "6:57 AM",
+      "sunrise": "6:58 AM",
       "sunset": "4:09 PM",
       "civil_twilight_end": "4:40 PM",
       "source": "sunrise-sunset.org"
     },
     "tides": [
       {
-        "time": "1:20 AM",
+        "time": "2:00 AM",
         "type": "high",
         "height_ft": 4.4
       },
       {
-        "time": "7:22 AM",
+        "time": "8:01 AM",
         "type": "low",
         "height_ft": 0.5
       },
       {
-        "time": "1:11 PM",
+        "time": "1:49 PM",
         "type": "high",
-        "height_ft": 5.4
+        "height_ft": 5.3
       },
       {
-        "time": "8:17 PM",
+        "time": "8:54 PM",
         "type": "low",
-        "height_ft": -0.2
+        "height_ft": -0.1
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
@@ -44,24 +44,12 @@
   },
   "forecast_7day": [
     {
-      "date": "2026-12-11",
-      "day": "Fri",
-      "temp_high": 47,
-      "condition": "Cloudy",
-      "icon": "\u2601\ufe0f",
-      "temp_low": 38,
-      "sunrise": "6:57 AM",
-      "sunset": "4:09 PM",
-      "low_tide": "7:22 AM",
-      "high_tide": "1:20 AM"
-    },
-    {
       "date": "2026-12-12",
       "day": "Sat",
+      "temp_low": 34,
       "temp_high": 46,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 34,
       "sunrise": "6:58 AM",
       "sunset": "4:09 PM",
       "low_tide": "8:01 AM",
@@ -126,8 +114,19 @@
       "sunset": "4:10 PM",
       "low_tide": "11:56 AM",
       "high_tide": "5:25 AM"
+    },
+    {
+      "date": "2026-12-18",
+      "day": "Fri",
+      "temp_high": 47,
+      "condition": "Rain",
+      "icon": "\ud83c\udf27\ufe0f",
+      "sunrise": "7:02 AM",
+      "sunset": "4:11 PM",
+      "low_tide": "12:15 AM",
+      "high_tide": "6:13 AM"
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-11T21:53:03Z"
+  "updated_at": "2026-12-12T05:52:24Z"
 }
