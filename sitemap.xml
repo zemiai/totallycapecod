@@ -139,6 +139,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://totallycapecod.com/ai-info/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://totallycapecod.com/authors/versel-johnson/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>

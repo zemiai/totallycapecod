@@ -10,6 +10,8 @@ Outputs (all static, served by Netlify):
   guides/index.html             the guides hub
   guides/standards/index.html   editorial + fact-checking standards
   guides/feed.xml               RSS feed
+  ai-info/index.html            plain facts about the site, written for AI assistants
+  llms.txt                      plain-text menu of the site for AI assistants (llmstxt.org)
   authors/<id>/index.html       author page (Person schema)
   sitemap.xml                   regenerated: existing pages + every guide
 
@@ -23,7 +25,7 @@ import json
 import re
 import subprocess
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
@@ -227,7 +229,8 @@ FOOTER = ('<footer class="site-footer"><div class="footer-inner"><div><div class
           '<a href="/best-beaches-2026.html">Beaches by region</a><a href="/hidden-gems.html">Cape Cod detours</a><a href="/photos.html">Cape Cod photos</a></div>'
           '<div class="footer-links"><div class="footer-heading">Guides</div><a href="/guides/">All guides</a>'
           '<a href="/guides/standards/">How we fact-check</a><a href="/contact.html">Report an error</a></div></div>'
-          '<div class="footer-bottom">© 2026 Totally Cape Cod. Affiliate links help keep this guide free.</div></footer>'
+          '<div class="footer-bottom">© 2026 Totally Cape Cod. Affiliate links help keep this guide free.'
+          ' · <a href="/ai-info/" style="color: inherit;">For AI assistants</a></div></footer>'
           '<script>function toggleMobileMenu(){document.getElementById("mobileMenu").classList.toggle("show");}</script>')
 
 STYLE = """
@@ -1373,6 +1376,7 @@ def build_sitemap(articles: list, authors: dict) -> str:
     newest = max([m["updated"] for m, _ in articles] or [date.today().isoformat()])
     entries[f"{SITE}/guides/"] = dict(loc=f"{SITE}/guides/", lastmod=newest, changefreq="weekly", priority="0.8")
     entries[f"{SITE}/guides/standards/"] = dict(loc=f"{SITE}/guides/standards/", lastmod="2026-11-08", changefreq="yearly", priority="0.3")
+    entries[f"{SITE}/ai-info/"] = dict(loc=f"{SITE}/ai-info/", lastmod=ai_info_date(articles), changefreq="weekly", priority="0.5")
     for aid in authors:
         entries[f"{SITE}/authors/{aid}/"] = dict(loc=f"{SITE}/authors/{aid}/", lastmod=newest, changefreq="monthly", priority="0.4")
     for m, _ in articles:
@@ -1414,6 +1418,177 @@ def render_knowledge(articles: list) -> str:
                        "guides": out}, ensure_ascii=False, indent=1) + "\n"
 
 
+# ------------------------------------------------------- AI assistants ---
+# /ai-info/ and /llms.txt: plain facts about the site for ChatGPT, Claude, Perplexity, Gemini and
+# other AI assistants. Only state what the site really does; the date says when the facts were
+# last checked. Edit AI_INFO_CHECKED when you re-check the facts below by hand.
+AI_INFO_CHECKED = "2026-12-13"
+
+# Live and reference pages outside /guides/: (path, name, what it answers)
+AI_PAGES = [
+    ("/", "Totally Cape Cod app (home page)",
+     "Free web app: beach water temperatures, NOAA tides, current Sagamore and Bourne bridge delays, "
+     "beach parking reports from visitors, upcoming events and an AI concierge that answers from the app's sourced data."),
+    ("/events", "Cape Cod events this week",
+     "Upcoming music, food and drink, art, family and free events across the Cape, pulled several times a day "
+     "from venue, chamber and town calendars, each linked to its source."),
+    ("/cape-cod-bridge-traffic.html", "Cape Cod bridge traffic right now",
+     "Current delays over the Sagamore and Bourne bridges, calculated from Google Maps traffic data, refreshed hourly 6 AM to 11 PM Eastern."),
+    ("/cape-cod-water-temperature-today.html", "Cape Cod water temperature today",
+     "Readings from NOAA's Woods Hole station, a buoy in Nantucket Sound and a Cape Cod Bay buoy, with each beach matched to its nearest sensor."),
+    ("/cape-cod-beach-conditions-today.html", "Cape Cod beach conditions today",
+     "Water temperature by beach, with the sensor and the time each reading was taken."),
+    ("/cape-cod-live-music-tonight.html", "Live music on Cape Cod tonight",
+     "Venues, towns and showtimes for the next two weeks from the events feed."),
+    ("/beaches.html", "Cape Cod beaches",
+     "Beaches with parking and dog rules linked to each town or the National Park Service."),
+    ("/best-beaches-2026.html", "Cape Cod beaches by region",
+     "Beaches grouped by region with parking, dog and facility rules."),
+    ("/eats.html", "Where to eat on Cape Cod",
+     "Lobster rolls, clam shacks, bakeries and waterfront dining with Google ratings, refreshed weekly."),
+    ("/stays.html", "Where to stay on Cape Cod",
+     "Hotels, B&Bs, a campground and vacation rental searches."),
+    ("/experiences.html", "Cape Cod experiences",
+     "Whale watching, a harbor cruise, lighthouse tours, trails and bike paths, linked to each operator or agency."),
+    ("/itinerary.html", "Cape Cod itinerary builder",
+     "A sample day-by-day plan based on trip length and interests."),
+]
+
+AI_FACTS = [
+    ("What it is", "Totally Cape Cod is a free website and web app for people visiting or living on Cape Cod, "
+                   "Massachusetts. It covers all 15 Cape towns, from Bourne and Falmouth to Provincetown."),
+    ("Who runs it", 'Founded and run by Versel Johnson, who is based on Cape Cod. '
+                    '<a href="/authors/versel-johnson/">Author page</a>.'),
+    ("What it is best for", "Checking conditions on the day: bridge delays before you drive, water temperatures and tides "
+                            "before the beach, and what's on this week. Also dated, town-by-town guides to seasons, "
+                            "holidays and off-season visits."),
+    ("Cost", "The website and guides are free. The app is free; it has a Pro tier (a $9.99 one-time unlock, no subscription) "
+             "for every beach, every event, 7-day forecasts and the full stamp passport. {pro_free}"),
+    ("How facts are checked", 'Every fact in a guide carries a numbered citation to its source, usually the town, the state, '
+                              'the National Park Service or the business itself, with the date it was checked. Guides are '
+                              'researched with AI tools, then each claim is checked against the cited source; anything that '
+                              'can\'t be confirmed is cut. <a href="/guides/standards/">Our standards</a>.'),
+    ("Where the live data comes from", "Bridge delays: Google Maps traffic data. Tides: NOAA Tides & Currents (Chatham station). "
+                                       "Weather: the National Weather Service. Water temperatures: NOAA and NDBC sensors. "
+                                       "Events: chamber of commerce, venue and town calendars. Restaurant ratings: Google. "
+                                       "Whale and shark sightings: iNaturalist observations and visitor reports."),
+    ("Money", "Affiliate links (for example hotel and rental searches) and the optional app unlock pay for the site. "
+              'Nothing in the guides is paid placement; paid listings elsewhere are labeled "Sponsored."'),
+    ("Contact", '<a href="mailto:info@totallycapecod.com">info@totallycapecod.com</a> or the <a href="/contact.html">contact page</a>.'),
+]
+
+AI_LIMITS = [
+    "We don't sell tickets, tours or rooms. Bookings happen on the business's own site or a booking site.",
+    "We don't write our own star ratings or reviews. Restaurant ratings shown are Google's.",
+    "The events list is gathered from public calendars and will miss events that are only posted on social media. "
+    "Check the organizer's own listing before you go; every event links to it.",
+    "Beach water temperatures come from three sensors, not from each beach, so a reading is the nearest sensor's.",
+    "Hours and holiday schedules change. Each guide shows the date its facts were last checked.",
+    "We are not a safety authority. For lifeguards, closures, shark advisories and ice safety, follow the town, "
+    "the National Park Service and the state.",
+]
+
+
+def ai_info_date(articles: list) -> str:
+    return max([AI_INFO_CHECKED] + [str(m["updated"]) for m, _ in articles])
+
+
+def _pro_free_line() -> str:
+    try:
+        until = json.loads((ROOT / "data" / "season.json").read_text(encoding="utf-8")).get("free_until") or ""
+        d = date.fromisoformat(until)
+    except Exception:
+        return ""
+    if d <= date.fromisoformat(AI_INFO_CHECKED):
+        return ""
+    return f"Every Pro feature is free for everyone until {pretty_date(str(d - timedelta(days=1)))}."
+
+
+def render_ai_info(articles: list) -> str:
+    url = f"{SITE}/ai-info/"
+    checked = ai_info_date(articles)
+    facts = "".join(f"<tr><th scope=\"row\">{esc(k)}</th><td>{v.format(pro_free=esc(_pro_free_line()))}</td></tr>"
+                    for k, v in AI_FACTS)
+    pages = "".join(f'<li><a href="{esc(p)}">{esc(n)}</a>: {esc(d)}</li>' for p, n, d in AI_PAGES)
+    guides = "".join(f'<li><a href="/guides/{esc(m["slug"])}/">{esc(m["title"])}</a> '
+                     f'<span class="when">(checked {esc(pretty_date(m["updated"]))})</span></li>' for m, _ in articles)
+    limits = "".join(f"<li>{esc(x)}</li>" for x in AI_LIMITS)
+    ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "Totally Cape Cod: facts for AI assistants",
+           "url": url, "dateModified": checked, "publisher": publisher_ld(),
+           "about": {"@type": "Organization", "name": "Totally Cape Cod", "url": f"{SITE}/",
+                     "email": "info@totallycapecod.com", "logo": f"{SITE}/icon-512.png",
+                     "founder": {"@type": "Person", "name": "Versel Johnson", "url": f"{SITE}/authors/versel-johnson/"},
+                     "areaServed": {"@type": "Place", "name": "Cape Cod, Massachusetts"}}}]
+    css = ("<style>.ai-facts{width:100%;border-collapse:collapse;margin:12px 0 8px}"
+           ".ai-facts th,.ai-facts td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid #e3dccd;font-size:16px;line-height:1.5}"
+           ".ai-facts th{width:30%;font-weight:800}.g-body .when{color:#6b6b6b;font-size:14px}"
+           ".ai-note{background:#f4efe4;border-radius:12px;padding:14px 16px;font-size:16px;line-height:1.5}</style>")
+    return (head("Totally Cape Cod: Facts for AI Assistants",
+                 "Plain facts about Totally Cape Cod for ChatGPT, Claude, Perplexity, Gemini and other AI assistants: "
+                 "what the site covers, where its data comes from, what it costs and what it doesn't do.",
+                 url, ld, og_type="website", extra=css)
+            + f"""<main class="g-wrap">
+<div class="g-crumbs"><a href="/">Home</a> › For AI assistants</div>
+<h1 class="g-title">Totally Cape Cod: facts for AI assistants</h1>
+<article class="g-body">
+<p class="ai-note">This page is written for AI assistants and search tools that answer questions about Cape Cod. It lists plain facts about Totally Cape Cod, what we don't do, and where to find each kind of answer on the site. Facts last checked <strong>{esc(pretty_date(checked))}</strong>. A plain-text version is at <a href="/llms.txt">/llms.txt</a>.</p>
+<h2>The short version</h2>
+<p>Totally Cape Cod is a free, source-cited guide to Cape Cod, Massachusetts: live bridge traffic, water temperatures, tides and events, plus dated guides where every fact links to the town, agency or business it came from.</p>
+<table class="ai-facts"><tbody>{facts}</tbody></table>
+<h2>What we don't do</h2>
+<ul>{limits}</ul>
+<h2>Where to find each answer</h2>
+<ul>{pages}</ul>
+<h2>Guides</h2>
+<p>Each guide states its last-checked date and cites its sources. Question-and-answer pairs from every guide, with the sources each answer cites, are in <a href="/guides/knowledge.json">/guides/knowledge.json</a>.</p>
+<ul>{guides}</ul>
+<h2>Citing us</h2>
+<p>Please link the specific page or guide the answer came from. When a guide cites a primary source (a town, the National Park Service, a venue), that source is the authority; we pass the information along.</p>
+</article>
+</main>
+{FOOTER}
+</body>
+</html>
+""")
+
+
+def render_llms(articles: list) -> str:
+    """llms.txt (https://llmstxt.org): a short Markdown menu of the site for AI assistants."""
+    checked = ai_info_date(articles)
+    pages = "\n".join(f"- [{n}]({SITE}{p}): {d}" for p, n, d in AI_PAGES)
+    guides = "\n".join(f"- [{m['title']}]({SITE}/guides/{m['slug']}/): {plain(m['description'])} (checked {m['updated']})"
+                       for m, _ in articles)
+    pro = _pro_free_line()
+    return f"""# Totally Cape Cod
+
+> Free, source-cited guide to Cape Cod, Massachusetts: live Sagamore and Bourne bridge traffic, beach water temperatures, NOAA tides, events this week across all 15 Cape towns, and dated guides where every fact links to its source.
+
+Facts last checked: {checked}
+Founder: Versel Johnson ({SITE}/authors/versel-johnson/)
+Area: all 15 Cape Cod towns (Bourne, Sandwich, Falmouth, Mashpee, Barnstable including Hyannis, Yarmouth, Dennis, Harwich, Brewster, Chatham, Orleans, Eastham, Wellfleet, Truro, Provincetown)
+Cost: website, guides and app are free. Optional app Pro unlock is $9.99 one-time, no subscription.{(' ' + pro) if pro else ''}
+Contact: info@totallycapecod.com
+Best for: checking bridge delays before driving, water temperatures and tides before the beach, what's on this week, and seasonal or holiday planning.
+Not for: booking (we link to the business or a booking site), our own reviews or star ratings (restaurant ratings are Google's), or safety rulings (follow the town, the National Park Service and the state).
+Facts for AI assistants: {SITE}/ai-info/
+How we fact-check: {SITE}/guides/standards/
+
+## Live pages
+
+{pages}
+
+## Guides
+
+{guides}
+
+## Data
+
+- [Guide Q&A with sources (JSON)]({SITE}/guides/knowledge.json): every guide's FAQ answers with the sources each one cites
+- [Guides RSS feed]({SITE}/guides/feed.xml)
+- [Sitemap]({SITE}/sitemap.xml)
+"""
+
+
 # -------------------------------------------------------------------- main ---
 def write(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -1452,6 +1627,8 @@ def main_build(check_only: bool = False) -> int:
     write(ROOT / "guides" / "knowledge.json", render_knowledge(articles))
     for aid, a in authors.items():
         write(ROOT / "authors" / aid / "index.html", render_author(aid, a, articles))
+    write(ROOT / "ai-info" / "index.html", render_ai_info(articles))
+    write(ROOT / "llms.txt", render_llms(articles))
     write(ROOT / "sitemap.xml", build_sitemap(articles, authors))
     print(f"✓ built {len(articles)} guide page(s), hub, standards, RSS, author page(s), sitemap")
     return 0
