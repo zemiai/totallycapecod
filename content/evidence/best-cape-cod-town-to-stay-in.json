@@ -1,0 +1,406 @@
+{
+ "slug": "best-cape-cod-town-to-stay-in",
+ "article_updated": "2026-12-13",
+ "saved": "2026-12-13",
+ "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL for full context.",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.capecodchamber.org/explore/regions/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Regions of Cape Cod",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Cape Cod, Massachusetts is a beautiful sandy peninsula that curls like an arm into the Atlantic Ocean, bordered by Cape Cod Bay to the north, Nantucket Sound to the south, and Buzzards Bay to the west. There are four regions of Cape Cod",
+     "supports": "four regions; bordering waters"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "url": "https://www.capecodchamber.org/explore/regions/upper-cape/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Upper Cape",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Upper Cape region of Cape Cod, Massachusetts is located at the westernmost section of Cape Cod, closest to the two bridges and the mainland. Encompassing the towns of Bourne, Falmouth, Sandwich, and Mashpee",
+     "supports": "Upper Cape towns; closest to bridges"
+    },
+    {
+     "quote": "Both the Bourne and Sagamore Bridges, the Cape’s only links to the mainland other than a railroad bridge, are situated in Bourne. Bike paths run along both sides of the Canal for roughly 8 miles between the two bridges, making it a popular spot for running, biking and fishing.",
+     "supports": "Bourne: both bridges, only links; canal bike paths ~8 miles"
+    },
+    {
+     "quote": "Falmouth’s eight distinctive villages are filled with character and charm, and the town is the closest mainland point to the island of Martha’s Vineyard, located seven miles offshore.",
+     "supports": "Falmouth eight villages; closest mainland point to MV, 7 miles"
+    },
+    {
+     "quote": "The picturesque town of Falmouth is well known for its beautiful beaches and crystal clear waters of Buzzards Bay and Vineyard Sound.",
+     "supports": "Falmouth beaches on Buzzards Bay and Vineyard Sound"
+    },
+    {
+     "quote": "The bustling village of Woods Hole is the world-renowned hub of oceanic scientific research.",
+     "supports": "Woods Hole village, ocean science"
+    },
+    {
+     "quote": "The town of Mashpee encompasses sandy beaches, freshwater ponds and enchanting woodlands. Mashpee was established as a reserve for the last remaining descendants of the Mashpee Tribe of Wampanoag",
+     "supports": "Mashpee ponds, woodlands, Wampanoag history"
+    },
+    {
+     "quote": "Community events are held at the sidewalk-lined Mashpee Commons shopping outlet year-round.",
+     "supports": "Mashpee Commons sidewalk-lined shopping"
+    },
+    {
+     "quote": "Points of Interest: Mashpee Commons, Mashpee Mashpee Wampanoag Indian Museum, Mashpee South Cape Beach State Park, Mashpee",
+     "supports": "Mashpee points of interest"
+    },
+    {
+     "quote": "History abounds in Sandwich, the oldest town on Cape Cod, from its historic Town Hall Square to the 1654 Dexter grist mill that still grinds corn at the edge of tranquil Shawme Pond. Sandwich’s designated Glass Town Cultural District",
+     "supports": "Sandwich oldest town; 1654 grist mill; Glass Town district"
+    },
+    {
+     "quote": "Points of Interest Glass Town Cultural District Heritage Museums & Gardens Sandwich Boardwalk Sandwich Glass Museum",
+     "supports": "Sandwich Glass Museum"
+    },
+    {
+     "quote": "Historic Route 6A winds its way through town, featuring shops, restaurants and antiquing along its way.",
+     "supports": "Sandwich Route 6A antiquing"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "url": "https://www.capecodchamber.org/explore/regions/mid-cape/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Mid Cape",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Mid Cape region of Cape Cod, Massachusetts is located in the central part of the peninsula and serves as the Cape’s transportation hub - an arrival and departure point for ferries, flights, and train and bus service.",
+     "supports": "Mid Cape transportation hub"
+    },
+    {
+     "quote": "Barnstable boasts seven charming villages, each with its own distinct persona. Hyannis is its largest village, and the commercial and transportation hub of Cape Cod—welcoming planes, trains, buses and Island ferries. The strollable Hyannis Main Street is a thriving downtown area",
+     "supports": "Barnstable seven villages; Hyannis hub; Main Street"
+    },
+    {
+     "quote": "Points of Interest: Barnstable Village Cultural District Hyannis HyArts Cultural District John F. Kennedy Hyannis Museum Sandy Neck Beach",
+     "supports": "JFK Hyannis Museum, Sandy Neck"
+    },
+    {
+     "quote": "One of the oldest towns on Cape Cod, Yarmouth enjoys shoreline on both Cape Cod Bay and Nantucket Sound",
+     "supports": "Yarmouth both shores"
+    },
+    {
+     "quote": "The village of Yarmouth Port is an attractive unspoiled area that runs along historic Route 6A past former sea captain’s homes, antique shops and galleries. The villages of West and South Yarmouth are more commercially settled, with the Route 28 side lined with hotels, motels, restaurants, souvenir shops and miniature golf courses.",
+     "supports": "Yarmouth Port 6A; Route 28 hotels, motels, mini golf"
+    },
+    {
+     "quote": "Dennis is known for its glorious beaches, many featuring calm, bayside waters. Points of Interest: Cape Cod Museum of Art The Cape Playhouse Mayflower Beach Scargo Tower",
+     "supports": "Dennis calm bay beaches; Playhouse; museum; Mayflower; Scargo"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "url": "https://www.capecodchamber.org/explore/regions/lower-cape/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Lower Cape",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Lower Cape region of Cape Cod, Massachusetts encompasses the easternmost part of the peninsula, featuring picturesque harbors, quaint downtown areas and stunning ocean beaches. The four towns in the Lower Cape include Orleans, Brewster, Chatham and Harwich.",
+     "supports": "Lower Cape towns; easternmost"
+    },
+    {
+     "quote": "Harwich Port is the town’s most charming spot, with artisan galleries, restaurants and boutique shops to explore.",
+     "supports": "Harwich Port galleries, shops"
+    },
+    {
+     "quote": "Harwich includes almost 11 miles of shoreline and five harbors, including the picture-perfect Wychmere, a favorite for photographers.",
+     "supports": "Harwich 11 miles shoreline, five harbors, Wychmere"
+    },
+    {
+     "quote": "Chatham is a maritime wonderland of pristine beaches, wild barrier islands, tidal shoals, circular coves and miles of saltwater inlets.",
+     "supports": "Chatham barrier islands, shoals"
+    },
+    {
+     "quote": "Chic boutiques reside in quaint storefronts along its winding Main Street",
+     "supports": "Chatham Main Street boutiques"
+    },
+    {
+     "quote": "A visit to Chatham’s busy commercial fishing pier reveals the thriving fishing village that co- exists with Chatham’s stylish façades. Watch local fishermen unload their day’s catch, as well as seals hoping to get a free meal. Points of Interest: Chatham Fish Pier Chatham Light Kate Gould Park and Chatham Bandstand Monomoy Natural Wildlife Refuge",
+     "supports": "fish pier seals; Chatham Light; Monomoy"
+    },
+    {
+     "quote": "many of the historic sea captains’ mansions and estates lining the town’s section of Route 6A have been beautifully restored into bed & breakfasts, art galleries, craft studios and antique shops.",
+     "supports": "Brewster captains' homes as B&Bs, galleries"
+    },
+    {
+     "quote": "Brewster’s Nickerson State Park comprises 400 acres of trails, camping areas and freshwater ponds, along with eight miles of bike path that's connected to the Cape Cod Rail Trail.",
+     "supports": "Nickerson 400 acres; 8 miles bike path to Rail Trail"
+    },
+    {
+     "quote": "As the year-round commercial hub for most of the Outer Cape, Orleans lies just as the Cape begins its northwestern jog towards Provincetown.",
+     "supports": "Orleans year-round commercial hub"
+    },
+    {
+     "quote": "Orleans is nestled between spectacular Nauset Beach on the Atlantic and tranquil Skaket Beach on Cape Cod Bay.",
+     "supports": "Orleans between Nauset and Skaket"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "url": "https://www.capecodchamber.org/explore/regions/outer-cape/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Outer Cape",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Outer Cape Cod region of Cape Cod, Massachusetts includes the four outermost Cape towns of Provincetown, Truro, Wellfleet, and Eastham. Home to the Cape Cod National Seashore",
+     "supports": "Outer Cape towns; Seashore"
+    },
+    {
+     "quote": "The town of Eastham is often referred to as the gateway to the Cape Cod National Seashore",
+     "supports": "Eastham gateway"
+    },
+    {
+     "quote": "Eastham is home to the Cape’s oldest working historical windmill",
+     "supports": "Eastham windmill"
+    },
+    {
+     "quote": "The town is home to the iconic Nauset Light, listed on the National Register of Historic Places. Points of Interest: Coast Guard Beach Eastham Windmill First Encounter Beach Nauset Lighthouse Salt Pond Visitor Center",
+     "supports": "Nauset Light, Coast Guard Beach, Salt Pond"
+    },
+    {
+     "quote": "The town of Wellfleet is an old whaling port, a contemporary fishing village and a cultural haven. The town, centered around its picturesque harbor, has remained remarkably unsullied and essentially non-commercial. Wellfleet’s strollable downtown is lined with art galleries",
+     "supports": "Wellfleet whaling port, harbor, non-commercial, galleries"
+    },
+    {
+     "quote": "the famous “Wellfleet Oyster.” Points of Interest: Atlantic White Cedar Swamp Trail Marconi Wireless Station Site Wellfleet Drive-In",
+     "supports": "Wellfleet oysters, Marconi, drive-in"
+    },
+    {
+     "quote": "Truro has fewer residents now than it did in 1840—when Pamet Harbor was a whaling and shipbuilding port—which is possibly one of the best reasons to go there. Beyond beautiful homes built into the hills and a narrow strip of tiny cottages and motels, there is little real commercial development here.",
+     "supports": "Truro fewer residents than 1840; little development"
+    },
+    {
+     "quote": "Truro’s incredible natural gifts—high dunes, rolling moors, rivers fringed by grasses",
+     "supports": "Truro dunes, moors"
+    },
+    {
+     "quote": "Points of Interest: Highland Light Head of the Meadow Beach",
+     "supports": "Highland Light"
+    },
+    {
+     "quote": "This is the spot where the Pilgrims first landed in the New World in 1620; the 252-foot Pilgrim Monument commemorates that landing. A place known for celebrating individuality, Provincetown is a favorite vacation destination of the LGBTQ+ community, and has long inspired artists from all over the world. The town’s vibrant Commercial Street boasts an eclectic mix of shops, boutiques, galleries, inns and restaurants.",
+     "supports": "Provincetown Pilgrim Monument, LGBTQ+, artists, Commercial Street"
+    },
+    {
+     "quote": "Located at the very tip of the Cape Cod peninsula, Provincetown surrounded on three sides by water and 90% of it is contained within the Cape Cod National Seashore.",
+     "supports": "Ptown tip; 90% in Seashore"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "url": "https://capecodcommission.org/about-us/newsroom/initial-2020-census-results-released",
+   "publisher": "Cape Cod Commission",
+   "title": "Initial 2020 Census results released",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Town-level population data indicates that mid- and upper-Cape towns continue to more year-round residents than lower- and outer-Cape towns.",
+     "supports": "more year-round residents mid/upper"
+    },
+    {
+     "quote": "Vacancy rates varied from town to town, with the highest vacancy rates seen on the Outer Cape.",
+     "supports": "highest vacancy Outer Cape"
+    },
+    {
+     "quote": "Until more detailed seasonality data becomes available, vacant housing units can be used as a proxy for understanding the prevalence of seasonal or second homes within the region.",
+     "supports": "vacancy as proxy for seasonal homes"
+    },
+    {
+     "quote": "The 2020 count is 228,996 residents",
+     "supports": "Cape 2020 population"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "url": "https://www.steamshipauthority.com/visitors",
+   "publisher": "The Steamship Authority",
+   "title": "Visitors",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The seven mile trip from Woods Hole to beautiful Martha’s Vineyard takes just 45 minutes. And you have your choice of two ports for your arrival: Vineyard Haven or Oak Bluffs (May-October).",
+     "supports": "Woods Hole–MV 45 min, 7 miles; ports"
+    },
+    {
+     "quote": "In season, the 26 mile journey from Hyannis to Nantucket takes just one hour, dock-to-dock, aboard our high-speed passenger vessel. Want to make it a more leisurely voyage? Our traditional ferries from Hyannis can get you to Nantucket in 2 hours and 15 minutes.",
+     "supports": "Hyannis–Nantucket 1 hr in season, 2h15 traditional, 26 miles"
+    },
+    {
+     "quote": "Please note: passenger reservations are not needed for our traditional ferries to Martha’s Vineyard and Nantucket.",
+     "supports": "no passenger reservations on traditional ferries"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "url": "https://www.hylinecruises.com/nantucket-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Nantucket Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Fast Connection: Just 60 minutes from Hyannis to Nantucket.",
+     "supports": "60 minutes"
+    },
+    {
+     "quote": "we’ve been providing seasonal ferry service since 1973 and year-round service since December 1995.",
+     "supports": "year-round"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "url": "https://www.hylinecruises.com/marthas-vineyard-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Martha's Vineyard Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Ferry Service from Hyannis to Oak Bluffs, Martha’s Vineyard Our seasonal high speed passenger ferry service to Martha’s Vineyard gets you to Oak Bluffs quickly in just 1 hour.",
+     "supports": "Hyannis–Oak Bluffs 1 hr seasonal"
+    },
+    {
+     "quote": "We’ve been taking passengers to the Vineyard seasonally, May through October",
+     "supports": "May through October"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "url": "https://islandqueen.com/",
+   "publisher": "Island Queen",
+   "title": "The Island Queen Ferry to Martha's Vineyard",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "CLOSED FOR THE SEASON – Opening Day is May 28, 2027",
+     "supports": "closed; opens May 28, 2027"
+    },
+    {
+     "quote": "Your ferry ride from Falmouth to Oak Bluffs is just 35 minutes.",
+     "supports": "35 minutes"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "url": "https://www.freedomferry.com/",
+   "publisher": "Freedom Cruise Line",
+   "title": "Nantucket Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Less than 80 minutes from Harwich Port",
+     "supports": "under 80 minutes"
+    },
+    {
+     "quote": "Freedom Cruise Line offers daily Nantucket Ferry service departing from Harwich Port Cape Cod.",
+     "supports": "departs Harwich Port"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "url": "https://citycruises.com/tickets/boston/bostons-provincetown-cape-cod-fast-ferry",
+   "publisher": "Boston Harbor City Cruises",
+   "title": "Boston's Provincetown/Cape Cod Fast Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Boston Harbor City Cruises offers one of the quickest and only ways to get from Boston to Provincetown - in 90 minutes!",
+     "supports": "Boston–Ptown 90 min"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "url": "https://www.nps.gov/caco/planyourvisit/biking-at-cape-cod-national-seashore.htm",
+   "publisher": "National Park Service, Cape Cod National Seashore",
+   "title": "Biking at Cape Cod National Seashore",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "There are three bike trails in the seashore: Nauset in Eastham, Head of the Meadow in Truro, and Province Lands in Provincetown. In addition, the Cape Cod Rail Trail, maintained by the Commonwealth of Massachusetts, runs 26 miles between the towns of Dennis and Wellfleet.",
+     "supports": "three Seashore trails; Rail Trail 26 mi Dennis–Wellfleet"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "url": "https://www.falmouthma.gov/401/Bicycle-and-Pedestrian-Committee",
+   "publisher": "Town of Falmouth",
+   "title": "Bicycle and Pedestrian Committee: Shining Sea Bikeway",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Bikeway extends 10.7 miles, from County Road in North Falmouth to the Steamship Authority's Ferry terminal in Woods Hole",
+     "supports": "10.7 miles to ferry terminal"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "url": "https://ptown.org/whats-open-in-winter/",
+   "publisher": "Provincetown Business Guild",
+   "title": "What's Open in Provincetown (last updated November 19, 2026)",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Boston Harbor City Cruises: Closed for the season. 2027 service resumes May 15, 2027.",
+     "supports": "Boston fast ferry seasonal, resumes May 15, 2027"
+    }
+   ]
+  }
+ ],
+ "gaps": []
+}

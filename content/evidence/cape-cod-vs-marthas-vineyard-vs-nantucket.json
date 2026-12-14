@@ -1,0 +1,341 @@
+{
+ "slug": "cape-cod-vs-marthas-vineyard-vs-nantucket",
+ "article_updated": "2026-12-13",
+ "saved": "2026-12-13",
+ "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL for full context.",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.steamshipauthority.com/visitors",
+   "publisher": "The Steamship Authority",
+   "title": "Visitors",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The seven mile trip from Woods Hole to beautiful Martha’s Vineyard takes just 45 minutes. And you have your choice of two ports for your arrival: Vineyard Haven or Oak Bluffs (May-October).",
+     "supports": "Woods Hole–MV 45 min, 7 miles; ports"
+    },
+    {
+     "quote": "In season, the 26 mile journey from Hyannis to Nantucket takes just one hour, dock-to-dock, aboard our high-speed passenger vessel. Want to make it a more leisurely voyage? Our traditional ferries from Hyannis can get you to Nantucket in 2 hours and 15 minutes.",
+     "supports": "Hyannis–Nantucket 1 hr in season, 2h15 traditional, 26 miles"
+    },
+    {
+     "quote": "Please note: passenger reservations are not needed for our traditional ferries to Martha’s Vineyard and Nantucket.",
+     "supports": "no passenger reservations on traditional ferries"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "url": "https://www.steamshipauthority.com/visitors/fares",
+   "publisher": "The Steamship Authority",
+   "title": "Fare Information (Visitors)",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Traditional Service (Crossing time of 45 minutes) Passengers One-Way Round-Trip Fare Description Period Amount Amount Adults (Fares include Town Embarkation Fee of $0.50 one-way or $1.00 round-trip) January 5, 2026 - December 31, 2026 $11.00 $22.00",
+     "supports": "MV adult one-way $11.00 (2026)"
+    },
+    {
+     "quote": "Traditional Service (Crossing time of 2 hours and 15 minutes) Passengers One-Way Round-Trip Fare Description Period Amount Amount Adults (Fares include Town Embarkation Fee of $0.50 one-way or $1.00 round-trip) January 5, 2026 - December 31, 2026 $21.50 $43.00",
+     "supports": "Nantucket traditional adult one-way $21.50"
+    },
+    {
+     "quote": "High-Speed Passenger-Only Service (Dock to Dock in 1 hour) Passengers One-Way Round-Trip Fare Description Period Amount Amount Adults (Fares include Town Embarkation Fee of $0.50 one-way or $1.00 round-trip) January 5, 2026 - December 31, 2026 $48.50 $93.00",
+     "supports": "Nantucket high-speed adult one-way $48.50"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "url": "https://www.steamshipauthority.com/visitors/faqs",
+   "publisher": "The Steamship Authority",
+   "title": "Visitor FAQs",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Can I make a reservation to travel with a vehicle on a particular trip? Yes, to the extent that space is available. We accept reservations for vehicles on all of our passenger/vehicle ferries and routes.",
+     "supports": "vehicle reservations"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "url": "https://www.steamshipauthority.com/visitors/island_transportation",
+   "publisher": "The Steamship Authority",
+   "title": "On-Island Transportation",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Vineyard Transit Authority (VTA) offers year-round, island-wide public transportation, with service to and from both the Steamship Authority’s Vineyard Haven and Oak Bluffs Terminals.",
+     "supports": "VTA year-round"
+    },
+    {
+     "quote": "The Wave is operated by the Nantucket Regional Transit Authority from mid-May through early October. Visitors can catch The Wave one block from the Nantucket Steamboat Wharf on Broad Street.",
+     "supports": "Wave mid-May–early Oct"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "url": "https://www.mvy.com/explore/towns/",
+   "publisher": "Martha's Vineyard Chamber of Commerce",
+   "title": "Towns",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Island of Martha’s Vineyard is just 7 miles off the coast of Cape Cod in Massachusetts. On less than 100 square miles, you’ll find 6 adorable small towns, each with their own highlights and distinctive personality.",
+     "supports": "7 miles; <100 sq mi; 6 towns"
+    },
+    {
+     "quote": "basically when you hear “up-Island” it means the western, more rural towns of West Tisbury, Chilmark and Aquinnah. “Down-Island” refers to the busy port towns of Tisbury (Vineyard Haven), Oak Bluffs and Edgartown.",
+     "supports": "up/down-Island"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "url": "https://www.umass.edu/news/article/massachusetts-keeps-pace-us-growth-island-counties-show-big-gains-and-cape-cod",
+   "publisher": "UMass Amherst",
+   "title": "Massachusetts Keeps Pace with U.S. Growth; Island Counties Show Big Gains and Cape Cod Reverses Population Drain",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The island county of Nantucket, which is also the Town of Nantucket, was the fastest growing county in Massachusetts in terms of percentage change, increasing by 40.1% since the last Census count in 2010.",
+     "supports": "Nantucket county = town; 40.1%"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "url": "https://capecodcommission.org/about-us/newsroom/initial-2020-census-results-released",
+   "publisher": "Cape Cod Commission",
+   "title": "Initial 2020 Census results released",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Town-level population data indicates that mid- and upper-Cape towns continue to more year-round residents than lower- and outer-Cape towns.",
+     "supports": "more year-round residents mid/upper"
+    },
+    {
+     "quote": "Vacancy rates varied from town to town, with the highest vacancy rates seen on the Outer Cape.",
+     "supports": "highest vacancy Outer Cape"
+    },
+    {
+     "quote": "Until more detailed seasonality data becomes available, vacant housing units can be used as a proxy for understanding the prevalence of seasonal or second homes within the region.",
+     "supports": "vacancy as proxy for seasonal homes"
+    },
+    {
+     "quote": "The 2020 count is 228,996 residents",
+     "supports": "Cape 2020 population"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "url": "https://www.capecodchamber.org/explore/regions/upper-cape/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Upper Cape",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Upper Cape region of Cape Cod, Massachusetts is located at the westernmost section of Cape Cod, closest to the two bridges and the mainland. Encompassing the towns of Bourne, Falmouth, Sandwich, and Mashpee",
+     "supports": "Upper Cape towns; closest to bridges"
+    },
+    {
+     "quote": "Both the Bourne and Sagamore Bridges, the Cape’s only links to the mainland other than a railroad bridge, are situated in Bourne. Bike paths run along both sides of the Canal for roughly 8 miles between the two bridges, making it a popular spot for running, biking and fishing.",
+     "supports": "Bourne: both bridges, only links; canal bike paths ~8 miles"
+    },
+    {
+     "quote": "Falmouth’s eight distinctive villages are filled with character and charm, and the town is the closest mainland point to the island of Martha’s Vineyard, located seven miles offshore.",
+     "supports": "Falmouth eight villages; closest mainland point to MV, 7 miles"
+    },
+    {
+     "quote": "The picturesque town of Falmouth is well known for its beautiful beaches and crystal clear waters of Buzzards Bay and Vineyard Sound.",
+     "supports": "Falmouth beaches on Buzzards Bay and Vineyard Sound"
+    },
+    {
+     "quote": "The bustling village of Woods Hole is the world-renowned hub of oceanic scientific research.",
+     "supports": "Woods Hole village, ocean science"
+    },
+    {
+     "quote": "The town of Mashpee encompasses sandy beaches, freshwater ponds and enchanting woodlands. Mashpee was established as a reserve for the last remaining descendants of the Mashpee Tribe of Wampanoag",
+     "supports": "Mashpee ponds, woodlands, Wampanoag history"
+    },
+    {
+     "quote": "Community events are held at the sidewalk-lined Mashpee Commons shopping outlet year-round.",
+     "supports": "Mashpee Commons sidewalk-lined shopping"
+    },
+    {
+     "quote": "Points of Interest: Mashpee Commons, Mashpee Mashpee Wampanoag Indian Museum, Mashpee South Cape Beach State Park, Mashpee",
+     "supports": "Mashpee points of interest"
+    },
+    {
+     "quote": "History abounds in Sandwich, the oldest town on Cape Cod, from its historic Town Hall Square to the 1654 Dexter grist mill that still grinds corn at the edge of tranquil Shawme Pond. Sandwich’s designated Glass Town Cultural District",
+     "supports": "Sandwich oldest town; 1654 grist mill; Glass Town district"
+    },
+    {
+     "quote": "Points of Interest Glass Town Cultural District Heritage Museums & Gardens Sandwich Boardwalk Sandwich Glass Museum",
+     "supports": "Sandwich Glass Museum"
+    },
+    {
+     "quote": "Historic Route 6A winds its way through town, featuring shops, restaurants and antiquing along its way.",
+     "supports": "Sandwich Route 6A antiquing"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "url": "https://www.capecodchamber.org/explore/regions/",
+   "publisher": "Cape Cod Chamber of Commerce",
+   "title": "Regions of Cape Cod",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Cape Cod, Massachusetts is a beautiful sandy peninsula that curls like an arm into the Atlantic Ocean, bordered by Cape Cod Bay to the north, Nantucket Sound to the south, and Buzzards Bay to the west. There are four regions of Cape Cod",
+     "supports": "four regions; bordering waters"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "url": "https://www.hylinecruises.com/nantucket-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Nantucket Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Fast Connection: Just 60 minutes from Hyannis to Nantucket.",
+     "supports": "60 minutes"
+    },
+    {
+     "quote": "we’ve been providing seasonal ferry service since 1973 and year-round service since December 1995.",
+     "supports": "year-round"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "url": "https://www.hylinecruises.com/marthas-vineyard-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Martha's Vineyard Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Ferry Service from Hyannis to Oak Bluffs, Martha’s Vineyard Our seasonal high speed passenger ferry service to Martha’s Vineyard gets you to Oak Bluffs quickly in just 1 hour.",
+     "supports": "Hyannis–Oak Bluffs 1 hr seasonal"
+    },
+    {
+     "quote": "We’ve been taking passengers to the Vineyard seasonally, May through October",
+     "supports": "May through October"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "url": "https://islandqueen.com/",
+   "publisher": "Island Queen",
+   "title": "The Island Queen Ferry to Martha's Vineyard",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "CLOSED FOR THE SEASON – Opening Day is May 28, 2027",
+     "supports": "closed; opens May 28, 2027"
+    },
+    {
+     "quote": "Your ferry ride from Falmouth to Oak Bluffs is just 35 minutes.",
+     "supports": "35 minutes"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "url": "https://www.freedomferry.com/",
+   "publisher": "Freedom Cruise Line",
+   "title": "Nantucket Ferry",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Less than 80 minutes from Harwich Port FERRY SERVICE DOCKS AT STRAIGHT WHARF IN DOWNTOWN NANTUCKET Freedom Cruise Line offers daily Nantucket Ferry service departing from Harwich Port Cape Cod.",
+     "supports": "under 80 min; Straight Wharf; Harwich Port"
+    },
+    {
+     "quote": "to the historic whaling port of Nantucket.",
+     "supports": "historic whaling port"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "url": "https://www.nps.gov/caco/index.htm",
+   "publisher": "National Park Service, Cape Cod National Seashore",
+   "title": "Cape Cod National Seashore (park home page)",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Forty miles of pristine sandy beach, marshes, ponds, and uplands support diverse species.",
+     "supports": "forty miles"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "url": "https://www.nps.gov/caco/planyourvisit/biking-at-cape-cod-national-seashore.htm",
+   "publisher": "National Park Service, Cape Cod National Seashore",
+   "title": "Biking at Cape Cod National Seashore",
+   "checked": "2026-12-13",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "There are three bike trails in the seashore: Nauset in Eastham, Head of the Meadow in Truro, and Province Lands in Provincetown. In addition, the Cape Cod Rail Trail, maintained by the Commonwealth of Massachusetts, runs 26 miles between the towns of Dennis and Wellfleet.",
+     "supports": "three Seashore trails; Rail Trail 26 mi Dennis–Wellfleet"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "url": "https://www.mass.gov/doc/cape-cod-bridges-feis-chapter-1-introduction/download",
+   "publisher": "Massachusetts Department of Transportation",
+   "title": "Cape Cod Bridges Program Final Environmental Impact Statement, Chapter 1: Introduction",
+   "checked": "2026-11-20",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "the Cape Cod peninsula in Barnstable County, which comprises 15 towns with a year-round population of approximately 230,000 residents.",
+     "supports": "15 towns"
+    }
+   ]
+  }
+ ],
+ "gaps": []
+}
