@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-13T22:11:03Z",
+  "updated_at": "2026-12-14T14:50:29Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -12,7 +12,7 @@
       "location": "Plymouth, MA, US",
       "reported_by": "iNaturalist \u00b7 conorrowles",
       "reported_at": "2026-12-13T14:01:37Z",
-      "time_ago": "8 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774168967/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/420018264"
@@ -60,18 +60,18 @@
       "source_url": "https://www.inaturalist.org/observations/419914453"
     },
     {
-      "id": "inat-419743186",
+      "id": "inat-419751562",
       "species": "seal",
       "count": 1,
-      "lat": 42.0624,
-      "lng": -70.2459,
-      "location": "Provincetown, MA, US",
-      "reported_by": "iNaturalist \u00b7 cbuelow45",
-      "reported_at": "2026-12-11T17:39:56Z",
+      "lat": 41.777,
+      "lng": -70.4957,
+      "location": "Bourne, MA 02532, USA",
+      "reported_by": "iNaturalist \u00b7 nataliedt",
+      "reported_at": "2026-12-11T21:30:27Z",
       "time_ago": "2 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773608812/medium.jpg",
-      "notes": "Grey Seal",
-      "source_url": "https://www.inaturalist.org/observations/419743186"
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773625891/medium.jpg",
+      "notes": "Harbor Seal",
+      "source_url": "https://www.inaturalist.org/observations/419751562"
     },
     {
       "id": "inat-419947730",
@@ -96,38 +96,10 @@
       "location": "Plymouth, MA, US",
       "reported_by": "iNaturalist \u00b7 robbieedun",
       "reported_at": "2026-12-06T12:37:00Z",
-      "time_ago": "7 days ago",
+      "time_ago": "8 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771903270/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/418914790"
-    },
-    {
-      "id": "inat-417811206",
-      "species": "humpback",
-      "count": 1,
-      "lat": 42.0642,
-      "lng": -70.2458,
-      "location": "Provincetown, MA, US",
-      "reported_by": "iNaturalist \u00b7 beesearcher",
-      "reported_at": "2026-11-29T19:23:28Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769678748/medium.jpg",
-      "notes": "Humpback Whale",
-      "source_url": "https://www.inaturalist.org/observations/417811206"
-    },
-    {
-      "id": "inat-417685970",
-      "species": "humpback",
-      "count": 1,
-      "lat": 42.0642,
-      "lng": -70.2459,
-      "location": "Provincetown, MA, US",
-      "reported_by": "iNaturalist \u00b7 annathn",
-      "reported_at": "2026-11-29T14:00:29Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769432990/medium.jpg",
-      "notes": "Humpback Whale",
-      "source_url": "https://www.inaturalist.org/observations/417685970"
     }
   ]
 }
