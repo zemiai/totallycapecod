@@ -283,7 +283,8 @@
       "cluster": "family",
       "keywords": ["things to do in cape cod when it rains", "cape cod rainy day", "things to do in cape cod with kids", "cape cod with a toddler"],
       "priority": 46,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-15",
       "brief": "Indoor attractions with hours/seasons from each attraction's official site (museums, aquariums, libraries' programs), clearly dated.",
       "min_notes": 10
     },
