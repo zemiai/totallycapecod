@@ -730,6 +730,38 @@
       "auto": false,
       "annual": true,
       "brief": "Hand-written Dec 10, 2026. Five rinks (Gallo Bourne, Falmouth, HYCC Hyannis, Tony Kent South Dennis, Charles Moore Orleans) from each rink's own page; pond ice safety from Mass. DCR. Brewster outdoor rink and Pelham House rink could not be confirmed on official sites, so left out. Refresh prices/times each November."
+    },
+    {
+      "id": "best-cape-cod-town-to-stay-in",
+      "slug": "best-cape-cod-town-to-stay-in",
+      "title": "Which Cape Cod Town Should You Stay In? All 15 Towns Compared",
+      "cluster": "planning",
+      "keywords": [
+        "best town to stay in cape cod",
+        "where to stay on cape cod",
+        "cape cod towns compared"
+      ],
+      "priority": 27,
+      "status": "published",
+      "published": "2026-12-13",
+      "auto": false,
+      "brief": "Hand-written Dec 13, 2026 as an AI-search comparison page (answer first, table with 'good fit', Q&A). Town facts from the Cape Cod Chamber's four region pages; ferries from each operator; Rail Trail from NPS. Re-check ferry seasons each spring."
+    },
+    {
+      "id": "cape-cod-vs-marthas-vineyard-vs-nantucket",
+      "slug": "cape-cod-vs-marthas-vineyard-vs-nantucket",
+      "title": "Cape Cod vs. Martha's Vineyard vs. Nantucket: How They Compare",
+      "cluster": "planning",
+      "keywords": [
+        "cape cod vs marthas vineyard",
+        "cape cod vs nantucket",
+        "marthas vineyard vs nantucket"
+      ],
+      "priority": 29,
+      "status": "published",
+      "published": "2026-12-13",
+      "auto": false,
+      "brief": "Hand-written Dec 13, 2026 as an AI-search comparison page. Steamship Authority fares are 2026 fares: update them each January. Overlaps the queued ferries guide only on crossing times."
     }
   ]
 }

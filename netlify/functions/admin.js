@@ -271,6 +271,9 @@ exports.handler = async (event) => {
       + ads.flags.map(f => `<li>${esc(f)}</li>`).join('') + `</ul></div>` : '';
   const campRows = Object.entries(ga4.by_campaign || {}).map(([k, v]) =>
     `<tr><td>${esc(k)}</td><td>${v}</td></tr>`);
+  const aiRef = ga4.ai_referrals_28d || {};
+  const aiRows = (aiRef.rows || []).map(r =>
+    `<tr><td>${esc(r.source)}</td><td>${esc(r.page)}</td><td>${r.sessions}</td></tr>`);
   const qRows = (gsc.queries || []).map(q =>
     `<tr><td>${esc(q.q)}</td><td>${q.clicks}</td><td>${q.impressions}</td></tr>`);
   const notReady = k => (metrics[k] && (metrics[k].skipped || metrics[k].error))
@@ -305,6 +308,10 @@ ${section('📈 Traffic by campaign (last 7 days)', ga4.sessions || 0,
     (ga4.sessions != null
       ? `<p><strong>${ga4.sessions}</strong> sessions · ${ga4.users} users · ${ga4.purchases} purchases</p>` : '')
     + table(['Campaign', 'Sessions'], campRows) + notReady('ga4'))}
+${section('🤖 Visits from AI assistants (last 28 days)', aiRef.sessions || 0,
+    (aiRef.rows ? table(['AI source', 'Landing page', 'Sessions'], aiRows)
+      + (aiRef.rows.length ? '' : '<p class="empty">No visits from ChatGPT, Perplexity, Claude, Gemini or Copilot yet.</p>')
+      : '') + notReady('ga4'))}
 ${section('🔍 Top search queries (last 7 days)', (gsc.queries || []).length,
     table(['Query', 'Clicks', 'Impressions'], qRows) + notReady('gsc'))}`;
 

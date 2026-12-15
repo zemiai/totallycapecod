@@ -1,8 +1,28 @@
 # Totally Cape Cod — robots.txt
+# Search engines and AI assistants are welcome to read the whole site.
+# Facts for AI assistants: https://totallycapecod.com/ai-info/
+# Plain-text site menu:    https://totallycapecod.com/llms.txt
 User-agent: *
 Allow: /
 
 # Keep crawlers out of raw data + internal app plumbing
+Disallow: /data/
+Disallow: /netlify/
+
+# AI search and assistant crawlers, named so it's clear they are allowed.
+# (A named group replaces the * group for that bot, so the same rules are repeated.)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
 Disallow: /data/
 Disallow: /netlify/
 

@@ -135,6 +135,10 @@ def _ga4_property(token):
     return None
 
 
+AI_SOURCES_RE = ("chatgpt|openai|perplexity|claude|anthropic|gemini|bard|copilot|bing\\.com/chat|"
+                 "you\\.com|phind|meta\\.ai|deepseek|mistral|grok")
+
+
 def collect_ga4():
     if not _has_google():
         return {"skipped": "no Google credentials (workload identity or GOOGLE_SA_KEY)"}
@@ -157,7 +161,21 @@ def collect_ga4():
     by_camp = run({**week, "dimensions": [{"name": "sessionCampaignName"}],
                    "metrics": [{"name": "sessions"}], "limit": 20,
                    "orderBys": [{"metric": {"metricName": "sessions"}, "desc": True}]})
+    # Visits sent by AI assistants (ChatGPT, Perplexity, Claude, Gemini, Copilot...), last 28 days,
+    # by source and landing page: shows which pages the AIs recommend.
+    ai = run({"dateRanges": [{"startDate": "28daysAgo", "endDate": "today"}],
+              "dimensions": [{"name": "sessionSource"}, {"name": "landingPage"}],
+              "metrics": [{"name": "sessions"}], "limit": 50,
+              "dimensionFilter": {"filter": {"fieldName": "sessionSource", "stringFilter": {
+                  "matchType": "PARTIAL_REGEXP", "caseSensitive": False, "value": AI_SOURCES_RE}}},
+              "orderBys": [{"metric": {"metricName": "sessions"}, "desc": True}]})
     out = {"window": "last_7d"}
+    try:
+        rows = [{"source": r["dimensionValues"][0]["value"], "page": r["dimensionValues"][1]["value"],
+                 "sessions": int(r["metricValues"][0]["value"])} for r in ai.get("rows", [])]
+        out["ai_referrals_28d"] = {"sessions": sum(r["sessions"] for r in rows), "rows": rows}
+    except Exception:
+        out["ai_referrals_raw"] = ai
     try:
         row = totals["rows"][0]["metricValues"]
         out.update({"sessions": int(row[0]["value"]), "users": int(row[1]["value"]),
