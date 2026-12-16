@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:40:23Z",
+ "generated_at": "2026-12-16T19:49:01Z",
  "meta_ads": {
   "skipped": "FB_ADS_TOKEN / FB_AD_ACCOUNT_ID not set"
  },
@@ -9,12 +9,12 @@
  "ga4": {
   "window": "last_7d",
   "ai_referrals_28d": {
-   "sessions": 53,
+   "sessions": 51,
    "rows": [
     {
      "source": "chatgpt.com",
      "page": "/guides/cape-cod-holiday-events-2026",
-     "sessions": 20
+     "sessions": 19
     },
     {
      "source": "chatgpt.com",
@@ -23,13 +23,13 @@
     },
     {
      "source": "chatgpt.com",
-     "page": "/guides/cape-cod-in-december",
+     "page": "/guides/cape-cod-in-november",
      "sessions": 6
     },
     {
      "source": "chatgpt.com",
-     "page": "/guides/cape-cod-in-november",
-     "sessions": 6
+     "page": "/guides/cape-cod-in-december",
+     "sessions": 5
     },
     {
      "source": "chatgpt.com",
@@ -78,15 +78,15 @@
     }
    ]
   },
-  "sessions": 448,
-  "users": 383,
+  "sessions": 402,
+  "users": 326,
   "purchases": 0,
   "by_campaign": {
-   "(organic)": 279,
-   "(direct)": 144,
-   "(ai-assistant)": 14,
-   "(referral)": 7,
-   "(not set)": 5
+   "(organic)": 257,
+   "(direct)": 122,
+   "(ai-assistant)": 11,
+   "(referral)": 8,
+   "(not set)": 3
   }
  },
  "gsc": {
