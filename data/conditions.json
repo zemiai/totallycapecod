@@ -1,40 +1,40 @@
 {
   "today": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "weather": {
       "temp_high": 58,
-      "temp_low": 31,
+      "temp_low": 52,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
       "wind_mph": 10,
       "wind_dir": "SW"
     },
     "sun": {
-      "sunrise": "7:00 AM",
+      "sunrise": "7:01 AM",
       "sunset": "4:10 PM",
       "civil_twilight_end": "4:41 PM",
       "source": "sunrise-sunset.org"
     },
     "tides": [
       {
-        "time": "3:58 AM",
+        "time": "4:40 AM",
         "type": "high",
         "height_ft": 4.3
       },
       {
-        "time": "10:09 AM",
+        "time": "10:59 AM",
         "type": "low",
         "height_ft": 0.4
       },
       {
-        "time": "3:54 PM",
+        "time": "4:44 PM",
         "type": "high",
-        "height_ft": 4.8
+        "height_ft": 4.6
       },
       {
-        "time": "10:47 PM",
+        "time": "11:29 PM",
         "type": "low",
-        "height_ft": -0.0
+        "height_ft": 0.0
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
@@ -46,10 +46,10 @@
     {
       "date": "2026-12-16",
       "day": "Wed",
+      "temp_low": 31,
       "temp_high": 58,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 31,
       "sunrise": "7:01 AM",
       "sunset": "4:10 PM",
       "low_tide": "10:59 AM",
@@ -114,8 +114,19 @@
       "sunset": "4:12 PM",
       "low_tide": "2:47 AM",
       "high_tide": "8:48 AM"
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue",
+      "temp_high": 49,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "sunrise": "7:04 AM",
+      "sunset": "4:13 PM",
+      "low_tide": "3:44 AM",
+      "high_tide": "9:42 AM"
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-16T01:03:25Z"
+  "updated_at": "2026-12-16T05:52:35Z"
 }
