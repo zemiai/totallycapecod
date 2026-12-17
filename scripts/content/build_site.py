@@ -190,9 +190,9 @@ def cite_html(text: str, slug: str, cite_base: str | None = None) -> str:
         nums = [n.strip() for n in m.group(1).split(",")]
         if cite_base is not None:
             links = "".join(f'<a href="{cite_base}#src-{n}" aria-label="Source {n}">{n}</a>' for n in nums)
-            return f'<sup class="cite cite-q">{links}</sup>'
+            return f'<span data-nosnippet><sup class="cite cite-q">{links}</sup></span>'
         links = ",".join(f'<a href="#src-{n}" aria-label="Source {n}">{n}</a>' for n in nums)
-        return f'<sup class="cite">[{links}]</sup>'
+        return f'<span data-nosnippet><sup class="cite">[{links}]</sup></span>'
     return CITE_RE.sub(rep, text)
 
 

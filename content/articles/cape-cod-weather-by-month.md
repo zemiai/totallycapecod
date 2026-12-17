@@ -1,11 +1,11 @@
 ---
 title: "Cape Cod Weather by Month: Temperatures, Water, Rain, Snow and Daylight"
-seo_title: "Cape Cod Weather by Month: Highs, Lows, Water Temps & Snow"
+seo_title: "Cape Cod Weather by Month: Jan–Dec Highs, Lows & Water Temps"
 slug: cape-cod-weather-by-month
 kicker: "Seasons"
-description: "Cape Cod weather by month from NOAA: average highs and lows, rain, snow, freezing nights, water temperatures at four spots, and sunrise and sunset times."
+description: "Cape Cod weather by month from NOAA: January averages 40°F/24°F, July 81°F/65°F. Highs, lows, rain, snow, water temps and sunsets for all 12 months."
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-17
 author: versel-johnson
 cluster: seasons
 hero_photo: rm-nauset-light-night
@@ -226,7 +226,11 @@ Water on nearly every side means the Cape keeps more than one climate, and it sh
 
 ## Month by month
 
-### January
+Jump to a month: [Jan](#cape-cod-weather-in-january) · [Feb](#cape-cod-weather-in-february) · [Mar](#cape-cod-weather-in-march) · [Apr](#cape-cod-weather-in-april) · [May](#cape-cod-weather-in-may) · [Jun](#cape-cod-weather-in-june) · [Jul](#cape-cod-weather-in-july) · [Aug](#cape-cod-weather-in-august) · [Sep](#cape-cod-weather-in-september) · [Oct](#cape-cod-weather-in-october) · [Nov](#cape-cod-weather-in-november) · [Dec](#cape-cod-weather-in-december) <!-- nocite -->
+
+### Cape Cod weather in January
+
+In January, Cape Cod averages a high of 39.9°F and a low of 24.1°F at Hyannis, with 3.90 inches of precipitation [1], about 9.5 inches of snow [2], water around 37 to 40°F [5] and sunset around 4:36 PM on the 15th [7].
 
 The coldest month of the year, and the snowiest in Hyannis. Bring the good gloves, not the cute ones. <!-- nocite -->
 
@@ -238,7 +242,9 @@ The coldest month of the year, and the snowiest in Hyannis. Bring the good glove
 
 For indoor plans and winter walks, see [things to do on Cape Cod in winter](/guides/things-to-do-on-cape-cod-in-winter/). <!-- nocite -->
 
-### February
+### Cape Cod weather in February
+
+In February, Cape Cod averages a high of 41.0°F and a low of 24.8°F at Hyannis, with 3.17 inches of precipitation [1], about 6.3 inches of snow [2], water around 35 to 38°F [5] and sunset around 5:14 PM on the 15th [8].
 
 Still cold, slightly brighter, and the water at Woods Hole is at its chilliest. A fine month for a fireplace and a long walk, in that order. <!-- nocite -->
 
@@ -250,7 +256,9 @@ Still cold, slightly brighter, and the water at Woods Hole is at its chilliest. 
 
 For indoor plans and winter walks, see [things to do on Cape Cod in winter](/guides/things-to-do-on-cape-cod-in-winter/). <!-- nocite -->
 
-### March
+### Cape Cod weather in March
+
+In March, Cape Cod averages a high of 45.9°F and a low of 30.3°F at Hyannis, with 4.25 inches of precipitation [1], about 3.6 inches of snow [2], water around 38 to 42°F [5] and sunset around 6:48 PM on the 15th [9].
 
 Spring on the calendar, winter on the thermometer. Pack as if the calendar were lying, because it is. <!-- nocite -->
 
@@ -260,7 +268,9 @@ Spring on the calendar, winter on the thermometer. Pack as if the calendar were 
 - **Water:** 38.1°F at Woods Hole, 39.4°F in Nantucket Sound and 42.0°F at Chatham's Lydia Cove [5].
 - **Daylight on the 15th:** sunrise 6:53 AM, sunset 6:48 PM [9].
 
-### April
+### Cape Cod weather in April
+
+In April, Cape Cod averages a high of 55.2°F and a low of 38.5°F at Hyannis, with 3.90 inches of precipitation [1], water around 46 to 49°F [5] and sunset around 7:22 PM on the 15th [10].
 
 The thaw arrives in earnest, the freezing nights thin out, and the water is still bracing enough to make your ankles file a complaint. <!-- nocite -->
 
@@ -270,7 +280,9 @@ The thaw arrives in earnest, the freezing nights thin out, and the water is stil
 - **Water:** 45.5°F at Woods Hole, 46.5°F in Nantucket Sound and 49.1°F at Chatham's Lydia Cove [5].
 - **Daylight on the 15th:** sunrise 6:01 AM, sunset 7:22 PM [10].
 
-### May
+### Cape Cod weather in May
+
+In May, Cape Cod averages a high of 65.0°F and a low of 48.0°F at Hyannis, with 3.42 inches of precipitation [1], water around 54 to 56°F [5] and sunset around 7:54 PM on the 15th [11].
 
 Longer evenings and a first real taste of warm days. Keep a sweater in the car for the evenings. <!-- nocite -->
 
@@ -280,7 +292,9 @@ Longer evenings and a first real taste of warm days. Keep a sweater in the car f
 - **Water:** 54.8°F at Woods Hole, 54.4°F in Nantucket Sound and 56.5°F at Chatham's Lydia Cove [5].
 - **Daylight on the 15th:** sunrise 5:22 AM, sunset 7:54 PM [11].
 
-### June
+### Cape Cod weather in June
+
+In June, Cape Cod averages a high of 73.9°F and a low of 57.5°F at Hyannis, with 3.14 inches of precipitation [1], water around 63 to 64°F [5] and sunset around 8:17 PM on the 15th [12].
 
 Early summer, long light and water that's warming fast but hasn't quite finished the job. <!-- nocite -->
 
@@ -289,7 +303,9 @@ Early summer, long light and water that's warming fast but hasn't quite finished
 - **Water:** 64.0°F at Woods Hole, 64.0°F in Nantucket Sound and 63.3°F at Chatham's Lydia Cove [5].
 - **Daylight on the 15th:** sunrise 5:06 AM, sunset 8:17 PM [12].
 
-### July
+### Cape Cod weather in July
+
+In July, Cape Cod averages a high of 80.8°F and a low of 64.8°F at Hyannis, with 2.68 inches of precipitation [1], water around 69 to 73°F [5] and sunset around 8:14 PM on the 15th [13].
 
 The warmest month and, as it happens, the driest. If you've been waiting for beach weather, this is it. <!-- nocite -->
 
@@ -300,7 +316,9 @@ The warmest month and, as it happens, the driest. If you've been waiting for bea
 
 For when the bridges back up, see our [bridge traffic guide](/guides/sagamore-bourne-bridge-traffic-best-times/). <!-- nocite -->
 
-### August
+### Cape Cod weather in August
+
+In August, Cape Cod averages a high of 79.7°F and a low of 63.4°F at Hyannis, with 3.25 inches of precipitation [1], water around 69 to 75°F [5] and sunset around 7:41 PM on the 15th [14].
 
 Nearly as warm as July, with the warmest water of the year. The ocean has spent all summer warming up and is finally ready. <!-- nocite -->
 
@@ -311,7 +329,9 @@ Nearly as warm as July, with the warmest water of the year. The ocean has spent 
 
 For when the bridges back up, see our [bridge traffic guide](/guides/sagamore-bourne-bridge-traffic-best-times/). <!-- nocite -->
 
-### September
+### Cape Cod weather in September
+
+In September, Cape Cod averages a high of 73.1°F and a low of 55.8°F at Hyannis, with 3.85 inches of precipitation [1], water around 66 to 70°F [5] and sunset around 6:51 PM on the 15th [15].
 
 Warm days, cooler nights, and water that still remembers August. <!-- nocite -->
 
@@ -320,7 +340,9 @@ Warm days, cooler nights, and water that still remembers August. <!-- nocite -->
 - **Water:** 69.4°F at Woods Hole, 70.1°F in Nantucket Sound and 66.1°F at Chatham's Lydia Cove [5].
 - **Daylight on the 15th:** sunrise 6:21 AM, sunset 6:51 PM [15].
 
-### October
+### Cape Cod weather in October
+
+In October, Cape Cod averages a high of 63.4°F and a low of 45.7°F at Hyannis, with 4.33 inches of precipitation [1], water around 60 to 62°F [5] and sunset around 6:00 PM on the 15th [16].
 
 Crisp days and the first frosty nights. Layers, layers, layers. <!-- nocite -->
 
@@ -330,7 +352,9 @@ Crisp days and the first frosty nights. Layers, layers, layers. <!-- nocite -->
 - **Water:** 61.7°F at Woods Hole, 61.6°F in Nantucket Sound and 59.7°F at Chatham's Lydia Cove [5].
 - **Daylight on the 15th:** sunrise 6:53 AM, sunset 6:00 PM [16].
 
-### November
+### Cape Cod weather in November
+
+In November, Cape Cod averages a high of 53.5°F and a low of 37.3°F at Hyannis, with 4.13 inches of precipitation [1], water around 50 to 52°F [5] and sunset around 4:21 PM on the 15th [17].
 
 Cool, gray and gloriously uncrowded, with sunset before most people have left work. <!-- nocite -->
 
@@ -342,7 +366,9 @@ Cool, gray and gloriously uncrowded, with sunset before most people have left wo
 
 Our [Cape Cod in November guide](/guides/cape-cod-in-november/) covers what's open and what's on. <!-- nocite -->
 
-### December
+### Cape Cod weather in December
+
+In December, Cape Cod averages a high of 45.2°F and a low of 29.3°F at Hyannis, with 4.68 inches of precipitation [1], about 2.1 inches of snow [2], water around 43 to 44°F [5] and sunset around 4:12 PM on the 15th [18].
 
 Cold, dark early and the wettest month of the year, which is a fine excuse to start the evening at 4:30. <!-- nocite -->
 
