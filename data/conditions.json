@@ -3,7 +3,7 @@
     "date": "2026-12-18",
     "weather": {
       "temp_high": 44,
-      "temp_low": 36,
+      "temp_low": 37,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "wind_mph": 2,
@@ -46,7 +46,7 @@
     {
       "date": "2026-12-18",
       "day": "Fri",
-      "temp_low": 34,
+      "temp_low": 31,
       "temp_high": 44,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
@@ -58,10 +58,10 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "temp_high": 41,
+      "temp_high": 42,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 34,
+      "temp_low": 32,
       "sunrise": "7:02 AM",
       "sunset": "4:11 PM",
       "low_tide": "1:03 AM",
@@ -73,7 +73,7 @@
       "temp_high": 43,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 36,
+      "temp_low": 33,
       "sunrise": "7:03 AM",
       "sunset": "4:12 PM",
       "low_tide": "1:54 AM",
@@ -82,10 +82,10 @@
     {
       "date": "2026-12-21",
       "day": "Mon",
-      "temp_high": 47,
+      "temp_high": 46,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 37,
+      "temp_low": 36,
       "sunrise": "7:04 AM",
       "sunset": "4:12 PM",
       "low_tide": "2:47 AM",
@@ -94,10 +94,10 @@
     {
       "date": "2026-12-22",
       "day": "Tue",
-      "temp_high": 50,
+      "temp_high": 49,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 43,
+      "temp_low": 42,
       "sunrise": "7:04 AM",
       "sunset": "4:13 PM",
       "low_tide": "3:44 AM",
@@ -128,5 +128,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-18T05:52:30Z"
+  "updated_at": "2026-12-18T08:52:28Z"
 }
