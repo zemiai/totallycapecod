@@ -5,7 +5,7 @@ slug: provincetown-in-the-off-season
 kicker: "Town guide"
 description: "Provincetown in winter 2026–27: what's open, ferry and Cape Air schedules, parking, Pilgrim Monument and PAAM hours, Seashore trails and dated events."
 date: 2026-11-24
-updated: 2026-12-11
+updated: 2026-12-18
 author: versel-johnson
 cluster: towns
 keywords:
@@ -22,7 +22,7 @@ faq:
   - q: "What restaurants are open in Provincetown in winter?"
     a: "The Provincetown Business Guild keeps a What's Open list, last updated November 19, 2026 [1]. It lists Bay Cafe as open 365 days a year, and Kohi Coffee, Liz's Cafe/Anybody's Bar and Mac's Fish House as open daily, while the Lobster Pot and Pepe's Wharf are closed for the season [1]. The guild recommends reconfirming hours on each business's website or social media [1]."
   - q: "Is the Pilgrim Monument open in winter?"
-    a: "Only into early December. The Pilgrim Monument and Provincetown Museum is open Friday through Sunday, 10 a.m. to 4 p.m., and closed for the season starting December 6 [2]."
+    a: "Not in winter. The Pilgrim Monument and Provincetown Museum closed for the season and will reopen in April 2027 [2]."
   - q: "Do you have to pay for parking in Provincetown in winter?"
     a: "The town's parking page says the paid parking season ends Monday, November 2, 2026, and resumes May 1, 2027 [33]; during the paid season, the MacMillan Pier lot is $4 an hour and the Grace Hall lot $3 an hour [33]. The town's pages don't spell out off-season charges, so check the signs at the lot. On New Year's Eve, the town says free parking will be available at the MacMillan Pier lot and throughout town [36]. Under town regulations, posted Emergency Snow Routes are tow-away zones with no parking in the event of snowfall [35]."
   - q: "What is there to do in Provincetown on New Year's Eve?"
@@ -39,7 +39,7 @@ sources:
     title: "Visit the Pilgrim Monument and Provincetown Museum"
     publisher: "Pilgrim Monument and Provincetown Museum"
     url: "https://www.pilgrim-monument.org/visit/"
-    accessed: 2026-11-24
+    accessed: 2026-12-18
   - id: 3
     title: "Annual Lighting Ceremony 2026"
     publisher: "Pilgrim Monument and Provincetown Museum"
@@ -54,12 +54,12 @@ sources:
     title: "Current Exhibitions"
     publisher: "Provincetown Art Association and Museum"
     url: "https://paam.org/exhibitions/"
-    accessed: 2026-11-24
+    accessed: 2026-12-18
   - id: 6
     title: "Upcoming Exhibitions"
     publisher: "Provincetown Art Association and Museum"
     url: "https://paam.org/exhibitions/upcoming-exhibitions/"
-    accessed: 2026-11-24
+    accessed: 2026-12-18
   - id: 7
     title: "Happening Now"
     publisher: "Provincetown Theater"
@@ -298,20 +298,19 @@ Under the town's parking regulations, Emergency Snow Routes are posted in winter
 
 ## Pilgrim Monument and Provincetown Museum
 
-The monument and museum are open Friday through Sunday and closed for the season starting December 6 [2]. Hours are 10 a.m. to 4 p.m., with the last ticket sold at 3 p.m. and the last climb at 3:15 p.m. [2]. Admission is $23 for adults; $18 for teens 13–17, seniors 65 and over and veterans; $10 for youth 4–12; and free for kids 3 and under [2]. Tickets are sold onsite during open hours [2].
+The monument and museum are closed for the season and will reopen in April 2027 [2]. Posted hours are 10 a.m. to 4 p.m., with the last ticket sold at 3 p.m. and the last climb at 3:15 p.m. [2]. Admission is $23 for adults; $18 for teens 13–17, seniors 65 and over and veterans; $10 for youth 4–12; and free for kids 3 and under [2]. Tickets are sold onsite during open hours [2].
 
 **Lighting on the Hill (now past).** The museum listed its 2026 annual lighting for Thanksgiving Eve, Wednesday, November 25, from 4 to 5:30 p.m., with the countdown and "throw the switch" at 5 p.m. to light the monument for the season [3]. The lighting is the museum's one annual fundraiser [3].
 
-The museum hasn't posted a 2027 reopening date that we could find. <!-- nocite -->
 
 ## Art, theater, film and the library
 
 - **Provincetown Art Association and Museum (PAAM):** open Thursday through Sunday from noon to 5 p.m., closed Thanksgiving and Christmas Day, and open on New Year's Day [4]. General admission is $15 [4].
-- **On view at PAAM:** *The Thinking Hand: Drawings and Works on Paper from the PAAM Collection* (November 20, 2026–February 7, 2027), *Members' Open: Small Works* (through January 10, 2027), *Members' Juried* (through January 17, 2027) and *Recent Gifts to the Collection* (through January 31, 2027) [5].
-- **Coming to PAAM:** *Recent Gifts to the Collection: Part II* (December 4, 2026–January 24, 2027), and *The Fine Arts Work Center Fellows* (January 15–March 7, 2027), with an opening reception on Friday, January 22, 2027, at 6 p.m. [6].
-- **Provincetown Theater:** *The Search for Signs of Intelligent Life in the Universe* plays through December 6, Thursdays through Saturdays at 7 p.m. and Sundays at 2 p.m. [8]. The 2026 Townie Holiday Extravaganza, a variety show, runs Thursday through Saturday, December 17–19, at 7 p.m., and Sunday, December 20, at 2 p.m. [7].
-- **Fine Arts Work Center:** December FAWC Friday, with poet Taylor Johnson and artist Jonathan Lyndon Chase, is Friday, December 4, 2026, from 5 to 9 p.m. [9].
-- **Waters Edge Cinema:** the Provincetown Film Society provides year-round programming [11], and National Theatre Live's *Fleabag* screens Saturday, December 5, at 11 a.m. [11]. The Business Guild lists the cinema as open Thursday through Monday [1].
+- **On view at PAAM:** *The Thinking Hand: Drawings and Works on Paper from the PAAM Collection* (November 20, 2026–February 7, 2027), *Members' Open: Small Works* (through January 10, 2027), *Members' Juried* (through January 17, 2027), *Recent Gifts to the Collection: Part II* (December 4, 2026–January 24, 2027) and *Recent Gifts to the Collection* (through January 31, 2027) [5].
+- **Coming to PAAM:** *The Fine Arts Work Center Fellows* (January 15–March 7, 2027), with an opening reception on Friday, January 29, 2027, at 6 p.m. [6].
+- **Provincetown Theater:** *The Search for Signs of Intelligent Life in the Universe* closed on December 6 [8]. The 2026 Townie Holiday Extravaganza, a variety show, runs Thursday through Saturday, December 17–19, at 7 p.m., and Sunday, December 20, at 2 p.m. [7].
+- **Fine Arts Work Center:** December FAWC Friday, with poet Taylor Johnson and artist Jonathan Lyndon Chase, was Friday, December 4, 2026 [9].
+- **Waters Edge Cinema:** the Provincetown Film Society provides year-round programming [11], and it screened National Theatre Live's *Fleabag* on Saturday, December 5 [11]. The Business Guild lists the cinema as open Thursday through Monday [1].
 - **The Commons:** free and open to the public Monday through Friday, 8:30 a.m. to 5 p.m., and weekends from 10 a.m. to 2 p.m. this fall and winter [12]. Its open-call exhibition *A Long Winter's Nap* runs December 9, 2026, to February 21, 2027 [12].
 - **Provincetown Public Library:** open Monday 10 a.m.–5 p.m., Tuesday through Thursday 10 a.m.–8 p.m., Friday and Saturday 10 a.m.–5 p.m., and Sunday 1–5 p.m. [10].
 
@@ -341,7 +340,7 @@ Here's the National Park Service's current status for the Seashore in Provinceto
 Right whales typically arrive in Cape Cod Bay in early winter, and many stay through mid-May, according to the Center for Coastal Studies in Provincetown [25]. Our [whales and seals in winter guide](/guides/whales-and-seals-cape-cod-winter/) covers where to watch from shore and how close the law lets you get. <!-- nocite -->
 
 - **Winter Birding: Ducks, Loons & Grebes:** Mass Audubon's Wellfleet Bay sanctuary leads this outdoor program at MacMillan Wharf in Provincetown on Saturday, January 2, 2027, from 9 to 10 a.m. [27].
-- **Center for Coastal Studies:** its Holly Folly Spinnaker Talk & Craft Fair is Saturday, December 5, from 11 a.m. to 3 p.m. at 5 Holway Avenue [26].
+- **Center for Coastal Studies:** its Holly Folly Spinnaker Talk & Craft Fair was Saturday, December 5, at 5 Holway Avenue [26].
 
 ## Off-season events with confirmed dates
 
@@ -365,7 +364,7 @@ Right whales typically arrive in Cape Cod Bay in early winter, and many stay thr
 
 Events posted by Provincetown venues and organizers also appear below as they're added, each linked to its original listing. <!-- nocite -->
 
-{{events match="provincetown|ptown" from="2026-11-24" to="2027-04-30" limit="25" group="day"}}
+{{events match="provincetown|ptown" from="2026-12-18" to="2027-04-30" limit="25" group="day"}}
 
 ## Planning tips
 
