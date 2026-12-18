@@ -1,40 +1,40 @@
 {
   "today": {
-    "date": "2026-12-15",
+    "date": "2026-12-18",
     "weather": {
-      "temp_high": 61,
-      "temp_low": 54,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
-      "wind_mph": 9,
-      "wind_dir": "SW"
+      "temp_high": 44,
+      "temp_low": 31,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "wind_mph": 2,
+      "wind_dir": "W"
     },
     "sun": {
-      "sunrise": "7:00 AM",
-      "sunset": "4:10 PM",
-      "civil_twilight_end": "4:41 PM",
+      "sunrise": "7:02 AM",
+      "sunset": "4:11 PM",
+      "civil_twilight_end": "4:42 PM",
       "source": "sunrise-sunset.org"
     },
     "tides": [
       {
-        "time": "3:58 AM",
+        "time": "12:15 AM",
+        "type": "low",
+        "height_ft": 0.1
+      },
+      {
+        "time": "6:13 AM",
+        "type": "high",
+        "height_ft": 4.7
+      },
+      {
+        "time": "12:56 PM",
+        "type": "low",
+        "height_ft": 0.2
+      },
+      {
+        "time": "6:38 PM",
         "type": "high",
         "height_ft": 4.3
-      },
-      {
-        "time": "10:09 AM",
-        "type": "low",
-        "height_ft": 0.4
-      },
-      {
-        "time": "3:54 PM",
-        "type": "high",
-        "height_ft": 4.8
-      },
-      {
-        "time": "10:47 PM",
-        "type": "low",
-        "height_ft": -0.0
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
@@ -44,48 +44,12 @@
   },
   "forecast_7day": [
     {
-      "date": "2026-12-15",
-      "day": "Tue",
-      "temp_low": 50,
-      "temp_high": 61,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
-      "sunrise": "7:00 AM",
-      "sunset": "4:10 PM",
-      "low_tide": "10:09 AM",
-      "high_tide": "3:58 AM"
-    },
-    {
-      "date": "2026-12-16",
-      "day": "Wed",
-      "temp_high": 55,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 32,
-      "sunrise": "7:01 AM",
-      "sunset": "4:10 PM",
-      "low_tide": "10:59 AM",
-      "high_tide": "4:40 AM"
-    },
-    {
-      "date": "2026-12-17",
-      "day": "Thu",
+      "date": "2026-12-18",
+      "day": "Fri",
       "temp_high": 44,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 38,
-      "sunrise": "7:01 AM",
-      "sunset": "4:10 PM",
-      "low_tide": "11:56 AM",
-      "high_tide": "5:25 AM"
-    },
-    {
-      "date": "2026-12-18",
-      "day": "Fri",
-      "temp_high": 46,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 35,
+      "temp_low": 31,
       "sunrise": "7:02 AM",
       "sunset": "4:11 PM",
       "low_tide": "12:15 AM",
@@ -94,10 +58,10 @@
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "temp_high": 43,
+      "temp_high": 42,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 35,
+      "temp_low": 32,
       "sunrise": "7:02 AM",
       "sunset": "4:11 PM",
       "low_tide": "1:03 AM",
@@ -106,10 +70,10 @@
     {
       "date": "2026-12-20",
       "day": "Sun",
-      "temp_high": 46,
+      "temp_high": 43,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 38,
+      "temp_low": 33,
       "sunrise": "7:03 AM",
       "sunset": "4:12 PM",
       "low_tide": "1:54 AM",
@@ -118,15 +82,52 @@
     {
       "date": "2026-12-21",
       "day": "Mon",
-      "temp_high": 48,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
+      "temp_high": 46,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "temp_low": 36,
       "sunrise": "7:04 AM",
       "sunset": "4:12 PM",
       "low_tide": "2:47 AM",
       "high_tide": "8:48 AM"
+    },
+    {
+      "date": "2026-12-22",
+      "day": "Tue",
+      "temp_high": 49,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "temp_low": 42,
+      "sunrise": "7:04 AM",
+      "sunset": "4:13 PM",
+      "low_tide": "3:44 AM",
+      "high_tide": "9:42 AM"
+    },
+    {
+      "date": "2026-12-23",
+      "day": "Wed",
+      "temp_high": 58,
+      "condition": "Rain",
+      "icon": "\ud83c\udf27\ufe0f",
+      "temp_low": 51,
+      "sunrise": "7:04 AM",
+      "sunset": "4:13 PM",
+      "low_tide": "4:41 AM",
+      "high_tide": "10:35 AM"
+    },
+    {
+      "date": "2026-12-24",
+      "day": "Thu",
+      "temp_high": 61,
+      "condition": "Rain",
+      "icon": "\ud83c\udf27\ufe0f",
+      "temp_low": 44,
+      "sunrise": "7:05 AM",
+      "sunset": "4:14 PM",
+      "low_tide": "5:38 AM",
+      "high_tide": "11:29 AM"
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-15T08:52:27Z"
+  "updated_at": "2026-12-18T11:11:23Z"
 }
