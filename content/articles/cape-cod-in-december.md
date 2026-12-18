@@ -5,7 +5,7 @@ slug: cape-cod-in-december
 kicker: "Seasons"
 description: "Cape Cod weather in December: average high 45.2°F, low 29.3°F (NOAA normals, Hyannis), plus 4 PM sunsets, what's open and confirmed holiday events."
 date: 2026-11-17
-updated: 2026-12-10
+updated: 2026-12-15
 author: versel-johnson
 cluster: seasons
 keywords:
@@ -329,7 +329,7 @@ Our [winter whales and seals guide](/guides/whales-and-seals-cape-cod-winter/) c
 
 - **Cape Cod Museum of Natural History, Brewster:** fall 2026 hours are Wednesday through Sunday, 10 AM to 3 PM, with last admission at 2:30 PM, and it's closed for the winter holidays from Monday, December 21, through Saturday, December 26 [21], and on New Year's Eve and New Year's Day [21].
 - **Sandwich Glass Museum:** open seven days a week, 9:30 AM to 5 PM, with live glassblowing demonstrations hourly through December 30 [23]. It's closed Christmas Eve and Christmas Day, then closed December 31 through January 31 [23]. Adult admission is $15 [23].
-- **JFK Hyannis Museum:** open December 10–12 from 10 AM to 6 PM, December 17–19 and 21–23 from 10 AM to 4 PM, and December 28–30 from 10 AM to 4 PM; closed December 24, 25, 26 and 31 [24].
+- **JFK Hyannis Museum:** open December 17–19 and 21–23 from 10 AM to 4 PM, and December 28–30 from 10 AM to 4 PM; closed December 24, 25, 26 and 31 [24].
 - **Cahoon Museum of American Art, Cotuit:** open Wednesday through Sunday, 10 AM to 4 PM, until its season ends on December 20, 2026 [25]. Adult admission is $12 [25].
 - **Cape Cod Museum of Art, Dennis:** open year-round, Tuesday through Saturday 10 AM to 4 PM and Sunday noon to 4 PM [26]. Its *Wrap It Up!* show of small works runs from November 12, 2026, through January 3, 2027, free of admission [26].
 - **Cultural Center of Cape Cod, South Yarmouth:** *Small Wonders*, its 2026 small works holiday exhibit, a juried show of art no more than 12 inches on any side, runs through Saturday, December 19 [27].
@@ -339,40 +339,37 @@ Our [winter whales and seals guide](/guides/whales-and-seals-cape-cod-winter/) c
 
 ## December 2026 concerts, shows and outings
 
-Dates below were checked on organizers' and venues' own pages on November 17, 2026; events held December 3–6 are listed under "Already past" below. Holiday strolls and lightings are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
+Dates below were checked on organizers' and venues' own pages on November 17, 2026; events held December 3–13 are listed under "Already past" below. Holiday strolls and lightings are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 
 | Date (2026) | Event | Where |
 |---|---|---|
-| Through Sun, Dec 13 | *The Hundred Aker Wood* (musical) [29] | Cape Rep Theatre, Brewster [29] |
 | Through Sat, Dec 19 | *Small Wonders 2026* exhibit [27] | Cultural Center of Cape Cod, South Yarmouth [27] |
 | Through Sun, Dec 20 | *A Christmas Carol: The Musical* (sold out) [31][32] | Cotuit Center for the Arts [31] |
 | Through Sun, Jan 3, 2027 | Disney's *Frozen* [30] | Cape Cod Theatre Company, West Harwich [30] |
 | Fri, Dec 18, 3:45–5:15 PM | Owl Prowl [45] | Wellfleet Bay Wildlife Sanctuary [45] |
 | Fridays and Saturdays through Dec 19, plus Sat, Dec 26, 5:30–8 PM | A Taste of Jazz [39] | twenty-eight Atlantic, Wequassett Resort & Golf Club [39] |
-| Dec 11, 12 and 13 | Christmas Around the World – Holiday Hits 2026 [35] | Barnstable, Chatham and Provincetown [35] |
-| Sat, Dec 12, noon–3 PM | Holiday Artisan Market, 10 local vendors [42] | Cape Cod Winery, East Falmouth [42] |
-| Sat, Dec 12, 7:30 PM | Ana Gasteyer's Sugar and Booze Holiday Spectacular [38] | Barnstable Performing Arts Center, Hyannis [38][37] |
 | Sat, Dec 19, 9 AM–noon | Exploring Coastal Cape Cod: Bound Brook Island [47] | Bound Brook Island, Wellfleet [47] |
 | Sat–Sun, Dec 19–20 | Chatham Chorale: A Candlelight Christmas [36][37] | First Congregational Church of Chatham [36] |
 
 **Details:**
 
-- ***The Hundred Aker Wood*** is a world-premiere musical at Cape Rep, 3299 Main Street, Brewster [29]. Shows are Thursday through Saturday at 7:30 PM and Sunday at 2 PM, with a remaining Saturday matinee at 2 PM on December 12; tickets are $45, $30 for ages 35 and under and $25 for 18 and under [29].
 - ***Frozen*** plays Fridays at 7 PM and Saturdays and Sundays at 2 PM, plus vacation-week shows on Monday through Wednesday, December 28–30, at 2 PM, at the theater at 105 Division Street, West Harwich [30].
 - ***A Christmas Carol: The Musical*** at Cotuit Center for the Arts runs November 24 to December 20, 2026, and is sold out, with a waitlist [31][32].
-- **Christmas Around the World – Holiday Hits 2026** is the Cape Cod Music Society's series with the Cape Cod String Quartet and friends [35]. The remaining concerts are Friday, December 11, at 7 PM at Barnstable Comedy Club; Saturday, December 12, at 4 PM at St. Christopher's Episcopal Church in Chatham; and Sunday, December 13, at 4 PM at the Provincetown Art Association and Museum [35]. Tickets are listed at $60 ($55 at PAAM), and students and children get in free at the St. Christopher's concert [35].
 - **Owl Prowl** is a guided dusk walk listening for great horned owls and eastern screech-owls; it's for adults and families with children 10 to 17, and costs $14 for Mass Audubon members and $18 for nonmembers [44][45].
 - **Chatham Chorale's A Candlelight Christmas** is Saturday, December 19, at 2 PM, and Sunday, December 20, at 2 PM and 5 PM, at the First Congregational Church of Chatham, 650 Main Street [36][37].
 
 ### Already past
 
-These were held December 3–6, 2026: <!-- nocite -->
+These were held December 3–13, 2026: <!-- nocite -->
 
 - *The Search for Signs of Intelligent Life in the Universe* closed at Provincetown Theater, 238 Bradford Street, on December 6 [33][34].
 - History on Tap: Sea Monsters was Thursday, December 3, at the Cape Cod Maritime Museum [41].
 - Christmas Around the World – Holiday Hits 2026 played Friday, December 4, at Chatham Bars Inn and Sunday, December 6, at the First Congregational Church of Falmouth [35].
 - Winter Birding: Ducks, Loons & Grebes was Saturday, December 5, at Herring Pond in Eastham [46], and Carols on the Green was that afternoon at the Eastham Windmill Green [43].
 - The 15th Annual Ukulele Festival was Sunday, December 6, at Cotuit Center for the Arts [40][32].
+- Christmas Around the World – Holiday Hits 2026, the Cape Cod Music Society's series with the Cape Cod String Quartet and friends, finished with concerts on December 11, 12 and 13 in Barnstable, Chatham and Provincetown [35].
+- The Holiday Artisan Market was Saturday, December 12, at Cape Cod Winery in East Falmouth [42], and Ana Gasteyer's Sugar and Booze Holiday Spectacular was that evening at the Barnstable Performing Arts Center [38].
+- *The Hundred Aker Wood*, a world-premiere musical, closed at Cape Rep Theatre in Brewster on Sunday, December 13 [29].
 
 More listings, updated daily from organizers' calendars, are on our [events page](/events) and [live music tonight](/cape-cod-live-music-tonight.html). <!-- nocite -->
 

@@ -1,6 +1,6 @@
 {
   "slug": "things-to-do-on-cape-cod-in-winter",
-  "article_updated": "2026-11-20",
+  "article_updated": "2026-12-11",
   "saved": "2026-11-20",
   "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
   "sources": [
@@ -448,14 +448,10 @@
       "url": "https://paam.org/visit/",
       "publisher": "Provincetown Art Association and Museum",
       "title": "Visit",
-      "checked": "2026-11-20",
+      "checked": "2026-12-11",
       "via": "live page",
       "archived": null,
       "excerpts": [
-        {
-          "quote": "PAAM is open Wednesday – Sunday from 12-5pm. Closed Monday and Tuesday.",
-          "supports": "hours"
-        },
         {
           "quote": "open on New Years Day and Monday holidays (Martin Luther King Jr. Day, President’s Day,",
           "supports": "open New Year's Day, MLK Day, Presidents' Day"
@@ -467,6 +463,10 @@
         {
           "quote": "Youth 17-years old and under: Free admission",
           "supports": "youth free"
+        },
+        {
+          "quote": "PAAM is currently open Thursday- Sunday from 12-5pm",
+          "supports": "Current hours, Thursday-Sunday noon-5 PM"
         }
       ]
     },
@@ -529,25 +529,13 @@
       "url": "https://www.fisheries.noaa.gov/new-england-mid-atlantic/outreach-and-education/woods-hole-science-aquarium-visiting",
       "publisher": "NOAA Fisheries",
       "title": "Visiting the Woods Hole Science Aquarium",
-      "checked": "2026-11-20",
+      "checked": "2026-12-11",
       "via": "web fetch (NOAA site blocks scripted requests)",
       "archived": null,
       "excerpts": [
         {
-          "quote": "We are open all year, but days and hours may vary.",
-          "supports": "open all year; hours may vary"
-        },
-        {
-          "quote": "Indoor aquarium: Monday-Friday, 11:00 a.m. to 4:00 p.m.",
-          "supports": "hours"
-        },
-        {
-          "quote": "Closed weekends and on all federal holidays.",
-          "supports": "closed weekends and federal holidays"
-        },
-        {
-          "quote": "There is no admission charge.",
-          "supports": "free"
+          "quote": "The aquarium is closed through early 2027 for major repairs to the basement foundation and exhibit renovations.",
+          "supports": "Woods Hole Science Aquarium closed through early 2027"
         }
       ]
     },
@@ -556,21 +544,29 @@
       "url": "https://ccmnh.org/hours",
       "publisher": "Cape Cod Museum of Natural History",
       "title": "Hours",
-      "checked": "2026-11-20",
+      "checked": "2026-12-11",
       "via": "live page",
       "archived": null,
       "excerpts": [
         {
-          "quote": "Fall 2026 Hours: Wednesdays - Sundays 10am -3pm",
-          "supports": "fall 2026 hours"
+          "quote": "Fall 2026 Hours: Wednesdays - Sundays 10am -3pm Last admission 2:30pm",
+          "supports": "Current hours"
         },
         {
-          "quote": "MONDAY, DECEMBER 21ST - SATURDAY, DECEMBER 26TH",
-          "supports": "winter holiday closure"
+          "quote": "WINTER HOLIDAYS Monday December 21st - Saturday, December 26th",
+          "supports": "Closed Dec 21-26 (listed under CLOSED)"
         },
         {
-          "quote": "New Year's Eve and Day",
-          "supports": "closed New Year's Eve and Day"
+          "quote": "DECEMBER SCHOOL VACATION Sunday, December 27th - Wednesday, December 30th",
+          "supports": "Open Dec 27-30 (listed under OPEN)"
+        },
+        {
+          "quote": "Thursday, December 31st - Friday, February 12th",
+          "supports": "Closed Dec 31, 2026 - Feb 12, 2027 (listed under CLOSED)"
+        },
+        {
+          "quote": "Hours are subject to change.",
+          "supports": "Hours may change"
         }
       ]
     },
