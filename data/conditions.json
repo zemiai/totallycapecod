@@ -4,8 +4,8 @@
     "weather": {
       "temp_high": 42,
       "temp_low": 31,
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
+      "condition": "Cloudy",
+      "icon": "\u2601\ufe0f",
       "wind_mph": 3,
       "wind_dir": "NW"
     },
@@ -47,8 +47,8 @@
       "date": "2026-12-19",
       "day": "Sat",
       "temp_high": 42,
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
+      "condition": "Cloudy",
+      "icon": "\u2601\ufe0f",
       "temp_low": 31,
       "sunrise": "7:02 AM",
       "sunset": "4:11 PM",
@@ -129,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-19T11:52:27Z"
+  "updated_at": "2026-12-19T14:52:50Z"
 }
