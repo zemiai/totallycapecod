@@ -2,7 +2,7 @@
   "today": {
     "date": "2026-12-20",
     "weather": {
-      "temp_high": 43,
+      "temp_high": 41,
       "temp_low": 33,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
@@ -46,7 +46,7 @@
     {
       "date": "2026-12-20",
       "day": "Sun",
-      "temp_high": 43,
+      "temp_high": 41,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "temp_low": 33,
@@ -129,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-20T14:52:31Z"
+  "updated_at": "2026-12-20T16:04:20Z"
 }
