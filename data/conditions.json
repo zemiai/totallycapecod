@@ -119,8 +119,8 @@
       "date": "2026-12-27",
       "day": "Sun",
       "temp_high": 47,
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
+      "condition": "Rain",
+      "icon": "\ud83c\udf27\ufe0f",
       "sunrise": "7:06 AM",
       "sunset": "4:16 PM",
       "low_tide": "8:29 AM",
@@ -128,5 +128,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-21T05:52:39Z"
+  "updated_at": "2026-12-21T08:52:25Z"
 }
