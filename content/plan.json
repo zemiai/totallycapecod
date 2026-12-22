@@ -334,7 +334,8 @@
       "keywords": ["ferry to nantucket from hyannis", "ferry to martha's vineyard from woods hole", "cape cod ferries", "hy-line cruises", "steamship authority"],
       "window": {"from": "12-01", "to": "09-15"},
       "priority": 54,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-22",
       "brief": "Routes, terminals, crossing times, car vs. passenger service, parking lots and reservations, from the Steamship Authority, Hy-Line Cruises and other operators' own sites. Fares and schedules only for the season they're published for, with the date.",
       "min_notes": 12
     },
