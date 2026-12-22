@@ -1,6 +1,6 @@
 {
   "slug": "cape-cod-in-december",
-  "article_updated": "2026-12-15",
+  "article_updated": "2026-12-22",
   "saved": "2026-11-17",
   "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
   "sources": [
@@ -1022,6 +1022,33 @@
         {
           "quote": "Location: Bound Brook Island, Wellfleet",
           "supports": "Location"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz",
+      "publisher": "Cape Symphony",
+      "title": "A Taste of Jazz",
+      "checked": "2026-12-22",
+      "via": "live page",
+      "archived": null,
+      "excerpts": [
+        {
+          "quote": "Wequassett Resort & Golf Club",
+          "supports": "Venue"
+        },
+        {
+          "quote": "twenty-eight Atlantic",
+          "supports": "Room"
+        },
+        {
+          "quote": "Dec 18 & 19 | Chris Taylor Trio",
+          "supports": "Fri/Sat dates through Dec 19"
+        },
+        {
+          "quote": "Dec 26 | Steve Kirby Gypsy Jazz Trio",
+          "supports": "Dec 26 date"
         }
       ]
     }

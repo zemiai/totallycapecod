@@ -5,7 +5,7 @@ slug: cape-cod-in-december
 kicker: "Seasons"
 description: "Cape Cod weather in December: average high 45.2°F, low 29.3°F (NOAA normals, Hyannis), plus 4 PM sunsets, what's open and confirmed holiday events."
 date: 2026-11-17
-updated: 2026-12-15
+updated: 2026-12-22
 author: versel-johnson
 cluster: seasons
 keywords:
@@ -262,6 +262,11 @@ sources:
     publisher: "Mass Audubon, Wellfleet Bay Wildlife Sanctuary"
     url: "https://www.massaudubon.org/programs/wellfleet-bay/103683-exploring-coastal-cape-cod-bound-brook-island"
     accessed: 2026-11-17
+  - id: 48
+    title: "A Taste of Jazz"
+    publisher: "Cape Symphony"
+    url: "https://capesymphony.org/cape-symphony-presents/a-taste-of-jazz"
+    accessed: 2026-12-22
 ---
 
 December on Cape Cod is short days, cold air and a full calendar of holiday strolls, concerts and shows. Here's what the weather typically does, what's still running, how Christmas week changes things, and the December 2026 events organizers have confirmed beyond the strolls. <!-- nocite -->
@@ -315,6 +320,8 @@ For current conditions, see [Cape Cod beach conditions today](/cape-cod-beach-co
 
 **Island ferries.** The Steamship Authority runs daily, year-round service from Cape Cod to Martha's Vineyard and Nantucket [12]; its current Martha's Vineyard schedule runs from October 23, 2026, to January 5, 2027 [12]. Hy-Line Cruises has run year-round Hyannis–Nantucket service since December 1995 [13], but its Hyannis–Martha's Vineyard ferry has ended for the season [14].
 
+Routes, terminals and parking for each operator are in our [island ferries guide](/guides/ferries-cape-cod-nantucket-marthas-vineyard/). <!-- nocite -->
+
 **Buses.** CCRTA's FLEX (Harwich–Provincetown), H2O (Hyannis–Orleans) and Sealine (Hyannis–Falmouth–Woods Hole) routes run Monday through Saturday on the schedule for September 8, 2026, to January 22, 2027 [15][16][17]. None of the three runs on Christmas or New Year's Day [15][16][17]. CCRTA advertises free fares on all fixed routes [15].
 
 **Right whales.** NOAA Fisheries listed a voluntary right whale Slow Zone in Cape Cod Bay effective November 14–29, 2026 [18]. Slow Zones are based on visual and acoustic detections of right whales, and mariners are asked to avoid the area or slow to 10 knots or less [18]. Each Slow Zone lasts 15 days after a whale is detected [18], so check NOAA's current list. The federal Cape Cod Bay Seasonal Management Area, where most vessels 65 feet or longer must go 10 knots or less, doesn't begin until January 1 and runs to May 15 [18].
@@ -329,38 +336,30 @@ Our [winter whales and seals guide](/guides/whales-and-seals-cape-cod-winter/) c
 
 - **Cape Cod Museum of Natural History, Brewster:** fall 2026 hours are Wednesday through Sunday, 10 AM to 3 PM, with last admission at 2:30 PM, and it's closed for the winter holidays from Monday, December 21, through Saturday, December 26 [21], and on New Year's Eve and New Year's Day [21].
 - **Sandwich Glass Museum:** open seven days a week, 9:30 AM to 5 PM, with live glassblowing demonstrations hourly through December 30 [23]. It's closed Christmas Eve and Christmas Day, then closed December 31 through January 31 [23]. Adult admission is $15 [23].
-- **JFK Hyannis Museum:** open December 17–19 and 21–23 from 10 AM to 4 PM, and December 28–30 from 10 AM to 4 PM; closed December 24, 25, 26 and 31 [24].
-- **Cahoon Museum of American Art, Cotuit:** open Wednesday through Sunday, 10 AM to 4 PM, until its season ends on December 20, 2026 [25]. Adult admission is $12 [25].
+- **JFK Hyannis Museum:** open December 22–23 from 10 AM to 4 PM, and December 28–30 from 10 AM to 4 PM; closed December 24, 25, 26 and 31 [24].
+- **Cahoon Museum of American Art, Cotuit:** its 2026 season ended on December 20, 2026 [25].
 - **Cape Cod Museum of Art, Dennis:** open year-round, Tuesday through Saturday 10 AM to 4 PM and Sunday noon to 4 PM [26]. Its *Wrap It Up!* show of small works runs from November 12, 2026, through January 3, 2027, free of admission [26].
-- **Cultural Center of Cape Cod, South Yarmouth:** *Small Wonders*, its 2026 small works holiday exhibit, a juried show of art no more than 12 inches on any side, runs through Saturday, December 19 [27].
+- **Cultural Center of Cape Cod, South Yarmouth:** *Small Wonders*, its 2026 small works holiday exhibit, a juried show of art no more than 12 inches on any side, ran through Saturday, December 19 [27].
 - **Provincetown Art Association and Museum:** open Wednesday through Sunday, noon to 5 PM; general admission is $15, free for members and children 17 and under [28].
 - **Heritage Museums & Gardens, Sandwich:** Gardens Aglow runs 4:30 to 8:30 PM on set nights through December 27, with no dates on December 24 or 25 [22]. Full details are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 - **Orleans Farmers' Market:** from December through April it's indoors at 5 Namskaket Road, Orleans, from 10 AM to noon [20]. The market runs 50 weeks a year, taking a break the week after Thanksgiving and Christmas [20].
 
 ## December 2026 concerts, shows and outings
 
-Dates below were checked on organizers' and venues' own pages on November 17, 2026; events held December 3–13 are listed under "Already past" below. Holiday strolls and lightings are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
+Dates below were checked on organizers' and venues' own pages between November 17 and December 22, 2026; events held December 3–20 are listed under "Already past" below. Holiday strolls and lightings are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 
 | Date (2026) | Event | Where |
 |---|---|---|
-| Through Sat, Dec 19 | *Small Wonders 2026* exhibit [27] | Cultural Center of Cape Cod, South Yarmouth [27] |
-| Through Sun, Dec 20 | *A Christmas Carol: The Musical* (sold out) [31][32] | Cotuit Center for the Arts [31] |
 | Through Sun, Jan 3, 2027 | Disney's *Frozen* [30] | Cape Cod Theatre Company, West Harwich [30] |
-| Fri, Dec 18, 3:45–5:15 PM | Owl Prowl [45] | Wellfleet Bay Wildlife Sanctuary [45] |
-| Fridays and Saturdays through Dec 19, plus Sat, Dec 26, 5:30–8 PM | A Taste of Jazz [39] | twenty-eight Atlantic, Wequassett Resort & Golf Club [39] |
-| Sat, Dec 19, 9 AM–noon | Exploring Coastal Cape Cod: Bound Brook Island [47] | Bound Brook Island, Wellfleet [47] |
-| Sat–Sun, Dec 19–20 | Chatham Chorale: A Candlelight Christmas [36][37] | First Congregational Church of Chatham [36] |
+| Sat, Dec 26, 5:30–8 PM | A Taste of Jazz [39][48] | twenty-eight Atlantic, Wequassett Resort & Golf Club [48] |
 
 **Details:**
 
 - ***Frozen*** plays Fridays at 7 PM and Saturdays and Sundays at 2 PM, plus vacation-week shows on Monday through Wednesday, December 28–30, at 2 PM, at the theater at 105 Division Street, West Harwich [30].
-- ***A Christmas Carol: The Musical*** at Cotuit Center for the Arts runs November 24 to December 20, 2026, and is sold out, with a waitlist [31][32].
-- **Owl Prowl** is a guided dusk walk listening for great horned owls and eastern screech-owls; it's for adults and families with children 10 to 17, and costs $14 for Mass Audubon members and $18 for nonmembers [44][45].
-- **Chatham Chorale's A Candlelight Christmas** is Saturday, December 19, at 2 PM, and Sunday, December 20, at 2 PM and 5 PM, at the First Congregational Church of Chatham, 650 Main Street [36][37].
 
 ### Already past
 
-These were held December 3–13, 2026: <!-- nocite -->
+These were held December 3–20, 2026: <!-- nocite -->
 
 - *The Search for Signs of Intelligent Life in the Universe* closed at Provincetown Theater, 238 Bradford Street, on December 6 [33][34].
 - History on Tap: Sea Monsters was Thursday, December 3, at the Cape Cod Maritime Museum [41].
@@ -370,17 +369,23 @@ These were held December 3–13, 2026: <!-- nocite -->
 - Christmas Around the World – Holiday Hits 2026, the Cape Cod Music Society's series with the Cape Cod String Quartet and friends, finished with concerts on December 11, 12 and 13 in Barnstable, Chatham and Provincetown [35].
 - The Holiday Artisan Market was Saturday, December 12, at Cape Cod Winery in East Falmouth [42], and Ana Gasteyer's Sugar and Booze Holiday Spectacular was that evening at the Barnstable Performing Arts Center [38].
 - *The Hundred Aker Wood*, a world-premiere musical, closed at Cape Rep Theatre in Brewster on Sunday, December 13 [29].
+- *A Christmas Carol: The Musical* ran November 24 to December 20 at Cotuit Center for the Arts [31][32].
+- The Owl Prowl, a guided dusk walk, was Friday, December 18, at Wellfleet Bay Wildlife Sanctuary [44][45].
+- *Small Wonders 2026* closed Saturday, December 19, at the Cultural Center of Cape Cod in South Yarmouth [27].
+- Exploring Coastal Cape Cod: Bound Brook Island was Saturday, December 19, in Wellfleet [47].
+- A Taste of Jazz played Fridays and Saturdays through December 19 at twenty-eight Atlantic, Wequassett Resort & Golf Club [39][48].
+- The Chatham Chorale's A Candlelight Christmas was December 19 and 20 at the First Congregational Church of Chatham, 650 Main Street [36][37].
 
 More listings, updated daily from organizers' calendars, are on our [events page](/events) and [live music tonight](/cape-cod-live-music-tonight.html). <!-- nocite -->
 
-{{events from="2026-12-01" to="2026-12-31" limit="25" group="day"}}
+{{events from="2026-12-22" to="2026-12-31" limit="25" group="day"}}
 
 ## Christmas week: what changes
 
 - **Buses:** no CCRTA FLEX, H2O or Sealine service on Christmas Day, Friday, December 25 [15][16][17]. Trips marked with an asterisk on those schedules don't run on Saturdays or during school vacations [15][16][17].
 - **Museums:** the Cape Cod Museum of Natural History is closed December 21–26 and on New Year's Eve [21], the Sandwich Glass Museum is closed Christmas Eve and Christmas Day [23], and the JFK Hyannis Museum is closed December 24–26 [24].
 - **Gardens Aglow:** it isn't open December 24 or 25, but it is open Saturday and Sunday, December 26–27 [22].
-- **Still on after Christmas:** A Taste of Jazz on Saturday, December 26 [39], and *Frozen* through January 3, 2027 [30].
+- **Still on after Christmas:** A Taste of Jazz on Saturday, December 26 [48], and *Frozen* through January 3, 2027 [30].
 
 Call restaurants, shops and inns before you go; holiday-week hours vary. <!-- nocite -->
 
