@@ -6,7 +6,7 @@
       "temp_low": 50,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "wind_mph": 12,
+      "wind_mph": 10,
       "wind_dir": "SE"
     },
     "sun": {
@@ -38,7 +38,7 @@
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
-    "water_temp_f": 48,
+    "water_temp_f": 49,
     "water_temp_source": "Cape Cod Bay buoy (NDBC 44090)",
     "weather_source": "National Weather Service (api.weather.gov)"
   },
@@ -129,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-23T14:52:30Z"
+  "updated_at": "2026-12-23T19:54:33Z"
 }
