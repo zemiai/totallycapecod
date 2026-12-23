@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-23T06:28:52Z",
+  "updated_at": "2026-12-23T14:15:48Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -68,7 +68,7 @@
       "location": "Provincetown, MA, USA",
       "reported_by": "iNaturalist \u00b7 twendall",
       "reported_at": "2026-12-19T13:05:07Z",
-      "time_ago": "3 days ago",
+      "time_ago": "4 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776428372/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/421129622"
