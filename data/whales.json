@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-24T14:21:13Z",
+  "updated_at": "2026-12-24T23:12:57Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -12,7 +12,7 @@
       "location": "Sandwich, MA 02563, USA",
       "reported_by": "iNaturalist \u00b7 sambogan",
       "reported_at": "2026-12-23T16:01:00Z",
-      "time_ago": "22 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://static.inaturalist.org/photos/777328546/medium.jpg",
       "notes": "Grey Seal",
       "source_url": "https://www.inaturalist.org/observations/421563108"
@@ -40,7 +40,7 @@
       "location": "Sandwich, MA, US",
       "reported_by": "iNaturalist \u00b7 bassteeth",
       "reported_at": "2026-12-20T20:10:34Z",
-      "time_ago": "3 days ago",
+      "time_ago": "4 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776459545/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/421144744"
@@ -54,7 +54,7 @@
       "location": "Sandwich, MA, USA",
       "reported_by": "iNaturalist \u00b7 lma82",
       "reported_at": "2026-12-20T16:52:00Z",
-      "time_ago": "3 days ago",
+      "time_ago": "4 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776705196/medium.jpg",
       "notes": "Atlantic Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/421263324"
@@ -68,7 +68,7 @@
       "location": "Sandwich, MA, USA",
       "reported_by": "iNaturalist \u00b7 lma82",
       "reported_at": "2026-12-20T16:21:00Z",
-      "time_ago": "3 days ago",
+      "time_ago": "4 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776705329/medium.jpg",
       "notes": "Atlantic Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/421263333"
@@ -82,7 +82,7 @@
       "location": "Provincetown",
       "reported_by": "iNaturalist \u00b7 e0r1",
       "reported_at": "2026-12-15T16:30:35Z",
-      "time_ago": "8 days ago",
+      "time_ago": "9 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774828423/medium.jpg",
       "notes": "Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/420338898"
