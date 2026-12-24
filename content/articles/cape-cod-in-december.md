@@ -1,6 +1,6 @@
 ---
 title: "Cape Cod in December: Weather, Holiday Events and What's Open"
-seo_title: "Cape Cod in December 2026: Weather, Events & What's Open"
+seo_title: "Cape Cod Weather in December: 45°F Highs + Holiday Events"
 slug: cape-cod-in-december
 kicker: "Seasons"
 description: "Cape Cod weather in December: average high 45.2°F, low 29.3°F (NOAA normals, Hyannis), plus 4 PM sunsets, what's open and confirmed holiday events."

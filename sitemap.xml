@@ -128,13 +128,13 @@
   </url>
   <url>
     <loc>https://totallycapecod.com/ai-info/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://totallycapecod.com/guides/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -146,7 +146,19 @@
   </url>
   <url>
     <loc>https://totallycapecod.com/authors/versel-johnson/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://totallycapecod.com/guides/cape-cod-weather-by-month/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://totallycapecod.com/guides/cape-cod-weather-by-month/sources/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -183,18 +195,6 @@
   <url>
     <loc>https://totallycapecod.com/guides/last-minute-christmas-shopping-cape-cod-2026/sources/</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://totallycapecod.com/guides/cape-cod-weather-by-month/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://totallycapecod.com/guides/cape-cod-weather-by-month/sources/</loc>
-    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
