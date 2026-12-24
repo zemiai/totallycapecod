@@ -1,238 +1,10 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-24T01:51:57Z",
+  "updated_at": "2026-12-24T09:26:46Z",
   "window_days": 45,
-  "count": 197,
+  "count": 187,
   "_hermes_note": "Real Cape Cod events scraped from chambers + venues. update_events.py",
   "events": [
-    {
-      "id": "holiday-duck-hunt-in-the-children-s-room-20261223",
-      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
-      "category": "family",
-      "time": "Wed Dec 23",
-      "title": "Holiday Duck Hunt in the Children's Room \ud83e\udd86\ud83c\udf85",
-      "venue": "Sandwich Public Library",
-      "town": "Sandwich",
-      "info": "",
-      "price": "",
-      "lat": 41.759,
-      "lng": -70.494,
-      "img": null,
-      "source": "Sandwich Library",
-      "credit": "Sandwich Public Library",
-      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-23/",
-      "start": "2026-12-23T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
-    },
-    {
-      "id": "holiday-children-s-room-scavenger-hunt-20261223",
-      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
-      "category": "family",
-      "time": "Wed Dec 23",
-      "title": "Holiday Children's Room Scavenger Hunt \ud83c\udf84\ud83d\udd4e",
-      "venue": "Sandwich Public Library",
-      "town": "Sandwich",
-      "info": "",
-      "price": "",
-      "lat": 41.759,
-      "lng": -70.494,
-      "img": null,
-      "source": "Sandwich Library",
-      "credit": "Sandwich Public Library",
-      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-19/",
-      "start": "2026-12-23T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
-    },
-    {
-      "id": "falmouth-art-center-presents-small-works-by-fac-members-2026",
-      "tag": "\ud83c\udfa8 ART",
-      "category": "art",
-      "time": "Wed Dec 23 \u00b7 9:00 AM",
-      "title": "Falmouth Art Center Presents Small Works by FAC Members",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Falmouth",
-      "info": "",
-      "price": "",
-      "lat": 41.5515,
-      "lng": -70.6148,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/falmouth-art-center-presents-small-works-by-fac-members-2/",
-      "start": "2026-12-23T09:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "naturescape-gallery-presents-plein-air-painters-of-the-cape-",
-      "tag": "\ud83c\udfa8 ART",
-      "category": "art",
-      "time": "Wed Dec 23 \u00b7 10:00 AM",
-      "title": "Naturescape Gallery presents Plein Air Painters of the Cape Cod Art Center",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Brewster",
-      "info": "",
-      "price": "",
-      "lat": 41.7601,
-      "lng": -70.0819,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/naturescape-gallery-presents-plein-air-painters-of-the-cape-cod-art-center/",
-      "start": "2026-12-23T10:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "wrap-it-up-20261223",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Wed Dec 23 \u00b7 10:00 AM",
-      "title": "Wrap it Up!",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Dennis",
-      "info": "",
-      "price": "",
-      "lat": 41.7353,
-      "lng": -70.1936,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/wrap-it-up/",
-      "start": "2026-12-23T10:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "both-an-exhibit-by-mixed-media-artist-lauren-wolk-and-poet-b",
-      "tag": "\ud83c\udfa8 ART",
-      "category": "art",
-      "time": "Wed Dec 23 \u00b7 10:00 AM",
-      "title": "\"Both&\" : An Exhibit by Mixed Media Artist Lauren Wolk and Poet Brett Warren",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Dennis",
-      "info": "",
-      "price": "",
-      "lat": 41.7353,
-      "lng": -70.1936,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/both-an-exhibit-by-mixed-media-artist-lauren-wolk-and-poet-brett-warren/",
-      "start": "2026-12-23T10:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "special-exhibit-we-remember-jfk-jr-20261223",
-      "tag": "\ud83c\udfa8 ART",
-      "category": "art",
-      "time": "Wed Dec 23 \u00b7 10:00 AM",
-      "title": "Special Exhibit: We Remember JFK, Jr.",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Hyannis",
-      "info": "",
-      "price": "",
-      "lat": 41.652,
-      "lng": -70.2828,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/special-exhibit-we-remember-jfk-jr/",
-      "start": "2026-12-23T10:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "toddler-techno-20261223",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Wed Dec 23 \u00b7 1:00 PM",
-      "title": "Toddler Techno",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Mashpee",
-      "info": "",
-      "price": "",
-      "lat": 41.6481,
-      "lng": -70.4822,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/toddler-techno/",
-      "start": "2026-12-23T13:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "figure-drawing-from-a-live-model-with-joy-george-20261223",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Wed Dec 23 \u00b7 2:00 PM",
-      "title": "Figure Drawing from a Live Model with Joy George",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Dennis",
-      "info": "",
-      "price": "",
-      "lat": 41.7353,
-      "lng": -70.1936,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/figure-drawing-from-a-live-model-with-joy-george/",
-      "start": "2026-12-23T14:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "carol-sing-20261223",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Wed Dec 23 \u00b7 3:00 PM",
-      "title": "Carol Sing!",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Brewster",
-      "info": "",
-      "price": "",
-      "lat": 41.7601,
-      "lng": -70.0819,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/carol-sing/",
-      "start": "2026-12-23T15:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "holiday-movie-marathon-a-christmas-story-a-christmas-story-c",
-      "tag": "\ud83c\udfac FILM",
-      "category": "film",
-      "time": "Wed Dec 23 \u00b7 4:00 PM",
-      "title": "Holiday Movie Marathon: A Christmas Story + A Christmas Story Christmas",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Mashpee",
-      "info": "",
-      "price": "",
-      "lat": 41.6481,
-      "lng": -70.4822,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/holiday-movie-marathon-a-christmas-story-a-christmas-story-christmas/",
-      "start": "2026-12-23T16:00:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
-    {
-      "id": "books-please-the-edward-gorey-house-book-club-20261223",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Wed Dec 23 \u00b7 4:15 PM",
-      "title": "Books, Please!: The Edward Gorey House Book Club",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Yarmouth Port",
-      "info": "",
-      "price": "",
-      "lat": 41.7038,
-      "lng": -70.2419,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/books-please-the-edward-gorey-house-book-club/",
-      "start": "2026-12-23T16:15:00-05:00",
-      "seen_at": "2026-12-23T21:26:47Z"
-    },
     {
       "id": "gardens-aglow-20261223",
       "tag": "\ud83d\udcc5 EVENT",
@@ -459,7 +231,7 @@
       "credit": "Provincetown Chamber of Commerce",
       "source_url": "https://ptownchamber.com/events/christmas-weekend-open-studios-at-gallery-193/",
       "start": "2026-12-26T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:35Z"
+      "seen_at": "2026-12-24T09:26:29Z"
     },
     {
       "id": "holiday-duck-hunt-in-the-children-s-room-20261226",
@@ -478,7 +250,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-26/",
       "start": "2026-12-26T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "holiday-children-s-room-scavenger-hunt-20261226",
@@ -497,7 +269,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-22/",
       "start": "2026-12-26T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "treehouse-kids-makerspace-20261226",
@@ -572,7 +344,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/28/vinyl-bingo-86sza",
       "start": "2026-12-26T16:00:00.569000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "live-music-with-liam-jonny-20261226",
@@ -591,7 +363,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/ckg68pn3k2g88ygf6mg85fccttj94a",
       "start": "2026-12-26T16:00:00.975000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "gardens-aglow-20261226",
@@ -667,7 +439,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-27/",
       "start": "2026-12-27T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "holiday-children-s-room-scavenger-hunt-20261227",
@@ -686,7 +458,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-23/",
       "start": "2026-12-27T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "vinyl-sundays-20261227",
@@ -705,7 +477,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd",
       "start": "2026-12-27T12:00:00.469000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "live-music-with-clyde-mitchell-leaman-20261227",
@@ -724,7 +496,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/k726sxbbhxjgxx8jpsrkezghy94xre",
       "start": "2026-12-27T15:00:00.786000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "gardens-aglow-20261227",
@@ -819,7 +591,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942704",
       "start": "2026-12-28T12:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "disney-music-bingo-20261228",
@@ -860,6 +632,44 @@
       "seen_at": "2026-12-23T21:26:47Z"
     },
     {
+      "id": "holiday-duck-hunt-in-the-children-s-room-20261229",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Tue Dec 29",
+      "title": "Holiday Duck Hunt in the Children's Room \ud83e\udd86\ud83c\udf85",
+      "venue": "Sandwich Public Library",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Sandwich Library",
+      "credit": "Sandwich Public Library",
+      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-duck-hunt-in-the-childrens-room-29/",
+      "start": "2026-12-29T00:00:00+00:00",
+      "seen_at": "2026-12-24T09:26:46Z"
+    },
+    {
+      "id": "holiday-children-s-room-scavenger-hunt-20261229",
+      "tag": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 FAMILY",
+      "category": "family",
+      "time": "Tue Dec 29",
+      "title": "Holiday Children's Room Scavenger Hunt \ud83c\udf84\ud83d\udd4e",
+      "venue": "Sandwich Public Library",
+      "town": "Sandwich",
+      "info": "",
+      "price": "",
+      "lat": 41.759,
+      "lng": -70.494,
+      "img": null,
+      "source": "Sandwich Library",
+      "credit": "Sandwich Public Library",
+      "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/holiday-childrens-room-scavenger-hunt-25/",
+      "start": "2026-12-29T00:00:00+00:00",
+      "seen_at": "2026-12-24T09:26:46Z"
+    },
+    {
       "id": "storytime-adventures-20261229",
       "tag": "\ud83d\udcc5 EVENT",
       "category": "event",
@@ -876,7 +686,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17941639",
       "start": "2026-12-29T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "music-wiggles-and-giggles-20261229",
@@ -895,7 +705,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-151/",
       "start": "2026-12-29T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "silly-goose-storytime-20261229",
@@ -1047,7 +857,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/15818817",
       "start": "2026-12-29T17:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "knit-lits-knitting-group-20261229",
@@ -1066,7 +876,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-139/",
       "start": "2026-12-29T18:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "music-bingo-madness-modern-smashers-20261229",
@@ -1123,7 +933,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18028037",
       "start": "2026-12-30T11:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "lego-fun-elevated-20261230",
@@ -1218,7 +1028,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/open-12-5-3",
       "start": "2026-12-30T15:00:00.042000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "books-please-the-edward-gorey-house-book-club-20261230",
@@ -1275,7 +1085,7 @@
       "credit": "Provincetown Chamber of Commerce",
       "source_url": "https://ptownchamber.com/events/new-years-eve-light-bright-bike-ride/",
       "start": "2026-12-31T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:35Z"
+      "seen_at": "2026-12-24T09:26:29Z"
     },
     {
       "id": "20261231",
@@ -1294,7 +1104,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-closing-at-5-00pm/",
       "start": "2026-12-31T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "play-storytime-and-craft-20261231",
@@ -1332,7 +1142,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/reserve-for-childrens-program/",
       "start": "2026-12-31T11:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "noon-years-eve-party-20261231",
@@ -1351,7 +1161,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17942722",
       "start": "2026-12-31T11:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "live-music-with-liam-jonny-20261231",
@@ -1370,7 +1180,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/jcbpcpsrykgyhpr6gx7e276dek9d3c",
       "start": "2026-12-31T17:00:00.877000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "new-year-s-eve-dinner-comedy-show-20261231",
@@ -1427,7 +1237,7 @@
       "credit": "Provincetown Chamber of Commerce",
       "source_url": "https://ptownchamber.com/events/first-light-open-studios-at-gallery-193/",
       "start": "2027-01-01T00:00:00+00:00",
-      "seen_at": "2026-12-24T01:51:35Z"
+      "seen_at": "2026-12-24T09:26:29Z"
     },
     {
       "id": "new-year-s-eve-at-uncommoner-hotel-20261231",
@@ -1446,7 +1256,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/12/31/new-years-eve-at-uncommoner-hotel",
       "start": "2026-12-31T21:00:00.095000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "new-year-yoga-vision-boards-20270101",
@@ -1484,7 +1294,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/live-music-with-cylde-mitchell-leaman",
       "start": "2027-01-01T16:00:00.537000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "ultimate-death-bingo-20270101",
@@ -1503,7 +1313,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-alzbp",
       "start": "2027-01-01T17:00:00.535000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "glass-beads-flameworking-workshop-20270102",
@@ -1597,7 +1407,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/winter-family-movie-afternoon-4/",
       "start": "2027-01-02T13:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "clouds-in-paper-noticing-as-a-foundation-for-creative-practi",
@@ -1654,7 +1464,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/last-day-of-the-season",
       "start": "2027-01-02T15:00:00.945000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "live-music-with-liam-jonny-20270102",
@@ -1673,7 +1483,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/jkyf2kzgifcrkyp71wskiuluni3285",
       "start": "2027-01-02T16:00:00.662000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "parton-and-presley-dolly-parton-tribute-elvis-presley-tribut",
@@ -1711,7 +1521,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd-w8zra",
       "start": "2027-01-03T12:00:00.224000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "sundays-are-dead-live-grateful-dead-music-20270103",
@@ -1749,7 +1559,7 @@
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/two-rivers-rising/",
       "start": "2027-01-03T16:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:41Z"
+      "seen_at": "2026-12-24T09:26:35Z"
     },
     {
       "id": "morning-wheel-with-mary-learning-to-throw-for-beginners-of-a",
@@ -1787,7 +1597,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17879692",
       "start": "2027-01-04T10:15:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "learn-how-to-sculpt-in-clay-with-neil-grant-monday-afternoon",
@@ -1844,7 +1654,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-14/",
       "start": "2027-01-05T16:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "girls-who-code-20270105",
@@ -1882,7 +1692,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17899743",
       "start": "2027-01-05T17:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "knit-lits-knitting-group-20270105",
@@ -1901,7 +1711,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-140/",
       "start": "2027-01-05T18:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "handbuilding-for-home-all-levels-with-holly-heaslip-20270106",
@@ -1939,7 +1749,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-90/",
       "start": "2027-01-06T09:45:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "cookbook-club-potluck-20270106",
@@ -1958,7 +1768,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17903609",
       "start": "2027-01-06T16:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "handmade-with-helaine-10-round-nantucket-lightship-basket-20",
@@ -2015,7 +1825,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-78/",
       "start": "2027-01-07T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270107",
@@ -2034,7 +1844,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-130/",
       "start": "2027-01-07T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "play-storytime-and-craft-20270107",
@@ -2072,7 +1882,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17733552",
       "start": "2027-01-07T13:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "fused-glass-pick-your-own-class-hyannis-20270107",
@@ -2186,7 +1996,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053282",
       "start": "2027-01-08T09:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "yarmouth-select-board-member-mark-forest-20270108",
@@ -2205,7 +2015,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053251",
       "start": "2027-01-08T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "knitting-with-kirsten-beginner-2-20270108",
@@ -2281,7 +2091,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t-2p4et-w4ctl",
       "start": "2027-01-08T17:00:00.616000-05:00",
-      "seen_at": "2026-12-24T01:51:44Z"
+      "seen_at": "2026-12-24T09:26:37Z"
     },
     {
       "id": "sold-out-line-dancing-with-mo-20270108",
@@ -2338,7 +2148,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/saturday-storytime/",
       "start": "2027-01-09T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "glass-beads-flameworking-workshop-20270109",
@@ -2565,7 +2375,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17542116",
       "start": "2027-01-10T14:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "winter-lecture-series-long-before-titanic-20270110",
@@ -2603,7 +2413,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17879693",
       "start": "2027-01-11T10:15:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "easy-meals-for-for-one-or-two-20270111",
@@ -2622,7 +2432,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18011781",
       "start": "2027-01-11T15:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "sketching-cape-cod-buildings-streetscapes-with-richard-tichn",
@@ -2660,7 +2470,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-83/",
       "start": "2027-01-12T10:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "crusader-tech-fair-20270112",
@@ -2698,7 +2508,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17711602",
       "start": "2027-01-12T13:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "martha-s-daughter-cooks-the-menu-winter-soul-food-supper-ser",
@@ -2755,7 +2565,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17899744",
       "start": "2027-01-12T17:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "tuesday-talks-cranberries-new-england-s-bounty-20270112",
@@ -2793,7 +2603,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-141/",
       "start": "2027-01-12T18:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "lap-babies-20270113",
@@ -2812,7 +2622,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-91/",
       "start": "2027-01-13T09:45:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "watercolor-with-tracy-20270113",
@@ -2831,7 +2641,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17956240",
       "start": "2027-01-13T10:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "no-erasers-the-art-of-the-quick-sketch-with-richard-tichnor-",
@@ -2869,7 +2679,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/5th-and-6th-grade-mcba-book-discussion-5/",
       "start": "2027-01-13T17:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "create-with-sarah-animal-spirit-cards-20270113",
@@ -2926,7 +2736,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/teen-book-club-19/",
       "start": "2027-01-13T19:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "weekly-mahjong-open-play-20270114",
@@ -2945,7 +2755,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-79/",
       "start": "2027-01-14T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270114",
@@ -2964,7 +2774,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-131/",
       "start": "2027-01-14T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "yarmouth-town-libraries-book-group-harlem-shuffle-20270114",
@@ -2983,7 +2793,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17522600",
       "start": "2027-01-14T10:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "martha-s-daughter-ramen-dumplings-workshop-20270114",
@@ -3021,7 +2831,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18144792",
       "start": "2027-01-14T14:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20270115",
@@ -3040,7 +2850,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053283",
       "start": "2027-01-15T09:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "library-play-group-20270115",
@@ -3059,7 +2869,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-16/",
       "start": "2027-01-15T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "modern-calligraphy-20270115",
@@ -3078,7 +2888,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18129243",
       "start": "2027-01-15T15:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "select-board-drop-in-office-hours-20270116",
@@ -3134,7 +2944,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-84/",
       "start": "2027-01-19T10:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "scrabble-open-play-20270119",
@@ -3153,7 +2963,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-15/",
       "start": "2027-01-19T16:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "lap-babies-20270120",
@@ -3172,7 +2982,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-92/",
       "start": "2027-01-20T09:45:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "blood-pressure-and-wellness-checks-20270120",
@@ -3210,7 +3020,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/preschool-picnic-storytime-10/",
       "start": "2027-01-20T12:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "third-wednesday-book-club-20270120",
@@ -3229,7 +3039,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/third-wednesday-book-club-15/",
       "start": "2027-01-20T13:15:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "bookworms-20270120",
@@ -3248,7 +3058,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/bookworms-42/",
       "start": "2027-01-20T16:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "sound-journey-20270120",
@@ -3267,7 +3077,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18059900",
       "start": "2027-01-20T17:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "weekly-mahjong-open-play-20270121",
@@ -3286,7 +3096,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-80/",
       "start": "2027-01-21T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "bookteasers-20270121",
@@ -3305,7 +3115,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17812114",
       "start": "2027-01-21T15:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "meet-the-author-jenn-bouchard-20270121",
@@ -3343,7 +3153,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053284",
       "start": "2027-01-22T09:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "library-play-group-20270122",
@@ -3362,7 +3172,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-17/",
       "start": "2027-01-22T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "market-orleans-2027-01-23",
@@ -3399,7 +3209,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/country-line-dancing-the-library-9/",
       "start": "2027-01-23T13:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "the-11th-annual-robert-burns-supper-20270123",
@@ -3437,7 +3247,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17879695",
       "start": "2027-01-25T10:15:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "toddler-storytime-20270126",
@@ -3456,7 +3266,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-85/",
       "start": "2027-01-26T10:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "senior-center-book-group-the-briar-club-20270126",
@@ -3475,7 +3285,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17522665",
       "start": "2027-01-26T14:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "eager-readers-book-club-20270126",
@@ -3494,7 +3304,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/eager-readers-book-club-51/",
       "start": "2027-01-26T16:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "preschool-picnic-storytime-20270127",
@@ -3513,7 +3323,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/preschool-picnic-storytime-11/",
       "start": "2027-01-27T12:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "watercolor-with-tracy-20270127",
@@ -3532,7 +3342,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17984895",
       "start": "2027-01-27T15:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "sew-much-fun-20270127",
@@ -3551,7 +3361,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/sew-much-fun-41/",
       "start": "2027-01-27T15:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "author-event-with-mike-mccartney-a-subtler-magic-20270127",
@@ -3570,7 +3380,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/author-event-with-mike-mccartney-a-subtler-magic/",
       "start": "2027-01-27T18:30:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "thursdays-at-the-movies-noises-off-20270128",
@@ -3589,7 +3399,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18144793",
       "start": "2027-01-28T14:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "library-play-group-20270129",
@@ -3608,7 +3418,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-18/",
       "start": "2027-01-29T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:57Z"
+      "seen_at": "2026-12-24T09:26:46Z"
     },
     {
       "id": "market-orleans-2027-01-30",
@@ -3645,7 +3455,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17699208",
       "start": "2027-02-01T15:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "crusader-tech-fair-20270202",
@@ -3683,7 +3493,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17903610",
       "start": "2027-02-03T16:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "yarmouth-select-board-member-mark-forest-20270205",
@@ -3702,7 +3512,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053252",
       "start": "2027-02-05T10:00:00-05:00",
-      "seen_at": "2026-12-24T01:51:55Z"
+      "seen_at": "2026-12-24T09:26:45Z"
     },
     {
       "id": "market-orleans-2027-02-06",
