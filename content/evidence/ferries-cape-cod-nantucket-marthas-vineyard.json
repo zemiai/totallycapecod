@@ -1,0 +1,549 @@
+{
+ "slug": "ferries-cape-cod-nantucket-marthas-vineyard",
+ "article_updated": "2026-12-22",
+ "saved": "2026-12-22",
+ "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.steamshipauthority.com/schedules",
+   "publisher": "The Steamship Authority",
+   "title": "Ferry Schedules for Nantucket & Martha's Vineyard",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "If you are traveling to Martha's Vineyard, the trip takes only 45 minutes from Woods Hole.",
+     "supports": "Woods Hole to Martha's Vineyard 45 minutes"
+    },
+    {
+     "quote": "Or take a leisurely 2 hour and 15 minute ride on one of our traditional ferries.",
+     "supports": "Traditional Hyannis-Nantucket ferry 2h15"
+    },
+    {
+     "quote": "our luxurious seasonal high-speed passenger ferry that gets you there in just an hour.",
+     "supports": "High-speed ferry about an hour"
+    },
+    {
+     "quote": "located in the Vineyard Haven terminal year-round and seasonally at the Oak Bluffs terminal",
+     "supports": "Ticket offices: Vineyard Haven year-round, Oak Bluffs seasonal"
+    },
+    {
+     "quote": "October 23, 2026-January 5, 2027",
+     "supports": "Current Martha's Vineyard schedule period"
+    },
+    {
+     "quote": "High-speed passenger-only ferry March 30, 2026-January 5, 2027 ... September 11, 2026-January 5, 2027",
+     "supports": "High-speed 2026 schedule period (passenger-only); Nantucket traditional period Sept 11, 2026-Jan 5, 2027"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "url": "https://www.steamshipauthority.com/visitors/faqs",
+   "publisher": "The Steamship Authority",
+   "title": "Visitor FAQs",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Standby vehicles are accepted year-round for travel between Hyannis and Nantucket, though space is limited.",
+     "supports": "Standby year-round Hyannis-Nantucket"
+    },
+    {
+     "quote": "Bicycles do not require reservations, and tickets for their transportation can be purchased on the day of sailing",
+     "supports": "Bikes no reservation"
+    },
+    {
+     "quote": "Your pets are carried free of charge, but they must be accompanied by the passenger",
+     "supports": "Pets free"
+    },
+    {
+     "quote": "ride our free shuttle service to the terminal",
+     "supports": "Free shuttle from off-site lots"
+    },
+    {
+     "quote": "non-transferable from one person to another once made",
+     "supports": "Vehicle reservations non-transferable"
+    },
+    {
+     "quote": "our high-speed ferry service to and from Nantucket is seasonal, and generally operates from April through the end of December.",
+     "supports": "High-speed season"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "url": "https://www.steamshipauthority.com/visitors/parking",
+   "publisher": "The Steamship Authority",
+   "title": "Hyannis, Falmouth & Woods Hole Ferry Parking Info",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "When headed to Martha's Vineyard, please be advised that parking is not available dockside at our Woods Hole terminal.",
+     "supports": "No dockside parking"
+    },
+    {
+     "quote": "You will need to park in one of our off-site parking lots located in Falmouth or Cataumet.",
+     "supports": "Off-site lots in Falmouth/Cataumet"
+    },
+    {
+     "quote": "All shuttle buses have bike racks, capable of accommodating two bikes during daylight hours.",
+     "supports": "Shuttle bike racks"
+    },
+    {
+     "quote": "286 Palmer Avenue, Falmouth, MA 02540 ... Route 28A, Cataumet, MA 02534",
+     "supports": "Palmer Ave and Cataumet lot addresses; Falmouth lot rates $20.00 $25.00 $25.00 $25.00 $20.00 (no year)"
+    },
+    {
+     "quote": "Hyannis Main Lot 65 South Street, Hyannis, MA 02601 $10.00 $15.00 $20.00 $25.00 $20.00 $15.00",
+     "supports": "Hyannis main lot address and rates (flattened table, no year)"
+    },
+    {
+     "quote": "65 Lewis Bay Road, Hyannis, MA 02601 ... $10.00 $15.00 $20.00 $20.00 $20.00 $15.00",
+     "supports": "Hyannis off-site lots and rates (flattened table); page also offers free shuttle service to and from our Woods Hole terminal"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "url": "https://www.steamshipauthority.com/traveling_today/directions",
+   "publisher": "The Steamship Authority",
+   "title": "Directions to Martha's Vineyard & Nantucket Ferry Terminals",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "1 Cowdry Road Woods Hole, MA 02543",
+     "supports": "Woods Hole Terminal address."
+    },
+    {
+     "quote": "141 School Street Hyannis, MA 02601",
+     "supports": "SSA Hyannis Terminal address (School Street; lot is at 65 South Street)."
+    },
+    {
+     "quote": "Currently Parking At: Palmer Avenue Lot",
+     "supports": "At time of (cached) fetch, Woods Hole traffic was directed to the Palmer Avenue lot."
+    },
+    {
+     "quote": "Public restrooms, free Wi-Fi and TV are available on-board each vessel and inside our terminals.",
+     "supports": "Amenities on board and in terminals."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "url": "https://www.steamshipauthority.com/visitors/fares",
+   "publisher": "The Steamship Authority",
+   "title": "Fare Information for Nantucket & Martha's Vineyard Ferries",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "January 5, 2026 - December 31, 2026",
+     "supports": "2026 fare period"
+    },
+    {
+     "quote": "Adults (Fares include Town Embarkation Fee of $0.50 one-way or $1.00 round-trip)",
+     "supports": "Embarkation fee included"
+    },
+    {
+     "quote": "$11.00",
+     "supports": "MV adult one-way 2026 (table cell)"
+    },
+    {
+     "quote": "$21.50",
+     "supports": "Nantucket traditional adult one-way 2026 (table cell)"
+    },
+    {
+     "quote": "$48.50",
+     "supports": "Nantucket high-speed adult one-way 2026 (table cell)"
+    },
+    {
+     "quote": "Bicycles | January 5, 2026 - December 31, 2026 | $5.25 | $10.50",
+     "supports": "MV bike one-way $5.25; Nantucket bike row reads Bicycles | $8.50 | $17.00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "url": "https://www.steamshipauthority.com/news/379-steamship_authority_prepares_for_summer_reservation_openings",
+   "publisher": "The Steamship Authority",
+   "title": "Steamship Authority prepares for summer reservation openings",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Nantucket General Public Online & Mail Opening: 8 a.m. Tuesday, January 27, 2026",
+     "supports": "2026 summer vehicle reservations: Nantucket general public online/mail opening Jan 27, 2026."
+    },
+    {
+     "quote": "Martha's Vineyard General Public Online & Mail Opening: 8 a.m. Tuesday, February 3, 2026",
+     "supports": "Martha's Vineyard general public opening Feb 3, 2026."
+    },
+    {
+     "quote": "Telephone and In-Person Opening: 7:30 a.m. Tuesday, February 10, 2026",
+     "supports": "Phone/in-person opening Feb 10, 2026."
+    },
+    {
+     "quote": "The Head Start reservation period runs through January 26, 2026.",
+     "supports": "Islander Head Start period precedes general opening."
+    },
+    {
+     "quote": "Up to five transactions (one-way or round-trip) will be accepted per telephone call.",
+     "supports": "Transaction limits per call."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "url": "https://www.steamshipauthority.com/about/vessels",
+   "publisher": "The Steamship Authority",
+   "title": "Learn About Steamship Authority Ferries",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Accommodates up to 52 vehicles.",
+     "supports": "Eagle, on the Hyannis - Nantucket route"
+    },
+    {
+     "quote": "the 7 mile route between Woods Hole and Martha's Vineyard",
+     "supports": "Martha's Vineyard vessel route; Accommodates up to 54 vehicles."
+    },
+    {
+     "quote": "Accommodates up to 50 vehicles.",
+     "supports": "M/V Nantucket, which normally serves her namesake Island on the summer schedule"
+    },
+    {
+     "quote": "Accommodates 60 vehicles with an additional 16 on hydraulic lift decks, for a total capacity of 76",
+     "supports": "Largest capacity 76 (Island Home)"
+    },
+    {
+     "quote": "Accommodates up to 39 vehicles.",
+     "supports": "Smallest capacity 39 (Gay Head, Katama, Sankaty)"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "url": "https://www.steamshipauthority.com/travel_connections/31-between_boston_new_york_connecticut_rhode_island_and_woods_hole/detail",
+   "publisher": "The Steamship Authority",
+   "title": "Between Boston, New York, Connecticut, Rhode Island and Hyannis",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Between Boston, New York, Connecticut, Rhode Island and Hyannis",
+     "supports": "Page scope"
+    },
+    {
+     "quote": "Peter Pan Bus Lines",
+     "supports": "Bus line listed"
+    },
+    {
+     "quote": "Plymouth and Brockton Bus",
+     "supports": "Bus line listed"
+    },
+    {
+     "quote": "For schedules and to purchase tickets visit Peterpanbus.com.",
+     "supports": "Peter Pan tickets"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "url": "https://hylinecruises.com/nantucket-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Nantucket Ferry Schedule & Information",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Fast Connection: Just 60 minutes from Hyannis to Nantucket.",
+     "supports": "60 minutes"
+    },
+    {
+     "quote": "Family-owned, pet-friendly, and reliable year-round.",
+     "supports": "Year-round"
+    },
+    {
+     "quote": "year-round service since December 1995.",
+     "supports": "Since 1995"
+    },
+    {
+     "quote": "Does Not Run Christmas Day",
+     "supports": "No Christmas sailing"
+    },
+    {
+     "quote": "This separate 36-seat section in the bow, on the second deck, of our fast ferry Grey Lady IV.",
+     "supports": "Captain's View on Grey Lady IV"
+    },
+    {
+     "quote": "Adult Standard | $99 | $53",
+     "supports": "Adult fare (columns ticket type | round-trip | one-way); page also says Rates subject to change without notice."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "url": "https://hylinecruises.com/marthas-vineyard-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Martha's Vineyard Ferry Schedule & Information",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Our seasonal high speed passenger ferry service to Martha's Vineyard gets you to Oak Bluffs quickly in just 1 hour.",
+     "supports": "Hy-Line Hyannis-Oak Bluffs is seasonal, 1 hour."
+    },
+    {
+     "quote": "Martha's Vineyard Ferry service has ended for the season – see you in 2027!",
+     "supports": "2026 season over; resumes 2027 (no 2027 date given)."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "url": "https://hylinecruises.com/inter-island-ferry/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Nantucket & Martha's Vineyard Inter-Island Ferry Schedule",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Direct, non-stop service between Nantucket and Martha's Vineyard makes it easy to island-hop for the day or overnight!",
+     "supports": "Inter-island route"
+    },
+    {
+     "quote": "Inter-Island Ferry service has ended for the season – see you in 2027!",
+     "supports": "Ended for season"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "url": "https://www.hylinecruises.com/parking/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Island Ferry Parking in Hyannis",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Use GPS 220 Ocean Street to come directly to our Parking Gazebo",
+     "supports": "On-site lot"
+    },
+    {
+     "quote": "These lots are located in Hyannis at 183 Iyannough Road.",
+     "supports": "Off-site lot address; page says off-site parking is just 1-mile away"
+    },
+    {
+     "quote": "Daily shuttle service is available April 23 through October 25, and November 24 through December 7.",
+     "supports": "Shuttle dates"
+    },
+    {
+     "quote": "The prices below are charged on a per vehicle, per calendar day basis.",
+     "supports": "Rate basis"
+    },
+    {
+     "quote": "December 15 – April 12, 2027 | $10.00 ... December 15, 2026 – April 12, 2027 | $5.00",
+     "supports": "Winter on-site $10, off-site $5"
+    },
+    {
+     "quote": "Our 2026 On-Site Prices are as Follows: ... May 14 – September 8 | $30.00 ... Our 2026 Off-Site Prices ... May 14 – September 8 | $20.00",
+     "supports": "2026 peak rates"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "url": "https://www.hylinecruises.com/directions/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Directions",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "High-Speed Island Ferries depart from our Hyannis terminal located at 220 Ocean Street, Hyannis, MA 02601",
+     "supports": "Hy-Line Hyannis terminal address."
+    },
+    {
+     "quote": "Nantucket ticket office is located at 34 Straight Wharf, Nantucket, MA 02554",
+     "supports": "Hy-Line Nantucket terminal at Straight Wharf."
+    },
+    {
+     "quote": "Martha’s Vineyard ticket office is located at 12 Circuit Avenue Extension, Oak Bluffs, MA 02557",
+     "supports": "Hy-Line Oak Bluffs terminal."
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "url": "https://www.hylinecruises.com/faqs/",
+   "publisher": "Hy-Line Cruises",
+   "title": "Island Ferry FAQs",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Yes, you can bring your bicycle for a fee.",
+     "supports": "Bikes allowed for a fee (Hy-Line is passenger-only per paraphrase; pets free, leashed/caged, not in Captain's View on Grey Lady IV)."
+    },
+    {
+     "quote": "Hy-Line is strictly passenger-only; we do not transport vehicles.",
+     "supports": "Passenger-only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "url": "https://islandqueen.com/schedule/",
+   "publisher": "Island Queen",
+   "title": "Schedule",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "The Island Queen Ferry to Martha's Vineyard is a seasonal, passenger-only ferry service",
+     "supports": "Island Queen is seasonal, passenger-only, Falmouth-Oak Bluffs (fragment)."
+    },
+    {
+     "quote": "CLOSED FOR THE SEASON – Opening Day is May 28, 2027",
+     "supports": "Closed now; 2027 opening day May 28, 2027."
+    },
+    {
+     "quote": "June 18 - September 6, 2027",
+     "supports": "2027 summer schedule period (spring May 28-June 17; fall Sept 7-Oct 11, 2027)."
+    },
+    {
+     "quote": "As reservations are required, we recommend booking your reservation in advance.",
+     "supports": "Reservations required per schedule page."
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "url": "https://www.islandqueen.com/",
+   "publisher": "Island Queen",
+   "title": "Martha's Vineyard Ferry Schedule",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Your ferry ride from Falmouth to Oak Bluffs is just 35 minutes.",
+     "supports": "Falmouth-Oak Bluffs crossing 35 minutes."
+    },
+    {
+     "quote": "And, if you have a bike, paddle board, or kayak just bring it onboard.",
+     "supports": "Bikes, paddleboards, kayaks allowed."
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "url": "https://islandqueen.com/fares/",
+   "publisher": "Island Queen",
+   "title": "Fares",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "2027 Fares ... Adult $32.00 $22.00",
+     "supports": "2027 fares include adults"
+    },
+    {
+     "quote": "Youth (5-12) $19.00 $15.00",
+     "supports": "Youth category on 2027 fares"
+    },
+    {
+     "quote": "Bring your Bike $10.00 $5.00",
+     "supports": "Bike fare listed"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "url": "https://islandqueen.com/directions/parking/",
+   "publisher": "Island Queen",
+   "title": "Parking",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "$20.00 per calendar day (CASH ONLY)",
+     "supports": "Island Queen parking $20/calendar day, cash only (no year stated)."
+    },
+    {
+     "quote": "Our parking lots are 200 yards from the dock marked with an “Island Queen Parking” entrance sign.",
+     "supports": "Lots 200 yards from dock."
+    },
+    {
+     "quote": "Day and Overnight Parking is available on a first-to-arrive basis.",
+     "supports": "First-come parking."
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "url": "https://islandqueen.com/directions/",
+   "publisher": "Island Queen",
+   "title": "Directions",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "75 Falmouth Heights Road Falmouth, MA 02540",
+     "supports": "Falmouth terminal address."
+    },
+    {
+     "quote": "Corner of Circuit Avenue Ext. and Seaview Avenue Ext.",
+     "supports": "Oak Bluffs landing location."
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "url": "https://www.harwich-ma.gov/transportation-alternatives",
+   "publisher": "Town of Harwich",
+   "title": "Transportation Alternatives",
+   "checked": "2026-12-22",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Nantucket Island Ferry",
+     "supports": "Operator name"
+    },
+    {
+     "quote": "Harwich Port to Nantucket",
+     "supports": "Route"
+    },
+    {
+     "quote": "Free parking!",
+     "supports": "Parking free"
+    }
+   ]
+  }
+ ],
+ "gaps": []
+}

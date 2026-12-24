@@ -5,7 +5,7 @@ slug: things-to-do-on-cape-cod-in-winter
 kicker: "Seasons"
 description: "Cape Cod in winter 2026–27: National Seashore trails, museums with winter hours, owl walks, public skating, the indoor farmers market and confirmed concerts."
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-11
 author: versel-johnson
 cluster: seasons
 keywords:
@@ -18,7 +18,7 @@ faq:
   - q: "Is Cape Cod National Seashore open in winter?"
     a: "Yes. The Seashore is open year-round, though some visitor facilities close from November through April [4]. Salt Pond Visitor Center in Eastham is the year-round visitor center [6], and the Park Service says its 11 walking trails are open year-round [7]. The Province Lands Visitor Center in Provincetown is open only from May through October [6]."
   - q: "What museums are open on Cape Cod in winter?"
-    a: "The Cape Cod Museum of Art in Dennis is open 52 weeks a year [20]. From January 2027 through mid-April, the JFK Hyannis Museum is open Thursday through Saturday, 10 AM to 4 PM [19]. PAAM in Provincetown is open Wednesday through Sunday, noon to 5 PM [22], and the Cape Cod Maritime Museum in Hyannis lists winter hours of Wednesday through Saturday, 10 AM to 4 PM [24]. The Sandwich Glass Museum's galleries are open by appointment only in January, then Wednesday through Sunday from February 1 through late March [18]."
+    a: "The Cape Cod Museum of Art in Dennis is open 52 weeks a year [20]. From January 2027 through mid-April, the JFK Hyannis Museum is open Thursday through Saturday, 10 AM to 4 PM [19]. PAAM in Provincetown is open Thursday through Sunday, noon to 5 PM [22], and the Cape Cod Maritime Museum in Hyannis lists winter hours of Wednesday through Saturday, 10 AM to 4 PM [24]. The Sandwich Glass Museum's galleries are open by appointment only in January, then Wednesday through Sunday from February 1 through late March [18]."
   - q: "Is there public ice skating on Cape Cod?"
     a: "Yes. Falmouth Ice Arena holds public skating every Friday from 7:30 to 8:40 PM through June 25, 2027, for $8 [16]. Charles Moore Arena in Orleans has public skating Tuesday, Thursday and Friday from 11:30 AM to 1:30 PM, plus Sundays (seasonally) from 1:30 to 3:30 PM, for $10, with $4 skate rentals [17]."
   - q: "Is there a winter farmers market on Cape Cod?"
@@ -137,7 +137,7 @@ sources:
     title: "Visit"
     publisher: "Provincetown Art Association and Museum"
     url: "https://paam.org/visit/"
-    accessed: 2026-11-20
+    accessed: 2026-12-11
   - id: 23
     title: "Exhibitions: Now On View"
     publisher: "Provincetown Art Association and Museum"
@@ -152,12 +152,12 @@ sources:
     title: "Visiting the Woods Hole Science Aquarium"
     publisher: "NOAA Fisheries"
     url: "https://www.fisheries.noaa.gov/new-england-mid-atlantic/outreach-and-education/woods-hole-science-aquarium-visiting"
-    accessed: 2026-11-20
+    accessed: 2026-12-11
   - id: 26
     title: "Hours"
     publisher: "Cape Cod Museum of Natural History"
     url: "https://ccmnh.org/hours"
-    accessed: 2026-11-20
+    accessed: 2026-12-11
   - id: 27
     title: "Ocean Science Discovery Center"
     publisher: "Woods Hole Oceanographic Institution"
@@ -330,15 +330,15 @@ Check Mass Audubon's program calendar for other winter programs before you book.
 
 - **Cape Cod Museum of Art, Dennis:** open 52 weeks a year, Tuesday through Saturday 10 AM to 4 PM and Sunday noon to 4 PM [20]. Admission is $15 for adults, $12 for seniors 62 and older, and free for ages 21 and under [20]. *BothAnd*, poetry by Brett Warren and art by Lauren Wolk, runs through February 28, 2027 [21], and *New Ground: Recent Acquisitions to the CCMoA Permanent Collection* opens December 17, 2026 [21].
 - **JFK Hyannis Museum:** from January 2027 through mid-April, open Thursday, Friday and Saturday, 10 AM to 4 PM [19]. Adult admission is $14 [19].
-- **Provincetown Art Association and Museum (PAAM):** open Wednesday through Sunday, noon to 5 PM, and on New Year's Day, Martin Luther King Jr. Day and Presidents' Day [22]. General admission is $15, and youth 17 and under get in free [22]. *Members' Juried* runs through January 17, 2027, and *Recent Gifts to the Collection* through January 31, 2027 [23].
+- **Provincetown Art Association and Museum (PAAM):** open Thursday through Sunday, noon to 5 PM, and on New Year's Day, Martin Luther King Jr. Day and Presidents' Day [22]. General admission is $15, and youth 17 and under get in free [22]. *Members' Juried* runs through January 17, 2027, and *Recent Gifts to the Collection* through January 31, 2027 [23].
 - **Cape Cod Maritime Museum, Hyannis:** winter hours are Wednesday through Saturday, 10 AM to 4 PM [24]; adult admission is $10 [24]. Its winter talks include whale biology on January 7, marine chronometers on January 21, a 1944 Coast Guard surfboat on February 4 and the Gay Head Fresnel lens on February 18, 2027 [24].
 - **Sandwich Glass Museum:** galleries are open by appointment only in January for annual maintenance [18]. From February 1 through late March, it's open Wednesday through Sunday, 9:30 AM to 4 PM, and it's open on Washington's Birthday [18]. Live glassblowing demonstrations run every hour on the hour; adult admission is $15 [18].
-- **Woods Hole Science Aquarium, Falmouth:** run by NOAA Fisheries, it's open all year, Monday through Friday from 11 AM to 4 PM, closed weekends and federal holidays, with no admission charge [25]. NOAA notes days and hours may vary [25].
-- **Cape Cod Museum of Natural History, Brewster:** when we checked on November 20, its hours page listed only fall 2026 hours, Wednesday through Sunday 10 AM to 3 PM, and closures December 21–26 and on New Year's Eve and Day [26]. Check its site for winter hours. <!-- nocite -->
+- **Cape Cod Museum of Natural History, Brewster:** open Wednesday through Sunday, 10 AM to 3 PM (last admission 2:30 PM), closed December 21–26, open December 27–30 for school vacation, then closed from Thursday, December 31, 2026, through Friday, February 12, 2027 [26]. It notes that hours are subject to change [26].
 
 ## Closed for the winter
 
 - **WHOI Ocean Science Discovery Center, Woods Hole:** closed November to mid-April [27].
+- **Woods Hole Science Aquarium, Falmouth:** NOAA Fisheries says the aquarium is closed through early 2027 for major repairs to the basement foundation and exhibit renovations [25].
 - **Atlantic White Shark Conservancy's Shark Center, Chatham:** closed for regular general admission for the season, apart from select holiday events, with an updated 2027 calendar still to come [28].
 - **Highfield Hall galleries, Falmouth:** the 2026 gallery season ran May 19 to October 25 [29].
 - **Province Lands Visitor Center and Highland Light:** see the Seashore section above. <!-- nocite -->

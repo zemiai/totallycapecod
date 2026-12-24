@@ -1,6 +1,6 @@
 {
  "slug": "provincetown-in-the-off-season",
- "article_updated": "2026-12-01",
+ "article_updated": "2026-12-18",
  "saved": "2026-11-24",
  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
  "sources": [
@@ -60,7 +60,7 @@
    "url": "https://www.pilgrim-monument.org/visit/",
    "publisher": "Pilgrim Monument and Provincetown Museum",
    "title": "Visit the Pilgrim Monument and Provincetown Museum",
-   "checked": "2026-11-24",
+   "checked": "2026-12-18",
    "via": "live page",
    "archived": null,
    "excerpts": [
@@ -79,6 +79,10 @@
     {
      "quote": "Tickets can be purchased onsite at the Monument and Museum during open hours.",
      "supports": "tickets sold onsite"
+    },
+    {
+     "quote": "The Pilgrim Monument and Provincetown Museum is closed for the season and will reopen in April 2027.",
+     "supports": "closed for season, reopens April 2027 (checked Dec 18, 2026)"
     }
    ]
   },
@@ -110,14 +114,10 @@
    "url": "https://paam.org/visit/",
    "publisher": "Provincetown Art Association and Museum",
    "title": "Visit PAAM",
-   "checked": "2026-11-24",
+   "checked": "2026-12-11",
    "via": "live page",
    "archived": null,
    "excerpts": [
-    {
-     "quote": "PAAM is open Wednesday – Sunday from 12-5pm. Closed Monday and Tuesday.",
-     "supports": "PAAM hours"
-    },
     {
      "quote": "The Museum is closed on Thanksgiving Day and Christmas Day, and open on New Years Day",
      "supports": "holiday closures and New Year's Day"
@@ -125,6 +125,10 @@
     {
      "quote": "General Admission is $15",
      "supports": "admission $15"
+    },
+    {
+     "quote": "PAAM is currently open Thursday- Sunday from 12-5pm",
+     "supports": "Current hours, Thursday-Sunday noon-5 PM"
     }
    ]
   },
@@ -133,7 +137,7 @@
    "url": "https://paam.org/exhibitions/",
    "publisher": "Provincetown Art Association and Museum",
    "title": "Current Exhibitions",
-   "checked": "2026-11-24",
+   "checked": "2026-12-18",
    "via": "live page",
    "archived": null,
    "excerpts": [
@@ -152,6 +156,10 @@
     {
      "quote": "Recent Gifts to the Collection October 23, 2026 – January 31,",
      "supports": "Recent Gifts to the Collection through Jan 31, 2027 (continues '2027' on the page)"
+    },
+    {
+     "quote": "Recent Gifts to the Collection: Part II December 4, 2026 – January 24, 2027",
+     "supports": "On view (checked Dec 18, 2026)"
     }
    ]
   },
@@ -160,17 +168,17 @@
    "url": "https://paam.org/exhibitions/upcoming-exhibitions/",
    "publisher": "Provincetown Art Association and Museum",
    "title": "Upcoming Exhibitions",
-   "checked": "2026-11-24",
+   "checked": "2026-12-18",
    "via": "live page",
    "archived": null,
    "excerpts": [
     {
-     "quote": "Recent Gifts to the Collection: Part II December 4, 2026 – January 24, 2027",
-     "supports": "Part II dates"
+     "quote": "The Fine Arts Work Center Fellows January 15, 2027 – March 7, 2027",
+     "supports": "Fellows show dates"
     },
     {
-     "quote": "The Fine Arts Work Center Fellows January 15, 2027 – March 7, 2027 Opening reception: Friday, January 22, 2027 – 6:00pm",
-     "supports": "FAWC Fellows dates and reception"
+     "quote": "Opening reception: Friday, January 29, 2027 – 6:00pm",
+     "supports": "Reception date (checked Dec 18, 2026)"
     }
    ]
   },
