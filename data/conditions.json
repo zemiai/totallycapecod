@@ -6,8 +6,8 @@
       "temp_low": 45,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "wind_mph": 16,
-      "wind_dir": "SE"
+      "wind_mph": 23,
+      "wind_dir": "S"
     },
     "sun": {
       "sunrise": "7:05 AM",
@@ -124,5 +124,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-24T14:52:32Z"
+  "updated_at": "2026-12-24T19:55:24Z"
 }
