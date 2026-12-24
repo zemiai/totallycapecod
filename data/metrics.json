@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:04:25Z",
+ "generated_at": "2026-12-24T17:04:44Z",
  "meta_ads": {
   "skipped": "FB_ADS_TOKEN / FB_AD_ACCOUNT_ID not set"
  },
@@ -9,7 +9,7 @@
  "ga4": {
   "window": "last_7d",
   "ai_referrals_28d": {
-   "sessions": 48,
+   "sessions": 46,
    "rows": [
     {
      "source": "chatgpt.com",
@@ -28,12 +28,12 @@
     },
     {
      "source": "chatgpt.com",
-     "page": "/guides/cape-cod-in-november",
-     "sessions": 3
+     "page": "(not set)",
+     "sessions": 2
     },
     {
      "source": "chatgpt.com",
-     "page": "(not set)",
+     "page": "/guides/cape-cod-in-november",
      "sessions": 2
     },
     {
@@ -63,11 +63,6 @@
     },
     {
      "source": "chatgpt.com",
-     "page": "/guides/provincetown-in-the-off-season",
-     "sessions": 1
-    },
-    {
-     "source": "chatgpt.com",
      "page": "/guides/things-to-do-on-cape-cod-in-winter",
      "sessions": 1
     },
@@ -88,15 +83,15 @@
     }
    ]
   },
-  "sessions": 422,
-  "users": 223,
+  "sessions": 417,
+  "users": 222,
   "purchases": 0,
   "by_campaign": {
-   "(organic)": 351,
-   "(direct)": 58,
+   "(organic)": 352,
+   "(direct)": 53,
    "(ai-assistant)": 6,
-   "(referral)": 4,
-   "(not set)": 3
+   "(not set)": 3,
+   "(referral)": 3
   }
  },
  "gsc": {
@@ -104,29 +99,29 @@
   "permission": "siteFullUser",
   "window": "28d vs previous 28d (data lags ~3 days)",
   "current": {
-   "from": "2026-11-23",
-   "to": "2026-12-20",
+   "from": "2026-11-24",
+   "to": "2026-12-21",
    "clicks": 368,
-   "impressions": 27645,
-   "ctr": 1.33,
-   "avg_position": 15.7
+   "impressions": 28087,
+   "ctr": 1.31,
+   "avg_position": 15.9
   },
   "previous": {
-   "from": "2026-10-26",
-   "to": "2026-11-22",
-   "clicks": 100,
-   "impressions": 4895,
-   "ctr": 2.04,
-   "avg_position": 31.9
+   "from": "2026-10-27",
+   "to": "2026-11-23",
+   "clicks": 112,
+   "impressions": 5474,
+   "ctr": 2.05,
+   "avg_position": 29.2
   },
   "top_queries": [
    {
     "key": "cape cod weather in november",
     "clicks": 0,
-    "impressions": 1234,
-    "position": 8.1,
+    "impressions": 1272,
+    "position": 8.3,
     "position_before": 7.1,
-    "moved_up_by": -1.0
+    "moved_up_by": -1.2
    },
    {
     "key": "cape cod weather in february",
@@ -139,48 +134,48 @@
    {
     "key": "cape cod weather in december",
     "clicks": 0,
-    "impressions": 622,
-    "position": 9.4,
-    "position_before": 7.6,
-    "moved_up_by": -1.8
+    "impressions": 646,
+    "position": 9.2,
+    "position_before": 7.8,
+    "moved_up_by": -1.4
    },
    {
     "key": "cape cod weather in january",
     "clicks": 0,
-    "impressions": 613,
+    "impressions": 592,
     "position": 8.5,
-    "position_before": 7.9,
-    "moved_up_by": -0.6
+    "position_before": 8,
+    "moved_up_by": -0.5
    },
    {
     "key": "best time to visit cape cod",
     "clicks": 0,
-    "impressions": 500,
-    "position": 7.6,
-    "position_before": 5.0,
-    "moved_up_by": -2.6
+    "impressions": 470,
+    "position": 7.7,
+    "position_before": 5.5,
+    "moved_up_by": -2.2
    },
    {
     "key": "cape cod weather in april",
     "clicks": 0,
-    "impressions": 406,
+    "impressions": 375,
     "position": 10.5,
-    "position_before": 9.9,
-    "moved_up_by": -0.6
+    "position_before": 10.2,
+    "moved_up_by": -0.3
    },
    {
     "key": "cape cod weather in march",
     "clicks": 0,
-    "impressions": 308,
-    "position": 9.6,
-    "position_before": 9.0,
-    "moved_up_by": -0.6
+    "impressions": 288,
+    "position": 9.5,
+    "position_before": 9.4,
+    "moved_up_by": -0.1
    },
    {
     "key": "harwich christmas stroll 2026",
     "clicks": 0,
-    "impressions": 207,
-    "position": 8.9,
+    "impressions": 208,
+    "position": 8.8,
     "position_before": null,
     "moved_up_by": null
    },
@@ -195,26 +190,18 @@
    {
     "key": "cape cod weather in august",
     "clicks": 0,
-    "impressions": 199,
-    "position": 8.6,
-    "position_before": 8.2,
-    "moved_up_by": -0.4
+    "impressions": 183,
+    "position": 8.7,
+    "position_before": 7.6,
+    "moved_up_by": -1.1
    },
    {
     "key": "cape cod weather in may",
     "clicks": 0,
-    "impressions": 161,
+    "impressions": 159,
     "position": 7.8,
-    "position_before": 8.1,
-    "moved_up_by": 0.3
-   },
-   {
-    "key": "cape cod weather in october",
-    "clicks": 0,
-    "impressions": 123,
-    "position": 10.9,
-    "position_before": null,
-    "moved_up_by": null
+    "position_before": 7.6,
+    "moved_up_by": -0.2
    },
    {
     "key": "chatham christmas stroll 2026 schedule",
@@ -225,12 +212,20 @@
     "moved_up_by": null
    },
    {
+    "key": "cape cod weather in october",
+    "clicks": 0,
+    "impressions": 121,
+    "position": 10.7,
+    "position_before": 23,
+    "moved_up_by": 12.3
+   },
+   {
     "key": "cape cod events",
     "clicks": 1,
-    "impressions": 109,
-    "position": 31.3,
-    "position_before": 37.7,
-    "moved_up_by": 6.4
+    "impressions": 112,
+    "position": 32.2,
+    "position_before": 36.9,
+    "moved_up_by": 4.7
    },
    {
     "key": "cape cod weather in june",
@@ -243,26 +238,42 @@
    {
     "key": "cape cod in december",
     "clicks": 1,
-    "impressions": 98,
-    "position": 18.4,
+    "impressions": 101,
+    "position": 18.5,
     "position_before": 5.3,
-    "moved_up_by": -13.1
+    "moved_up_by": -13.2
    },
    {
     "key": "cape cod winter activities",
     "clicks": 0,
-    "impressions": 88,
-    "position": 32.2,
+    "impressions": 93,
+    "position": 31.7,
     "position_before": null,
     "moved_up_by": null
    },
    {
     "key": "things to do in cape cod in the winter",
     "clicks": 1,
-    "impressions": 82,
-    "position": 32.8,
+    "impressions": 88,
+    "position": 31.6,
     "position_before": 22,
-    "moved_up_by": -10.8
+    "moved_up_by": -9.6
+   },
+   {
+    "key": "cape cod in november",
+    "clicks": 0,
+    "impressions": 82,
+    "position": 19.0,
+    "position_before": 10,
+    "moved_up_by": -9.0
+   },
+   {
+    "key": "cape cod winter",
+    "clicks": 1,
+    "impressions": 80,
+    "position": 25.7,
+    "position_before": 9.2,
+    "moved_up_by": -16.5
    },
    {
     "key": "cape cod christmas stroll 2026",
@@ -273,36 +284,36 @@
     "moved_up_by": 0.8
    },
    {
-    "key": "cape cod winter",
-    "clicks": 1,
-    "impressions": 79,
-    "position": 25.6,
-    "position_before": 8.7,
-    "moved_up_by": -16.9
-   },
-   {
-    "key": "cape cod in november",
+    "key": "things to do on cape cod in the winter",
     "clicks": 0,
-    "impressions": 72,
-    "position": 19.0,
-    "position_before": null,
-    "moved_up_by": null
+    "impressions": 73,
+    "position": 37.1,
+    "position_before": 21,
+    "moved_up_by": -16.1
    },
    {
     "key": "cape cod in winter",
     "clicks": 0,
     "impressions": 71,
-    "position": 28.1,
-    "position_before": 9.5,
-    "moved_up_by": -18.6
+    "position": 28.4,
+    "position_before": 7,
+    "moved_up_by": -21.4
    },
    {
     "key": "cape cod events this weekend",
     "clicks": 1,
     "impressions": 70,
-    "position": 27.1,
-    "position_before": 50,
-    "moved_up_by": 22.9
+    "position": 28.0,
+    "position_before": 42.8,
+    "moved_up_by": 14.8
+   },
+   {
+    "key": "cape cod november",
+    "clicks": 0,
+    "impressions": 68,
+    "position": 25.2,
+    "position_before": null,
+    "moved_up_by": null
    },
    {
     "key": "christmas strolls cape cod 2026",
@@ -313,20 +324,20 @@
     "moved_up_by": null
    },
    {
-    "key": "things to do on cape cod in the winter",
+    "key": "cape cod weather by month",
     "clicks": 0,
-    "impressions": 67,
-    "position": 37.7,
-    "position_before": 21,
-    "moved_up_by": -16.7
-   },
-   {
-    "key": "cape cod november",
-    "clicks": 0,
-    "impressions": 65,
-    "position": 25.2,
+    "impressions": 62,
+    "position": 20.6,
     "position_before": null,
     "moved_up_by": null
+   },
+   {
+    "key": "cape cod in the winter",
+    "clicks": 0,
+    "impressions": 61,
+    "position": 35.0,
+    "position_before": 4.5,
+    "moved_up_by": -30.5
    },
    {
     "key": "chatham stroll 2026 schedule",
@@ -337,26 +348,10 @@
     "moved_up_by": 1.1
    },
    {
-    "key": "cape cod weather by month",
+    "key": "what to do in cape cod in the winter",
     "clicks": 0,
-    "impressions": 60,
-    "position": 20.5,
-    "position_before": null,
-    "moved_up_by": null
-   },
-   {
-    "key": "cape cod in the winter",
-    "clicks": 0,
-    "impressions": 59,
-    "position": 35.4,
-    "position_before": 4.5,
-    "moved_up_by": -30.9
-   },
-   {
-    "key": "harwich christmas stroll 2026 schedule",
-    "clicks": 2,
-    "impressions": 53,
-    "position": 8.6,
+    "impressions": 57,
+    "position": 40.7,
     "position_before": null,
     "moved_up_by": null
    }
@@ -406,8 +401,8 @@
    },
    {
     "keyword": "cape cod events this weekend",
-    "position": 27.1,
-    "position_before": 50,
+    "position": 28.0,
+    "position_before": 42.8,
     "impressions": 70,
     "clicks": 1
    },
@@ -533,15 +528,15 @@
    {
     "keyword": "cape cod in november",
     "position": 19.0,
-    "position_before": null,
-    "impressions": 72,
+    "position_before": 10,
+    "impressions": 82,
     "clicks": 0
    },
    {
     "keyword": "things to do in cape cod in november",
-    "position": 38.0,
+    "position": 38.1,
     "position_before": 10,
-    "impressions": 43,
+    "impressions": 46,
     "clicks": 0
    },
    {
@@ -616,16 +611,16 @@
    },
    {
     "keyword": "cape cod in december",
-    "position": 18.4,
+    "position": 18.5,
     "position_before": 5.3,
-    "impressions": 98,
+    "impressions": 101,
     "clicks": 1
    },
    {
     "keyword": "cape cod in december weather",
-    "position": 9,
+    "position": 8.4,
     "position_before": 9,
-    "impressions": 12,
+    "impressions": 14,
     "clicks": 0
    },
    {
@@ -644,8 +639,8 @@
    },
    {
     "keyword": "is cape cod worth visiting",
-    "position": 7.0,
-    "position_before": 6.2,
+    "position": 6.9,
+    "position_before": 5.8,
     "impressions": 43,
     "clicks": 0
    },
@@ -679,23 +674,23 @@
    },
    {
     "keyword": "cape cod in winter",
-    "position": 28.1,
-    "position_before": 9.5,
+    "position": 28.4,
+    "position_before": 7,
     "impressions": 71,
     "clicks": 0
    },
    {
     "keyword": "cape cod winter activities",
-    "position": 32.2,
+    "position": 31.7,
     "position_before": null,
-    "impressions": 88,
+    "impressions": 93,
     "clicks": 0
    },
    {
     "keyword": "things to do in cape cod in winter",
-    "position": 22.4,
-    "position_before": 17,
-    "impressions": 14,
+    "position": 21.3,
+    "position_before": 13.5,
+    "impressions": 15,
     "clicks": 0
    },
    {
@@ -714,9 +709,9 @@
    },
    {
     "keyword": "best time to visit cape cod",
-    "position": 7.6,
-    "position_before": 5.0,
-    "impressions": 500,
+    "position": 7.7,
+    "position_before": 5.5,
+    "impressions": 470,
     "clicks": 0
    },
    {
@@ -728,9 +723,9 @@
    },
    {
     "keyword": "cape cod weather by month",
-    "position": 20.5,
+    "position": 20.6,
     "position_before": null,
-    "impressions": 60,
+    "impressions": 62,
     "clicks": 0
    },
    {
@@ -847,9 +842,9 @@
    },
    {
     "keyword": "cape cod in january",
-    "position": 7.7,
+    "position": 9,
     "position_before": null,
-    "impressions": 10,
+    "impressions": 12,
     "clicks": 0
    },
    {
@@ -868,9 +863,9 @@
    },
    {
     "keyword": "cape cod in february",
-    "position": 9.3,
-    "position_before": null,
-    "impressions": 7,
+    "position": 10.4,
+    "position_before": 6.5,
+    "impressions": 5,
     "clicks": 0
    },
    {
@@ -910,9 +905,9 @@
    },
    {
     "keyword": "cape cod in april",
-    "position": 31.8,
+    "position": 31.6,
     "position_before": null,
-    "impressions": 16,
+    "impressions": 18,
     "clicks": 0
    },
    {
@@ -926,56 +921,56 @@
   "top_pages": [
    {
     "key": "https://totallycapecod.com/events",
-    "clicks": 14,
-    "impressions": 6730,
-    "position": 32.7,
-    "position_before": 44.5,
-    "moved_up_by": 11.8
+    "clicks": 12,
+    "impressions": 6798,
+    "position": 33.4,
+    "position_before": 42.9,
+    "moved_up_by": 9.5
    },
    {
     "key": "https://totallycapecod.com/guides/cape-cod-holiday-events-2026/",
-    "clicks": 198,
-    "impressions": 5959,
-    "position": 7.7,
+    "clicks": 199,
+    "impressions": 6101,
+    "position": 7.8,
     "position_before": 5.9,
-    "moved_up_by": -1.8
+    "moved_up_by": -1.9
    },
    {
     "key": "https://totallycapecod.com/guides/best-time-to-visit-cape-cod/",
-    "clicks": 9,
-    "impressions": 4203,
-    "position": 10.1,
+    "clicks": 8,
+    "impressions": 4076,
+    "position": 10.2,
     "position_before": 8.0,
-    "moved_up_by": -2.1
+    "moved_up_by": -2.2
    },
    {
     "key": "https://totallycapecod.com/guides/things-to-do-on-cape-cod-in-winter/",
-    "clicks": 63,
-    "impressions": 2433,
+    "clicks": 64,
+    "impressions": 2572,
     "position": 9.2,
-    "position_before": 9.4,
-    "moved_up_by": 0.2
+    "position_before": 8.2,
+    "moved_up_by": -1.0
    },
    {
     "key": "https://totallycapecod.com/guides/cape-cod-in-december/",
     "clicks": 19,
-    "impressions": 1486,
-    "position": 8.6,
-    "position_before": 6.5,
-    "moved_up_by": -2.1
+    "impressions": 1580,
+    "position": 8.5,
+    "position_before": 6.9,
+    "moved_up_by": -1.6
    },
    {
     "key": "https://totallycapecod.com/guides/cape-cod-in-november/",
-    "clicks": 7,
-    "impressions": 1475,
-    "position": 9.5,
-    "position_before": 6.0,
-    "moved_up_by": -3.5
+    "clicks": 5,
+    "impressions": 1410,
+    "position": 9.8,
+    "position_before": 6.4,
+    "moved_up_by": -3.4
    },
    {
     "key": "https://totallycapecod.com/guides/cape-cod-weather-by-month/",
     "clicks": 2,
-    "impressions": 1302,
+    "impressions": 1303,
     "position": 7.5,
     "position_before": null,
     "moved_up_by": null
@@ -983,55 +978,47 @@
    {
     "key": "https://totallycapecod.com/",
     "clicks": 3,
-    "impressions": 589,
-    "position": 57.0,
-    "position_before": 64.2,
-    "moved_up_by": 7.2
+    "impressions": 594,
+    "position": 56.2,
+    "position_before": 64.4,
+    "moved_up_by": 8.2
    },
    {
     "key": "https://totallycapecod.com/guides/sagamore-bourne-bridge-traffic-best-times/",
-    "clicks": 10,
-    "impressions": 486,
-    "position": 7.8,
+    "clicks": 9,
+    "impressions": 483,
+    "position": 7.9,
     "position_before": 5.5,
-    "moved_up_by": -2.3
+    "moved_up_by": -2.4
    },
    {
     "key": "https://totallycapecod.com/guides/provincetown-in-the-off-season/",
     "clicks": 7,
-    "impressions": 428,
-    "position": 7.0,
+    "impressions": 473,
+    "position": 7.1,
     "position_before": null,
     "moved_up_by": null
    },
    {
     "key": "https://totallycapecod.com/guides/is-cape-cod-worth-visiting/",
-    "clicks": 2,
-    "impressions": 423,
-    "position": 7.7,
-    "position_before": 7.4,
-    "moved_up_by": -0.3
+    "clicks": 3,
+    "impressions": 421,
+    "position": 7.9,
+    "position_before": 6.3,
+    "moved_up_by": -1.6
    },
    {
     "key": "https://totallycapecod.com/guides/ice-skating-cape-cod/",
-    "clicks": 7,
-    "impressions": 382,
-    "position": 7.4,
+    "clicks": 8,
+    "impressions": 414,
+    "position": 7.5,
     "position_before": null,
     "moved_up_by": null
    },
    {
-    "key": "https://totallycapecod.com/guides/cape-cod-in-november/sources/",
-    "clicks": 0,
-    "impressions": 339,
-    "position": 20.0,
-    "position_before": 5.6,
-    "moved_up_by": -14.4
-   },
-   {
     "key": "https://totallycapecod.com/guides/cape-cod-holiday-events-2026/#later-in-december",
     "clicks": 0,
-    "impressions": 328,
+    "impressions": 336,
     "position": 7.3,
     "position_before": null,
     "moved_up_by": null
@@ -1039,7 +1026,7 @@
    {
     "key": "https://totallycapecod.com/guides/cape-cod-holiday-events-2026/#already-under-way-events-that-opened-in-november",
     "clicks": 0,
-    "impressions": 302,
+    "impressions": 309,
     "position": 7.2,
     "position_before": null,
     "moved_up_by": null
@@ -1047,8 +1034,16 @@
    {
     "key": "https://totallycapecod.com/guides/cape-cod-holiday-events-2026/#second-weekend-of-december-december-1113",
     "clicks": 0,
-    "impressions": 298,
+    "impressions": 307,
     "position": 7.3,
+    "position_before": null,
+    "moved_up_by": null
+   },
+   {
+    "key": "https://totallycapecod.com/guides/best-cape-cod-town-to-stay-in/",
+    "clicks": 1,
+    "impressions": 249,
+    "position": 13.9,
     "position_before": null,
     "moved_up_by": null
    },
@@ -1069,17 +1064,9 @@
     "moved_up_by": null
    },
    {
-    "key": "https://totallycapecod.com/guides/best-cape-cod-town-to-stay-in/",
-    "clicks": 0,
-    "impressions": 210,
-    "position": 14.3,
-    "position_before": null,
-    "moved_up_by": null
-   },
-   {
     "key": "https://totallycapecod.com/guides/cape-cod-new-years-eve-2026/",
     "clicks": 15,
-    "impressions": 187,
+    "impressions": 188,
     "position": 7.7,
     "position_before": null,
     "moved_up_by": null
@@ -1087,15 +1074,15 @@
    {
     "key": "https://totallycapecod.com/guides/whales-and-seals-cape-cod-winter/sources/",
     "clicks": 2,
-    "impressions": 161,
+    "impressions": 162,
     "position": 8.6,
-    "position_before": 7.5,
-    "moved_up_by": -1.1
+    "position_before": 7.4,
+    "moved_up_by": -1.2
    },
    {
     "key": "https://totallycapecod.com/guides/how-many-days-do-you-need-in-cape-cod/",
     "clicks": 1,
-    "impressions": 119,
+    "impressions": 121,
     "position": 6.9,
     "position_before": null,
     "moved_up_by": null
@@ -1103,7 +1090,7 @@
    {
     "key": "https://totallycapecod.com/guides/cape-cod-holiday-events-2026/#already-past-first-weekend-of-december-december-46",
     "clicks": 0,
-    "impressions": 101,
+    "impressions": 109,
     "position": 6.5,
     "position_before": null,
     "moved_up_by": null
@@ -1111,7 +1098,7 @@
    {
     "key": "https://totallycapecod.com/guides/cape-cod-holiday-events-2026/#2026-christmas-strolls-and-tree-lightings-still-ahead",
     "clicks": 0,
-    "impressions": 99,
+    "impressions": 107,
     "position": 6.3,
     "position_before": null,
     "moved_up_by": null
@@ -1119,18 +1106,32 @@
    {
     "key": "https://totallycapecod.com/photos",
     "clicks": 1,
-    "impressions": 77,
+    "impressions": 85,
     "position": 11.9,
     "position_before": null,
     "moved_up_by": null
+   },
+   {
+    "key": "https://totallycapecod.com/guides/whales-and-seals-cape-cod-winter/",
+    "clicks": 4,
+    "impressions": 69,
+    "position": 3.5,
+    "position_before": 5,
+    "moved_up_by": 1.5
    }
   ],
   "queries": [
    {
+    "q": "things to do in cape cod winter",
+    "clicks": 2,
+    "impressions": 4,
+    "position": 7.2
+   },
+   {
     "q": "cape cod winter",
     "clicks": 1,
-    "impressions": 29,
-    "position": 22.4
+    "impressions": 27,
+    "position": 19.2
    },
    {
     "q": "church fairs near me this weekend",
@@ -1151,22 +1152,16 @@
     "position": 1
    },
    {
-    "q": "provincetown in winter",
-    "clicks": 1,
-    "impressions": 2,
-    "position": 6
-   },
-   {
     "q": "things to do in cape cod in the winter",
     "clicks": 1,
-    "impressions": 42,
-    "position": 30.8
+    "impressions": 44,
+    "position": 27.2
    },
    {
-    "q": "things to do in cape cod winter",
+    "q": "what is cape cod like in the winter",
     "clicks": 1,
     "impressions": 2,
-    "position": 7.5
+    "position": 1
    },
    {
     "q": "26th",
@@ -1184,17 +1179,17 @@
     "q": "activities on cape cod this weekend",
     "clicks": 0,
     "impressions": 11,
-    "position": 39.7
+    "position": 41.5
    }
   ],
   "sitemaps": [
    {
     "path": "https://totallycapecod.com/sitemap.xml",
     "last_submitted": "2026-11-08T18:32:51.505Z",
-    "last_downloaded": "2026-12-21T08:47:56.707Z",
+    "last_downloaded": "2026-12-24T08:05:06.900Z",
     "errors": "0",
     "warnings": "0",
-    "submitted_urls": 62
+    "submitted_urls": 70
    }
   ]
  }
