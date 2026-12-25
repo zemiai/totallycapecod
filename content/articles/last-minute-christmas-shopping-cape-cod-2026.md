@@ -3,17 +3,17 @@ title: "Last-Minute Christmas Shopping on Cape Cod 2026: Shops Open Right Up to 
 seo_title: "Last-Minute Christmas Shopping on Cape Cod 2026, Town by Town"
 slug: last-minute-christmas-shopping-cape-cod-2026
 kicker: "Holidays 2026"
-description: "31 local shops in 15 Cape Cod towns, each checked December 10 or 11, 2026 for December posts and hours. Five have posted Christmas Eve hours."
+description: "31 local shops in 15 Cape Cod towns, each checked December 10 or 11, 2026 for December posts and hours. Five had posted Christmas Eve hours, now past."
 date: 2026-12-10
-updated: 2026-12-11
+updated: 2026-12-25
 author: versel-johnson
 cluster: holidays
 layout: directory
 sources_page: true
 hero_photo: rm-nauset-light-night
 trust_line: "Every shop was checked on December 10 or 11, 2026."
-eve_title: "Open on Christmas Eve"
-eve_dek: "Thursday, December 24, as each shop posted it. The bars run from 8 AM to 6 PM."
+eve_title: "Christmas Eve 2026 hours (now past)"
+eve_dek: "Now past: Thursday, December 24, 2026, as each shop posted it. The bars run from 8 AM to 6 PM."
 eve_hours:
   - shop: "Stage Stop Candy"
     open: 11
@@ -48,9 +48,9 @@ keywords:
   - cape cod bookstores christmas
 faq:
   - q: "Which Cape Cod shops have posted Christmas Eve hours?"
-    a: "Five, as of December 10, 2026. Titcomb's Bookshop in East Sandwich, 9 AM to 3 PM [4]. Eight Cousins Books in Falmouth, 10 AM to 4 PM [10]. The 1856 Country Store in Centerville, 9 AM to 2 PM [16]. Belonging Books in Hyannis, 11 AM to 3 PM [19]. Stage Stop Candy in Dennis Port, which is open daily from 11 AM to 6 PM through December 24 [26]."
+    a: "Christmas Eve 2026 has passed. Five shops had posted hours as of December 10, 2026. Titcomb's Bookshop in East Sandwich, 9 AM to 3 PM [4]. Eight Cousins Books in Falmouth, 10 AM to 4 PM [10]. The 1856 Country Store in Centerville, 9 AM to 2 PM [16]. Belonging Books in Hyannis, 11 AM to 3 PM [19]. Stage Stop Candy in Dennis Port, which is open daily from 11 AM to 6 PM through December 24 [26]."
   - q: "Which shops stay open latest in the week before Christmas?"
-    a: "Eight Cousins in Falmouth is open until 7 PM from December 18 to 23 [10]. The Provincetown Fudge Factory lists 8 PM closing on Fridays and Saturdays [68]. Stage Stop Candy closes at 6 PM daily through December 24 [26], and Titcomb's at 6 PM Monday to Saturday [4]."
+    a: "Before Christmas 2026, Eight Cousins in Falmouth listed 7 PM closing from December 18 to 23 [10]. The Provincetown Fudge Factory listed 8 PM closing on Fridays and Saturdays [68]. Stage Stop Candy listed 6 PM closing daily through December 24 [26], and Titcomb's listed 6 PM Monday to Saturday [4]."
   - q: "Which shops say they are closed on Christmas Day?"
     a: "Titcomb's Bookshop [4], Eight Cousins [10], the 1856 Country Store [16], FabVilla [14] and the Brewster Book Store [28] list Christmas Day as closed. Belonging Books plans to close from December 25 to January 13 [19]."
   - q: "Is there a shop on this list in Eastham?"
@@ -397,6 +397,8 @@ sources:
     url: "https://www.facebook.com/FudgeFactoryMA"
     accessed: 2026-12-10
 ---
+**Christmas Eve 2026 has passed.** The pre-Christmas hours below are kept for reference. For a shop's current hours, check its own website or call. <!-- nocite -->
+
 Christmas has a way of arriving on schedule while the rest of us do not. This list is for the moment you realize it is December 22 and the good tape is gone. We checked each shop below on December 10 or 11, 2026, on its own website and its own Facebook or Instagram, and kept only shops that had posted in December or posted hours for the season. Five have gone further and posted their Christmas Eve hours. <!-- nocite -->
 
 Hours change with the weather and the staffing, so treat every time below as the shop's own word on the day we checked, and call if you are cutting it fine. Our [November gift shop list](/guides/cape-cod-holiday-gift-shops-2026/) has more shops and more detail; this page is the short list for the last two weeks. <!-- nocite -->
@@ -493,7 +495,7 @@ The 1856 Country Store pinned its holiday hours to the top of its Instagram: ope
 
 ### Belonging Books
 
-Belonging Books added Tuesdays for the season, so it is open Tuesday to Saturday, 11 AM to 5 PM, and Sunday, noon to 4 PM [19,20]. It will also open on Monday, December 21, from 11 to 5, and on December 24 from 11 to 3 “for any last-minute gifts!” [19]. The shop plans to close from December 25 to January 13 and says that may change [19]. On other Mondays, the Cordial Eye can ring you up [19]. Its newest Instagram post was dated December 10 [21].
+Belonging Books added Tuesdays for the season, so it is open Tuesday to Saturday, 11 AM to 5 PM, and Sunday, noon to 4 PM [19,20]. It also planned to open on Monday, December 21, from 11 to 5, and on December 24 from 11 to 3 “for any last-minute gifts!” [19]. The shop plans to close from December 25 to January 13 and says that may change [19]. On other Mondays, the Cordial Eye can ring you up [19]. Its newest Instagram post was dated December 10 [21].
 
 ### SoHo Arts Company
 
@@ -529,7 +531,7 @@ HandCraft House says it is open daily from 10 AM to 4 PM [32]. It posted on Inst
 
 ### Cape Cod Beach Chair Company
 
-The showroom is open “Monday, Wednesday, Friday and Saturday 9-4 through the holiday season!”, according to a November 24 post [34]. Not everyone wants a beach chair in December, and the post anticipates you: “The rambling barn has a ton of other gifts too” [34]. The home page also says there is still time to have a chair delivered by Christmas [35]. It posted on Instagram every day from December 7 to December 10 [36].
+The showroom is open “Monday, Wednesday, Friday and Saturday 9-4 through the holiday season!”, according to a November 24 post [34]. Not everyone wants a beach chair in December, and the post anticipates you: “The rambling barn has a ton of other gifts too” [34]. When we checked on December 10, the home page said there was still time to have a chair delivered by Christmas [35]. It posted on Instagram every day from December 7 to December 10 [36].
 
 ### Below the Brine Bookshop
 
@@ -543,7 +545,7 @@ Yankee Ingenuity lists Monday to Saturday, 9 AM to 5:30 PM, and Sunday, 10 AM to
 
 ### Chatham Candle Company
 
-Chatham Candle is closed on Monday and Tuesday and open Wednesday to Friday from 11 AM to 4 PM and on weekends from 10 AM to 4 PM [41]. Plan around those closed days, because December 21 and 22 fall on a Monday and Tuesday this year. It posted on Instagram six times between December 1 and December 9 [42].
+Chatham Candle is closed on Monday and Tuesday and open Wednesday to Friday from 11 AM to 4 PM and on weekends from 10 AM to 4 PM [41]. It posted on Instagram six times between December 1 and December 9 [42].
 
 ### Chatham Candy Manor
 
@@ -577,13 +579,13 @@ Sirens & Sailors calls itself a new and vintage lifestyle boutique, with beauty,
 
 ### DRIFT Wellfleet
 
-DRIFT posts its hours week by week in its Instagram profile. For the second week of December they were Sunday and Thursday, 11 to 3, Friday, 11 to 4, and Saturday, 10 to 4, and the profile adds “Call to meet at DRIFT another day/time!” with a phone number [57]. Check the profile again for Christmas week. It posted on December 4 and December 8 [57].
+DRIFT posts its hours week by week in its Instagram profile. For the second week of December they were Sunday and Thursday, 11 to 3, Friday, 11 to 4, and Saturday, 10 to 4, and the profile adds “Call to meet at DRIFT another day/time!” with a phone number [57]. It posted on December 4 and December 8 [57].
 
 ## Truro
 
 ### Truro Vineyards
 
-Truro Vineyards lists fall hours of Monday to Saturday, 11 to 5, and Sunday, noon to 5, running “through just before Christmas” [58]. On December 1 it posted, “Happy December! We are still open daily,” and every purchase comes with a scratch ticket for a prize [59]. The page does not name the last day, so call [58] if you are shopping the final weekend. It posted on Instagram December 3, 4 and 5 [60].
+Truro Vineyards lists fall hours of Monday to Saturday, 11 to 5, and Sunday, noon to 5, running “through just before Christmas” [58]. On December 1 it posted, “Happy December! We are still open daily,” and every purchase comes with a scratch ticket for a prize [59]. The page does not name the last day, so call to see whether it is still open [58]. It posted on Instagram December 3, 4 and 5 [60].
 
 ## Provincetown
 
@@ -597,16 +599,16 @@ East End Books lists store hours of 10 AM to 6 PM, Sunday through Saturday [63].
 
 ### Provincetown Bookshop
 
-The Provincetown Bookshop is open Thursday to Monday, 11 AM to 6 PM [66,67]. Christmas Eve falls on a Thursday this year. For gifts shipped in time for Christmas Eve, its site gives order-by dates of Friday, December 11 for books it must order in and Friday, December 18 for books in stock [66]. It posted on Instagram December 5, 6, 7 and 9 [67].
+The Provincetown Bookshop is open Thursday to Monday, 11 AM to 6 PM [66,67]. For gifts shipped in time for Christmas Eve, its site gives order-by dates of Friday, December 11 for books it must order in and Friday, December 18 for books in stock [66]. It posted on Instagram December 5, 6, 7 and 9 [67].
 
 ### Provincetown Fudge Factory
 
-The Fudge Factory's newest Facebook post gives holiday store hours of 11 AM to 6 PM Sunday to Thursday and 11 AM to 8 PM on Friday and Saturday [68]. Its online sale ends Thursday, December 24, 2026, at 11 PM EST [68], for the relative you will not see until spring.
+The Fudge Factory's newest Facebook post gives holiday store hours of 11 AM to 6 PM Sunday to Thursday and 11 AM to 8 PM on Friday and Saturday [68]. Its online sale was set to end Thursday, December 24, 2026, at 11 PM EST [68].
 
 ## Before you go
 
 Call first if a trip is long or the weather is bad. Small shops close early for snow, staff and sometimes for no reason anyone will tell you, and none of that reaches a website in time. <!-- nocite -->
 
-Two shops on this list ship in time for Christmas if you order by their dates: the Provincetown Bookshop gives December 11 for books it must order and December 18 for books in stock [66], and the Cape Cod Beach Chair Company says there is still time to have a chair delivered by Christmas [35]. Titcomb's suggests ordering soon [6].
+The order-by dates for Christmas delivery have passed: the Provincetown Bookshop gave December 11 for books it must order and December 18 for books in stock [66].
 
 If a shop's hours have changed since December 10, 2026, please [tell us](/contact.html) and we'll fix the page. <!-- nocite -->

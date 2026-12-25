@@ -359,7 +359,8 @@
       "keywords": ["things to do in wellfleet", "wellfleet ma", "wellfleet beaches", "wellfleet oysters"],
       "window": {"from": "12-01", "to": "09-30"},
       "priority": 58,
-      "status": "queued",
+      "status": "published",
+      "published": "2026-12-25",
       "brief": "A practical town guide: beaches and their parking/sticker rules, trails and parks, museums and historic sites, harbors, seasonal events and how to get around. Use only the town's official site, the Cape Cod National Seashore (NPS), Mass. DCR/state pages and the organizers' or businesses' own sites; no rankings or 'best' claims. Seasonal hours and prices only with the season they apply to.",
       "min_notes": 12
     },
