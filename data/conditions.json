@@ -4,10 +4,10 @@
     "weather": {
       "temp_high": 54,
       "temp_low": 29,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
-      "wind_mph": 12,
-      "wind_dir": "SW"
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "wind_mph": 15,
+      "wind_dir": "W"
     },
     "sun": {
       "sunrise": "7:05 AM",
@@ -47,8 +47,8 @@
       "date": "2026-12-25",
       "day": "Fri",
       "temp_high": 54,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
       "temp_low": 29,
       "sunrise": "7:05 AM",
       "sunset": "4:14 PM",
@@ -58,10 +58,10 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "temp_high": 47,
+      "temp_high": 45,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 40,
+      "temp_low": 39,
       "sunrise": "7:06 AM",
       "sunset": "4:15 PM",
       "low_tide": "7:32 AM",
@@ -70,10 +70,10 @@
     {
       "date": "2026-12-27",
       "day": "Sun",
-      "temp_high": 52,
+      "temp_high": 50,
       "condition": "Cloudy",
       "icon": "\u2601\ufe0f",
-      "temp_low": 44,
+      "temp_low": 45,
       "sunrise": "7:06 AM",
       "sunset": "4:16 PM",
       "low_tide": "8:29 AM",
@@ -82,10 +82,10 @@
     {
       "date": "2026-12-28",
       "day": "Mon",
-      "temp_high": 51,
+      "temp_high": 53,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 34,
+      "temp_low": 37,
       "sunrise": "7:06 AM",
       "sunset": "4:16 PM",
       "low_tide": "9:27 AM",
@@ -94,7 +94,7 @@
     {
       "date": "2026-12-29",
       "day": "Tue",
-      "temp_high": 43,
+      "temp_high": 44,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
       "temp_low": 31,
@@ -106,10 +106,10 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
-      "temp_high": 40,
-      "condition": "Rain",
-      "icon": "\ud83c\udf27\ufe0f",
-      "temp_low": 28,
+      "temp_high": 39,
+      "condition": "Snow",
+      "icon": "\u2744\ufe0f",
+      "temp_low": 29,
       "sunrise": "7:07 AM",
       "sunset": "4:18 PM",
       "low_tide": "11:28 AM",
@@ -121,7 +121,7 @@
       "temp_high": 39,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 29,
+      "temp_low": 30,
       "sunrise": "7:07 AM",
       "sunset": "4:19 PM",
       "low_tide": "12:32 PM",
@@ -129,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-25T14:52:37Z"
+  "updated_at": "2026-12-25T19:44:27Z"
 }
