@@ -5,7 +5,7 @@ slug: cape-cod-holiday-events-2026
 kicker: "Holidays 2026"
 description: "2026 dates for Cape Cod Christmas strolls, parades and tree lightings by town: Chatham, Falmouth, Hyannis, Sandwich, Holly Folly and more, with organizer links."
 date: 2026-10-26
-updated: 2026-12-08
+updated: 2026-12-25
 author: versel-johnson
 cluster: holidays
 layout: classic
@@ -26,29 +26,29 @@ faq:
   - q: "When is the Falmouth Christmas parade in 2026?"
     a: "It has already passed: it was scheduled for Sunday, December 6, 2026, at noon, rain or shine, according to the Falmouth Chamber of Commerce's 2026 parade packet, which has the 63rd annual parade staging on Dillingham Avenue [34]. The chamber's 2026 schedule had it heading along Main Street to the Village Green [3]."
   - q: "When is the Chatham Christmas stroll in 2026?"
-    a: "Chatham's Christmas by the Sea weekend is Friday through Sunday, December 11–13, 2026, according to the Chatham Chamber of Commerce. The Christmas Stroll with the Merchants on Main runs Friday, December 11, from 4 to 9 PM, with a Light Parade with Santa at about 5:30 PM and the tree lighting at Sears Park at about 5:45 PM [15]."
+    a: "It has already passed. Chatham's Christmas by the Sea weekend was scheduled for Friday through Sunday, December 11–13, 2026, according to the Chatham Chamber of Commerce. The Christmas Stroll with the Merchants on Main was listed for Friday, December 11, from 4 to 9 PM, with a Light Parade with Santa at about 5:30 PM and the tree lighting at Sears Park at about 5:45 PM [15]."
   - q: "When is the Hyannis Christmas stroll in 2026?"
     a: "It has already passed. The organizers' Hyannis Holiday website listed the Main Street Stroll on Saturday, December 5, 2026, from 11 AM to 3 PM on the Hyannis Village Green, and the Harbor Boat Parade from 4 to 6 PM at Hyannis Harbor, with the parade starting at 4:45 PM [11]. The holiday weekend started with a Sip & Shop on Friday, December 4, from 5 to 8 PM [11][13]."
   - q: "When is the Mashpee Christmas parade in 2026?"
-    a: "Saturday, December 12, 2026. Mashpee Commons lists the Mashpee Holiday Stroll followed by the Mashpee Chamber Parade that day from 1 to 7:30 PM at Central Square, 22 Steeple Street [23]."
+    a: "It has already passed: it was scheduled for Saturday, December 12, 2026. Mashpee Commons listed the Mashpee Holiday Stroll followed by the Mashpee Chamber Parade that day from 1 to 7:30 PM at Central Square, 22 Steeple Street [23]."
   - q: "When is the Sandwich Christmas stroll in 2026?"
-    a: "Sunday, December 13, 2026, from 11 AM to 4 PM. The Sandwich Chamber of Commerce is expanding its annual Village Stroll into a town-wide event this year [24]."
+    a: "It has already passed: it was scheduled for Sunday, December 13, 2026, from 11 AM to 4 PM. The Sandwich Chamber of Commerce planned to expand its annual Village Stroll into a town-wide event this year [24]."
   - q: "When is the Harwich Port Christmas stroll in 2026?"
     a: "It has already passed: it was Friday, December 4, 2026. The Harwich Chamber of Commerce's schedule started the Harwich Port Stroll at 5:30 PM, the same time as the tree lighting and caroling in Doane Park, and Santa was scheduled to arrive by fire truck at 6:15 PM [16]."
   - q: "When is Holly Folly 2026 in Provincetown?"
-    a: "Holly Folly runs all four weekends in December 2026: December 4–6 (now past), 11–13, 18–20 and 25–27, according to the Provincetown Business Guild [19]."
+    a: "Holly Folly runs all four weekends in December 2026: December 4–6, 11–13 and 18–20, all now past, and December 25–27, according to the Provincetown Business Guild [19]."
   - q: "When is the Pilgrim Monument lighting in 2026?"
     a: "It has already passed: the Pilgrim Monument and Provincetown Museum listed its 2026 Annual Lighting On The Hill for Wednesday, November 25, Thanksgiving Eve, from 4 to 5:30 PM, with the monument lit at 5 PM [20]."
   - q: "When does Gardens Aglow 2026 start?"
-    a: "Gardens Aglow 2026 at Heritage Museums & Gardens in Sandwich runs on select nights from November 27 through December 27, from 4:30 to 8:30 PM with last entry at 8 PM [1]."
+    a: "Gardens Aglow 2026 at Heritage Museums & Gardens in Sandwich runs on select nights from November 27 through December 27, with December 26 and 27 still ahead, from 4:30 to 8:30 PM with last entry at 8 PM [1]."
   - q: "Is the Polar Express train running on Cape Cod in 2026?"
-    a: "Yes. When we checked on November 8, 2026, Cape Cod Central Railroad's Polar Express page said \"Tickets for 2026 now available!\" The train departs from 70 Main Street in Buzzards Bay, and the ticket page lists an opening-weekend fare valid 11/20–11/22 [9]."
+    a: "It was scheduled to, but we couldn't confirm any dates after Christmas. When we checked on November 8, 2026, Cape Cod Central Railroad's Polar Express page said \"Tickets for 2026 now available!\", and the ticket page listed departures from 70 Main Street in Buzzards Bay and an opening-weekend fare valid 11/20–11/22 [9]."
 sources:
   - id: 1
     title: "Gardens Aglow 2026"
     publisher: "Heritage Museums & Gardens"
     url: "https://heritagemuseumsandgardens.org/gardens-aglow/"
-    accessed: 2026-11-08
+    accessed: 2026-12-25
   - id: 2
     title: "The Cape Cod Christmas Market (event listing)"
     publisher: "Lemonadio.com, Mashpee Commons, Mashpee Chamber of Commerce & Naukabout on Facebook"
@@ -138,7 +138,7 @@ sources:
     title: "Holly Folly"
     publisher: "Provincetown Business Guild"
     url: "https://ptown.org/calendars/holly-folly/"
-    accessed: 2026-11-08
+    accessed: 2026-12-25
   - id: 20
     title: "Annual Lighting On The Hill"
     publisher: "Pilgrim Monument and Provincetown Museum"
@@ -203,7 +203,7 @@ sources:
     title: "Sandwich Glass Museum (Glassblower's Christmas 2026)"
     publisher: "Sandwich Glass Museum"
     url: "https://sandwichglassmuseum.org/"
-    accessed: 2026-11-08
+    accessed: 2026-12-25
   - id: 33
     title: "Santa Stampede 2026"
     publisher: "Orleans Chamber of Commerce"
@@ -231,44 +231,41 @@ sources:
     accessed: 2026-11-17
 ---
 
-Village strolls, lighted parades, Santa arriving by boat or fire truck, holiday markets and a garden full of lights: here are the 2026 dates Cape Cod organizers have announced so far, town by town and weekend by weekend, each linked to its source. A few are still missing times; they're at the end, and we'll update this guide as organizers post them. <!-- nocite -->
+Village strolls, lighted parades, Santa arriving by boat or fire truck, holiday markets and a garden full of lights: here are the 2026 dates Cape Cod organizers announced, town by town and weekend by weekend, each linked to its source. Most have now passed. What's left is listed first, and the earlier schedules are kept below for reference. <!-- nocite -->
 
-## 2026 Christmas strolls and tree lightings still ahead
-
-The first weekend of December (December 4–6) has passed; its schedules are kept further down for reference. <!-- nocite -->
+## Still ahead: holiday events after Christmas Day
 
 | Date (2026) | Town | Event |
 |---|---|---|
-| Fri, Dec 11 | Osterville | Christmas Stroll & Open House, 4–8 PM [27] |
-| Fri–Sun, Dec 11–13 | Chatham | Christmas by the Sea [15] |
-| Fri–Sun, Dec 11–13 | Provincetown | Holly Folly, then Dec 18–20 and 25–27 [19] |
-| Sat, Dec 12 | Mashpee | Holiday Stroll and Chamber parade [23] |
-| Sat, Dec 12 | Mashpee | The Cape Cod Christmas Market [2] |
-| Sun, Dec 13 | Sandwich | Town-Wide Stroll [24] |
-| Sun, Dec 13 | Dennis | Dennis Village Stroll [10] |
+| Fri–Sun, Dec 25–27 | Provincetown | Holly Folly's last weekend [19] |
+| Sat–Sun, Dec 26–27 | Sandwich | Gardens Aglow's last nights, 4:30–8:30 PM [1] |
+| Sat–Wed, Dec 26–30 | Sandwich | Glassblower's Christmas at the Sandwich Glass Museum [32] |
 
-## Already under way: events that opened in November
+For December 31 and January 1, see [New Year's Eve on Cape Cod](/guides/cape-cod-new-years-eve-2026/). <!-- nocite -->
 
-**Glassblower's Christmas, Sandwich Glass Museum (November 13–December 30).** The museum's Glassblower's Christmas 2026 runs November 13 through December 30, with live glassblowing demonstrations hourly, on the hour [32].
+## Events that opened in November
 
-**Holidays at Highfield, Falmouth (November 19–December 20).** Highfield Hall & Gardens is open Thursday through Sunday from 10 AM to 4 PM for Holidays at Highfield 2026, and closed Thanksgiving Day [29]. This year's "'Twas the Night Before Christmas: Life Above & Below Stairs" takes visitors through the final hours before Christmas morning in the Gilded Age home [29]. Admission is $20 for members and $25 for non-members, free for children under 17 and military, and Friday Twilight Hours run from 4:30 to 6 PM for $35 per adult [29].
+**Glassblower's Christmas, Sandwich Glass Museum (November 13–December 30).** The museum's Glassblower's Christmas 2026 runs November 13 through December 30, with live glassblowing demonstrations hourly, on the hour [32]. The museum is closed Christmas Eve and Christmas Day, and open December 26 through 30 [32].
 
-**The Polar Express Train Ride, Buzzards Bay (from November 20).** Cape Cod Central Railroad's Polar Express page said "Tickets for 2026 now available!" when we checked on November 8, 2026. Trains depart from 70 Main Street in Buzzards Bay, and the ticket page lists an opening-weekend fare valid 11/20–11/22 [9].
+**The Polar Express Train Ride, Buzzards Bay (from November 20).** Cape Cod Central Railroad's Polar Express page said "Tickets for 2026 now available!" when we checked on November 8, 2026. The ticket page listed departures from 70 Main Street in Buzzards Bay and an opening-weekend fare valid 11/20–11/22 [9].
 
-**Gardens Aglow at Heritage Museums & Gardens, Sandwich (from November 27).** Gardens Aglow 2026 runs November 27–29, December 2–6, December 8–13, December 15–23 and December 26–27, from 4:30 to 8:30 PM nightly with last entry at 8 PM [1]. General admission for non-members is $30 for adults and $20 for youth ages 3–17; children 2 and under are free but need a reservation, and Heritage strongly advises buying online in advance because walk-up sales aren't guaranteed [1].
+We couldn't confirm any dates after Christmas, so check with the railroad before you go. <!-- nocite -->
 
-**Spectacle of Trees, JFK Hyannis Museum (through December 12).** The museum is open December 10, 11 and 12 from 10 AM to 6 PM, including Spectacle of Trees, which runs through December 12 [31]. The Hyannis Holiday website lists Spectacle of Trees from noon to 6 PM through December 12 [11], so check with the museum before you go.
-
-**Brewster for the Holidays (November 27–December 23).** The Brewster Chamber of Commerce's celebration runs from Thanksgiving weekend to just before Christmas, with its main events on the first weekend of December, now past [5].
+**Gardens Aglow at Heritage Museums & Gardens, Sandwich (from November 27).** Gardens Aglow 2026 runs November 27–29, December 2–6, December 8–13, December 15–23 and December 26–27, from 4:30 to 8:30 PM nightly with last entry at 8 PM [1]. General admission for non-members is $30 for adults and $20 for youth ages 3–17; children 2 and under are free but need a reservation, and Heritage strongly advises buying online in advance because walk-up sales aren't guaranteed [1]. Day-of tickets, if available, are $60 for adults and $40 for youth on Fridays through Sundays [1]; December 26 and 27 are a Saturday and Sunday.
 
 ### Already past
 
-These Thanksgiving-week events were listed for dates that have now passed: <!-- nocite -->
+These events were listed for dates that have now passed: <!-- nocite -->
 
+- **Holidays at Highfield, Falmouth:** Highfield Hall & Gardens listed it for November 19 through December 20 [29].
+- **Spectacle of Trees, Hyannis:** the JFK Hyannis Museum listed it through December 12 [31]; the Hyannis Holiday website listed the same closing date [11].
+- **Brewster for the Holidays:** the Brewster Chamber of Commerce listed it for November 27 through December 23 [5].
 - **Pilgrim Monument lighting, Provincetown:** the museum listed its Annual Lighting On The Hill for Wednesday, November 25, 4 to 5:30 PM, with the monument lit at 5 PM [20].
 - **Lobster Pot Tree lighting, Provincetown:** the Provincetown Chamber of Commerce listed it for Saturday, November 28, 5–6 PM, at the foot of MacMillan Pier [21].
 
-## Second weekend of December: December 11–13
+## Already past: second weekend of December (December 11–13)
+
+These events were scheduled for December 11–13, 2026. We've kept the organizers' schedules here for reference. <!-- nocite -->
 
 **Chatham's Christmas by the Sea (December 11–13).** The Chatham Chamber of Commerce's 2026 schedule [15]:
 
@@ -276,17 +273,17 @@ These Thanksgiving-week events were listed for dates that have now passed: <!-- 
 - **Friday, about 5:30 PM:** Light Parade with Santa, starting at the Community Center [15].
 - **Friday, about 5:45 PM:** Tree Lighting Ceremony at Sears Park, at Main Street and Seaview Street [15].
 - **Friday, 6–9 PM:** horse and carriage rides on Main Street, with the line starting at Town Hall [15].
-- **Saturday, Dec. 12, 8 and 10 AM:** Breakfast with Santa at The Wayside Inn, 512 Main Street [15]. Tickets are on sale on Eventbrite and are required for both adults and children; the listing says the breakfast is likely to sell out and that refunds are issued only for cancellations before December 9 [37].
+- **Saturday, Dec. 12, 8 and 10 AM:** Breakfast with Santa at The Wayside Inn, 512 Main Street [15]. Tickets were required for both adults and children [37].
 - **Saturday, 1–4 PM:** Santa's Workshop at the Chamber Information Booth, 533 Main Street [15].
 - **Saturday, 2–4:30 PM:** live entertainment on Main Street [15].
 - **Saturday, 4 PM:** "Christmas Around the World," performed by the Cape Cod String Quartet & Friends at St. Christopher's Church, 625 Main Street [15].
-- **Saturday and Sunday from 10 AM:** holiday shopping with the merchants on Main Street, and the Chatham Orpheum Theater, 637 Main Street, shows "Hexed" both days, with the time still to be announced [15].
+- **Saturday and Sunday from 10 AM:** holiday shopping with the merchants on Main Street, and the Chatham Orpheum Theater, 637 Main Street, shows "Hexed" both days [15].
 
 **Osterville Christmas Stroll & Open House (Friday, December 11, 4–8 PM).** The Osterville Business and Professional Association lists its 2026 Nightingale Christmas Stroll & Open House for Friday, December 11, from 4 to 8 PM, in Osterville Village at Main Street and Wianno Avenue [27]. Friday's schedule includes visits with Santa from 4 to 7 PM, a golf cart parade along Main Street at 5:30 PM and an ecumenical service in front of Osterville Baptist Church at 6 PM [27]. Holiday weekend events continue December 12–13, including a dog parade on the Calvin C. Gould Library Green on Saturday from 11 to 11:30 AM [27]. The association describes a festive Friday night when the village glows with twinkling lights, carolers and open-late shops [28].
 
 **Mashpee Holiday Stroll and Season of Illumination Parade (Saturday, December 12).** Mashpee Commons lists the Mashpee Holiday Stroll followed by the Mashpee Chamber Parade on Saturday, December 12, from 1 to 7:30 PM at Central Square, 22 Steeple Street [23]. The Mashpee Chamber of Commerce and Mashpee Commons also list their 2026 Season of Illumination Parade for that day on Facebook [8].
 
-**The Cape Cod Christmas Market, Mashpee (Saturday, December 12).** Lemonadio.com and its partners now list The Cape Cod Christmas Market in Mashpee on Saturday, December 12, 2026, on their Facebook event page [2]. Check that page for hours and location. <!-- nocite -->
+**The Cape Cod Christmas Market, Mashpee (Saturday, December 12).** Lemonadio.com and its partners now list The Cape Cod Christmas Market in Mashpee on Saturday, December 12, 2026, on their Facebook event page [2].
 
 **Sandwich Town-Wide Stroll (Sunday, December 13, 11 AM–4 PM).** This year the Sandwich Chamber of Commerce is expanding its annual Village Stroll into a town-wide event, inviting businesses in the Village, East Sandwich and South Sandwich to host holiday cheer, live entertainment, giveaways and special shopping [24].
 
@@ -294,15 +291,14 @@ These Thanksgiving-week events were listed for dates that have now passed: <!-- 
 
 **Holly Folly's second weekend, Provincetown (December 11–13).** The weekend includes Bingo Crosby on Sunday, December 13, at 1 PM [19].
 
-## Later in December
+## Already past: December 18–20
 
-- **Harwich's Trolley to Christmas Town:** Saturday and Sunday, December 19–20, with tickets sold through the Harwich Chamber of Commerce [17].
-- **Holly Folly's last two weekends:** December 18–20 and 25–27 in Provincetown [19].
-- **Last chances:** Holidays at Highfield runs through December 20 [29], Brewster for the Holidays through December 23 [5], Gardens Aglow through December 27 [1] and Glassblower's Christmas through December 30 [32].
+- **Harwich's Trolley to Christmas Town:** scheduled for Saturday and Sunday, December 19–20 [17].
+- **Holly Folly's third weekend, Provincetown:** scheduled for December 18–20 [19].
 
 ## Already past: first weekend of December (December 4–6)
 
-These events were held December 4–6, 2026. We've kept the organizers' schedules here for reference. <!-- nocite -->
+These events were scheduled for December 4–6, 2026. We've kept the organizers' schedules here for reference. <!-- nocite -->
 
 **Falmouth Holidays by the Sea (December 4–6).** The Falmouth Chamber of Commerce has posted its 2026 schedule, which it says is subject to change without notice, and asks people to call 508-548-8500 to confirm. Its events are held rain or shine [3]:
 
@@ -354,23 +350,14 @@ The Hyannis Main Street Business Improvement District also lists Hyannis Holiday
 
 **Yarmouth Port Christmas Stroll (Sunday, December 6, 1–4 PM).** The Yarmouth Chamber of Commerce and the Historical Society of Old Yarmouth host this free stroll along Route 6A, and the annual tree lighting is at 4:15 PM [7]. The chamber describes complimentary trolley rides, live holiday music, crafts, photos with Santa and a winter petting zoo [7].
 
-## Still waiting on details
-
-As of December 8, 2026, these 2026 events were still missing times when we last checked each organizer's page: <!-- nocite -->
-
-- **Chatham:** the time for the Orpheum's "Hexed" screenings is still to be announced [15].
-- **Dennis Village Stroll:** the Cape Cod Chamber of Commerce lists the date but no time [10].
-
 ## More holiday events, updated daily
 
 This list fills in automatically as Cape Cod venues, chambers and organizers post holiday events. Each one links to its original listing. <!-- nocite -->
 
-{{events match="christmas|holiday|stroll|santa|tree lighting|illumination|aglow|merry|holly|parade|xmas|carol|nutcracker|hanukkah|menorah|new year" from="2026-11-20" to="2027-01-01" limit="40" group="day"}}
+{{events match="christmas|holiday|stroll|santa|tree lighting|illumination|aglow|merry|holly|parade|xmas|carol|nutcracker|hanukkah|menorah|new year" from="2026-12-25" to="2027-01-01" limit="40" group="day"}}
 
 ## Planning tips
 
-- **Confirm before you drive.** Falmouth's chamber says its schedule is subject to change without notice and asks people to call 508-548-8500 to confirm [3].
-- **Check back for details.** Chatham hasn't set a time for the Orpheum movie [15], and the Cape Cod Chamber of Commerce lists no time yet for the Dennis Village Stroll [10].
 - **Check the bridges.** See [live Sagamore and Bourne bridge delays](/cape-cod-bridge-traffic.html) before you leave. <!-- nocite -->
 - **Shopping while you stroll.** See our [town-by-town list of Cape Cod holiday gift shops](/guides/cape-cod-holiday-gift-shops-2026/), with the hours each shop publishes. <!-- nocite -->
 - **Keep the list in your pocket.** Live events, tides and bridge traffic are in the free [Totally Cape Cod app](/app/). <!-- nocite -->
