@@ -6,7 +6,7 @@
       "temp_low": 29,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "wind_mph": 9,
+      "wind_mph": 12,
       "wind_dir": "SW"
     },
     "sun": {
@@ -129,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-25T11:52:33Z"
+  "updated_at": "2026-12-25T12:05:01Z"
 }
