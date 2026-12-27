@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-27T06:27:29Z",
+  "updated_at": "2026-12-27T13:54:39Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -12,7 +12,7 @@
       "location": "Bay View Dr, Eastham, MA, US",
       "reported_by": "iNaturalist \u00b7 inobili1",
       "reported_at": "2026-12-26T20:50:06Z",
-      "time_ago": "9 h ago",
+      "time_ago": "17 h ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778244348/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/422011089"
