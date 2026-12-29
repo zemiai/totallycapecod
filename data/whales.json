@@ -1,8 +1,22 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-29T07:38:13Z",
+  "updated_at": "2026-12-29T20:25:00Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
+    {
+      "id": "inat-422454377",
+      "species": "dolphin",
+      "count": 1,
+      "lat": 41.9377,
+      "lng": -70.0271,
+      "location": "E Commercial St, Wellfleet, MA, US",
+      "reported_by": "iNaturalist \u00b7 pjmiller",
+      "reported_at": "2026-12-29T15:06:17Z",
+      "time_ago": "5 h ago",
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779152431/medium.jpg",
+      "notes": "Atlantic White-sided Dolphin",
+      "source_url": "https://www.inaturalist.org/observations/422454377"
+    },
     {
       "id": "inat-422126835",
       "species": "seal",
@@ -12,7 +26,7 @@
       "location": "Duxbury, MA, USA",
       "reported_by": "iNaturalist \u00b7 robbieedun",
       "reported_at": "2026-12-27T16:09:00Z",
-      "time_ago": "1 day ago",
+      "time_ago": "2 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778474531/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422126835"
@@ -26,7 +40,7 @@
       "location": "Duxbury, MA, USA",
       "reported_by": "iNaturalist \u00b7 robbieedun",
       "reported_at": "2026-12-27T15:57:00Z",
-      "time_ago": "1 day ago",
+      "time_ago": "2 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778471584/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422126829"
@@ -40,7 +54,7 @@
       "location": "Duxbury, MA, USA",
       "reported_by": "iNaturalist \u00b7 robbieedun",
       "reported_at": "2026-12-27T14:36:00Z",
-      "time_ago": "1 day ago",
+      "time_ago": "2 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778457426/medium.jpg",
       "notes": "Grey Seal",
       "source_url": "https://www.inaturalist.org/observations/422126676"
@@ -54,7 +68,7 @@
       "location": "Duxbury, MA, USA",
       "reported_by": "iNaturalist \u00b7 robbieedun",
       "reported_at": "2026-12-27T14:33:00Z",
-      "time_ago": "1 day ago",
+      "time_ago": "2 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778457120/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422126660"
@@ -68,7 +82,7 @@
       "location": "MA, US",
       "reported_by": "iNaturalist \u00b7 swampbirder",
       "reported_at": "2026-12-27T14:14:27Z",
-      "time_ago": "1 day ago",
+      "time_ago": "2 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778620448/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422196035"
@@ -96,7 +110,7 @@
       "location": "Provincetown",
       "reported_by": "iNaturalist \u00b7 e0r1",
       "reported_at": "2026-12-15T16:30:35Z",
-      "time_ago": "13 days ago",
+      "time_ago": "14 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774828423/medium.jpg",
       "notes": "Humpback Whale",
       "source_url": "https://www.inaturalist.org/observations/420338898"
