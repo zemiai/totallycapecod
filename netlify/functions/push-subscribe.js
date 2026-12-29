@@ -14,6 +14,7 @@
  */
 
 const { createHash } = require('crypto');
+const { openStore } = require('./lib/blobs');
 
 /** Return a short, URL-safe hex hash of the endpoint string. */
 function endpointKey(endpoint) {
@@ -70,8 +71,8 @@ exports.handler = async (event) => {
 
   // ── Persist to Netlify Blobs ──
   try {
-    const { getStore } = require('@netlify/blobs');
-    const store = getStore('push-subs');
+    const store = openStore(event, 'push-subs');
+    if (!store) throw new Error('storage unavailable');
     const key   = endpointKey(endpoint);
 
     await store.setJSON(key, {
@@ -80,7 +81,8 @@ exports.handler = async (event) => {
       deviceId: deviceId ? String(deviceId).slice(0, 128) : null,
       createdAt: new Date().toISOString(),
     });
-  } catch {
+  } catch (err) {
+    console.error('push-subscribe: could not save subscription:', err && err.message);
     // Blobs unavailable (local dev or misconfigured) — acknowledge gracefully
     // so the client doesn't surface an error to the user.
   }

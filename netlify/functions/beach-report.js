@@ -18,6 +18,7 @@
  *     device can never outvote several honest ones
  */
 const crypto = require('crypto');
+const { openStore } = require('./lib/blobs');
 const STATUSES = ['open', 'mid', 'full'];
 const WINDOW_MS = 3 * 60 * 60 * 1000;   // reports older than 3h are ignored / pruned
 const MAX_PER_SLUG = 40;
@@ -48,10 +49,6 @@ const headers = {
   'Content-Type': 'application/json',
 };
 
-function getStoreSafe() {
-  try { return require('@netlify/blobs').getStore('beach-reports'); }
-  catch { return null; }
-}
 function clientIp(event) {
   return event.headers['x-nf-client-connection-ip']
     || (event.headers['x-forwarded-for'] || '').split(',')[0].trim()
@@ -77,7 +74,7 @@ exports._consensus = consensus;   // exposed for tests only
 
 exports.handler = async (event) => {
   if (event.httpMethod === 'OPTIONS') return { statusCode: 200, headers, body: '' };
-  const store = getStoreSafe();
+  const store = openStore(event, 'beach-reports');
 
   // ---- GET: live consensus for all recently-reported beaches ----
   if (event.httpMethod === 'GET') {
