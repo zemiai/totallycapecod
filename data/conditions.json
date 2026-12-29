@@ -1,9 +1,9 @@
 {
   "today": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "weather": {
       "temp_high": 49,
-      "temp_low": 34,
+      "temp_low": 43,
       "condition": "Fog",
       "icon": "\ud83c\udf2b\ufe0f",
       "wind_mph": 15,
@@ -11,34 +11,34 @@
     },
     "sun": {
       "sunrise": "7:06 AM",
-      "sunset": "4:16 PM",
+      "sunset": "4:17 PM",
       "civil_twilight_end": "4:48 PM",
       "source": "sunrise-sunset.org"
     },
     "tides": [
       {
-        "time": "2:57 AM",
+        "time": "3:55 AM",
         "type": "high",
         "height_ft": 5.2
       },
       {
-        "time": "9:27 AM",
+        "time": "10:26 AM",
         "type": "low",
-        "height_ft": -0.1
+        "height_ft": -0.0
       },
       {
-        "time": "3:13 PM",
+        "time": "4:13 PM",
         "type": "high",
-        "height_ft": 5.8
+        "height_ft": 5.4
       },
       {
-        "time": "10:10 PM",
+        "time": "11:01 PM",
         "type": "low",
-        "height_ft": -0.5
+        "height_ft": -0.4
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
-    "water_temp_f": 49,
+    "water_temp_f": 48,
     "water_temp_source": "Cape Cod Bay buoy (NDBC 44090)",
     "weather_source": "National Weather Service (api.weather.gov)"
   },
@@ -46,10 +46,10 @@
     {
       "date": "2026-12-29",
       "day": "Tue",
+      "temp_low": 34,
       "temp_high": 49,
       "condition": "Fog",
       "icon": "\ud83c\udf2b\ufe0f",
-      "temp_low": 34,
       "sunrise": "7:06 AM",
       "sunset": "4:17 PM",
       "low_tide": "10:26 AM",
@@ -114,8 +114,19 @@
       "sunset": "4:21 PM",
       "low_tide": "2:28 AM",
       "high_tide": "8:34 AM"
+    },
+    {
+      "date": "2027-01-04",
+      "day": "Mon",
+      "temp_high": 42,
+      "condition": "Sunny",
+      "icon": "\u2600\ufe0f",
+      "sunrise": "7:07 AM",
+      "sunset": "4:22 PM",
+      "low_tide": "3:19 AM",
+      "high_tide": "9:25 AM"
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-28T23:46:59Z"
+  "updated_at": "2026-12-29T05:52:32Z"
 }
