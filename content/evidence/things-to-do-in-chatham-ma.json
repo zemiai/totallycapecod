@@ -1,6 +1,6 @@
 {
  "slug": "things-to-do-in-chatham-ma",
- "article_updated": "2026-12-18",
+ "article_updated": "2026-12-29",
  "saved": "2026-12-18",
  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
  "sources": [
@@ -579,6 +579,76 @@
     {
      "quote": "This is the third season of the CCBL's 40-game schedule, split by 20 home and away games.",
      "supports": "Schedule size"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "url": "https://www.firstnightchatham.com/allactivities.html",
+   "publisher": "First Night Chatham",
+   "title": "All Entertainment & Activities, First Night Chatham 2026-27",
+   "checked": "2026-12-29",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "All Entertainment & Activities — First Night Chatham 2026-27 (12/31/2026) Preliminary Schedule subject to change",
+     "supports": "Year and status of the schedule"
+    },
+    {
+     "quote": "New location this year: Oyster Pond.",
+     "supports": "Fireworks location"
+    },
+    {
+     "quote": "6:30 PM (Button-free)",
+     "supports": "Fireworks time; no button"
+    },
+    {
+     "quote": "There will be no parking at Oyster Pond parking lot all day.",
+     "supports": "Parking"
+    },
+    {
+     "quote": "At 6 PM, Stage Harbor Road will be closed from Main Street to Cross Street. Pond Street will also be closed.",
+     "supports": "Road closures"
+    },
+    {
+     "quote": "Start at the corner of Cross and Main at 6 pm, walk to rotary, then continue on to Oyster Pond to see the fireworks!",
+     "supports": "Noise Parade route"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "url": "https://www.firstnightchatham.com/buybuttons.html",
+   "publisher": "First Night Chatham",
+   "title": "Buy First Night Chatham Buttons",
+   "checked": "2026-12-29",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Adult buttons (age 17 and up) are $35.00",
+     "supports": "Adult price"
+    },
+    {
+     "quote": "Children's buttons (ages 3-16) are $5.00",
+     "supports": "Child price"
+    },
+    {
+     "quote": "Children 2 and under: Free",
+     "supports": "Under 3 free"
+    },
+    {
+     "quote": "Merchant and Online Sales have ended.",
+     "supports": "Sales status"
+    },
+    {
+     "quote": "First Night Chatham Headquarters, 584 Main Street",
+     "supports": "Headquarters address; page says buttons at headquarters only"
+    },
+    {
+     "quote": "Admission is not guaranteed, due to capacity limits.",
+     "supports": "Capacity"
     }
    ]
   }
