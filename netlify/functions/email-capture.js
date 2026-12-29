@@ -6,6 +6,8 @@
  * Body: { email, source, url, timestamp }
  */
 
+const { openStore } = require('./lib/blobs');
+
 exports.handler = async (event, context) => {
   const headers = {
     'Access-Control-Allow-Origin': '*',
@@ -40,10 +42,11 @@ exports.handler = async (event, context) => {
 
   // Store in Netlify blobs (available on Netlify). New emails only — if this
   // address already signed up, skip the founder ping so repeats don't spam.
-  let isNewLead = false;
+  // If storage fails, still ping: that email is then the only record of the signup.
+  let isNewLead = true;
   try {
-    const { getStore } = require('@netlify/blobs');
-    const store = getStore('leads');
+    const store = openStore(event, 'leads');
+    if (!store) throw new Error('storage unavailable');
     const already = await store.get(`email:${cleanEmail}`).catch(() => null);
     isNewLead = !already;
     const id = `lead_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
@@ -55,8 +58,9 @@ exports.handler = async (event, context) => {
     });
     // Dedupe marker so the same address doesn't re-notify on every submit.
     await store.set(`email:${cleanEmail}`, timestamp || new Date().toISOString());
-  } catch {
-    // Blobs not available locally or not configured — that's fine
+  } catch (err) {
+    isNewLead = true;
+    console.error('email-capture: could not save signup:', err && err.message);
   }
 
   // Ping the founder about a genuinely new signup (Resend, else Zapier).

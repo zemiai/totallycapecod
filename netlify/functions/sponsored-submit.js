@@ -6,6 +6,8 @@
  * Body: { name, category, description, website, email, phone, town, tier, photos[] }
  */
 
+const { openStore } = require('./lib/blobs');
+
 exports.handler = async (event, context) => {
   const headers = {
     'Access-Control-Allow-Origin': '*',
@@ -51,11 +53,11 @@ exports.handler = async (event, context) => {
 
   // Store in Netlify blobs
   try {
-    const { getStore } = require('@netlify/blobs');
-    const store = getStore('submissions');
+    const store = openStore(event, 'submissions');
+    if (!store) throw new Error('storage unavailable');
     await store.setJSON(submission.id, submission);
-  } catch {
-    // Blobs not available locally
+  } catch (err) {
+    console.error('sponsored-submit: could not save listing:', err && err.message);
   }
 
   // Forward to Zapier

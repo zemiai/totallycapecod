@@ -18,6 +18,7 @@
  */
 
 const webpush = require('web-push');
+const { openStore } = require('./lib/blobs');
 
 exports.handler = async (event) => {
   const headers = {
@@ -90,8 +91,8 @@ exports.handler = async (event) => {
   let store;
   let entries = [];
   try {
-    const { getStore } = require('@netlify/blobs');
-    store   = getStore('push-subs');
+    store = openStore(event, 'push-subs');
+    if (!store) throw new Error('storage unavailable');
     const result = await store.list();
     entries = result.blobs || [];
   } catch (err) {

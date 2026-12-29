@@ -13,6 +13,7 @@
  * the secret never needs to remain in the address bar.
  */
 const crypto = require('crypto');
+const { openStore } = require('./lib/blobs');
 const BUNDLED_METRICS = require('../../data/metrics.json');
 
 const MAX_PER_STORE = 500;      // safety cap on keys scanned per store
@@ -35,10 +36,6 @@ function esc(s) {
 function fmt(t) {
   const d = typeof t === 'number' ? new Date(t) : new Date(String(t || ''));
   return isNaN(d) ? '—' : d.toLocaleString('en-US', { timeZone: 'America/New_York' });
-}
-
-function getStore(name) {
-  try { return require('@netlify/blobs').getStore(name); } catch { return null; }
 }
 
 async function readAll(store, { skip } = {}) {
@@ -139,8 +136,8 @@ async function loadStripe30d() {
   }
 }
 
-async function checkStore(name) {
-  const store = getStore(name);
+async function checkStore(event, name) {
+  const store = openStore(event, name);
   if (!store) return { name, ok: false, detail: 'Netlify Blobs unavailable' };
   const key = `__admin_health_${Date.now()}_${crypto.randomBytes(4).toString('hex')}`;
   try {
@@ -220,14 +217,14 @@ exports.handler = async (event) => {
 
   let healthResults = null;
   if (event.httpMethod === 'POST' && formBody(event).get('action') === 'storage-health') {
-    healthResults = await Promise.all(['feedback', 'leads', 'submissions', 'beach-reports'].map(checkStore));
+    healthResults = await Promise.all(['feedback', 'leads', 'submissions', 'beach-reports'].map(name => checkStore(event, name)));
   }
 
   const [feedbackResult, leadsResult, subsResult, beachesResult] = await Promise.all([
-    readAll(getStore('feedback')),
-    readAll(getStore('leads'), { skip: k => k.startsWith('email:') }),
-    readAll(getStore('submissions')),
-    readAll(getStore('beach-reports'), { skip: k => k.startsWith('ip:') }),
+    readAll(openStore(event, 'feedback'), { skip: k => k.startsWith('ip:') }),
+    readAll(openStore(event, 'leads'), { skip: k => k.startsWith('email:') }),
+    readAll(openStore(event, 'submissions')),
+    readAll(openStore(event, 'beach-reports'), { skip: k => k.startsWith('ip:') }),
   ]);
   const feedback = feedbackResult.rows, leads = leadsResult.rows,
         subs = subsResult.rows, beaches = beachesResult.rows;

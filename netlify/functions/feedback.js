@@ -8,6 +8,8 @@
  * configured — pings the founder so feedback is seen, not buried. Light IP rate
  * limit so it can't be spammed. No API key required to store.
  */
+const { openStore } = require('./lib/blobs');
+
 const FOUNDER_EMAIL = 'dishguyturncook@gmail.com';
 const MAX_LEN = 2000;
 const IP_HOURLY_LIMIT = 20;
@@ -44,8 +46,7 @@ exports.handler = async (event) => {
   const ip = clientIp(event);
   const now = Date.now();
 
-  let store = null;
-  try { store = require('@netlify/blobs').getStore('feedback'); } catch { /* local dev */ }
+  const store = openStore(event, 'feedback');
 
   // Light per-IP hourly rate limit
   if (store) {
@@ -61,7 +62,7 @@ exports.handler = async (event) => {
     try {
       const id = `fb_${now}_${Math.random().toString(36).slice(2, 8)}`;
       await store.setJSON(id, { message, email, context, deviceId, ip, at: new Date(now).toISOString() });
-    } catch { /* non-blocking */ }
+    } catch (err) { console.error('feedback: could not save note:', err && err.message); }
   }
 
   // Notify the founder (so feedback actually gets seen) — Resend, then Zapier fallback.
