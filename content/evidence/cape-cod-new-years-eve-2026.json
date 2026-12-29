@@ -1,6 +1,6 @@
 {
  "slug": "cape-cod-new-years-eve-2026",
- "article_updated": "2026-12-10",
+ "article_updated": "2026-12-29",
  "saved": "2026-11-27",
  "about": "Verbatim excerpts from every source this guide cites, saved so each fact can be traced and re-checked. Excerpts are short; see each URL (and its archived copy, when added) for full context.",
  "sources": [
@@ -425,7 +425,7 @@
    "url": "https://members.easthamchamber.com/events/details/new-year-s-eve-party-6045",
    "publisher": "Eastham Chamber of Commerce",
    "title": "New Year's Eve Party (Four Points by Sheraton, Eastham)",
-   "checked": "2026-11-27",
+   "checked": "2026-12-29",
    "via": "live page",
    "archived": null,
    "excerpts": [
@@ -444,6 +444,10 @@
     {
      "quote": "Fees/Admission: $99 per Person, includes meals tax and gratuity.",
      "supports": "price"
+    },
+    {
+     "quote": "12/31/2026 6:30 pm - 12:15 am",
+     "supports": "Start time"
     }
    ]
   },
@@ -490,7 +494,7 @@
    "url": "https://www.nps.gov/caco/planyourvisit/conditions.htm",
    "publisher": "Cape Cod National Seashore (National Park Service)",
    "title": "Current Park Conditions",
-   "checked": "2026-11-27",
+   "checked": "2026-12-29",
    "via": "live page",
    "archived": null,
    "excerpts": [
@@ -511,7 +515,7 @@
      "supports": "Nauset Marsh trail closure"
     },
     {
-     "quote": "Last updated: November 16, 2026",
+     "quote": "Last updated: December 4, 2026",
      "supports": "page date"
     }
    ]
@@ -616,36 +620,156 @@
    "url": "https://www.pilgrim-monument.org/visit/",
    "publisher": "Pilgrim Monument and Provincetown Museum",
    "title": "Visit",
-   "checked": "2026-11-27",
+   "checked": "2026-12-29",
    "via": "live page",
    "archived": null,
    "excerpts": [
     {
-     "quote": "The Pilgrim Monument and Provincetown Museum is open Friday – Sunday. Closed for the season starting December 6th.",
-     "supports": "closed for the season from Dec 6"
+     "quote": "The Pilgrim Monument and Provincetown Museum is closed for the season and will reopen in April 2027.",
+     "supports": "Closed; reopening month"
     }
    ]
   },
   {
    "id": 29,
-   "url": "https://business.hyannis.com/events/details/family-friendly-new-year-s-eve-celebration-at-ryan-s-3875",
-   "publisher": "Greater Hyannis Chamber of Commerce",
-   "title": "Family-Friendly New Year's Eve Celebration at Ryan's (Dec 31, 2025)",
-   "checked": "2026-11-27",
+   "url": "https://ryanfamily.com/specials/new-years-eve/",
+   "publisher": "Ryan Family Amusements",
+   "title": "New Year's Eve",
+   "checked": "2026-12-29",
    "via": "live page",
    "archived": null,
    "excerpts": [
     {
-     "quote": "Wednesday Dec 31, 2025 6:00 PM - 10:00 PM EST",
-     "supports": "2025 date and hours (last year)"
+     "quote": "Thursday, December 31, 2026",
+     "supports": "Date"
     },
     {
-     "quote": "Family-Friendly New Year's Eve Celebration at Ryan's",
-     "supports": "event name"
+     "quote": "2 Hours of Unlimited Bowling • $19.95 per person",
+     "supports": "Bowling price; sessions are 6:00–8:00 PM or 8:30–10:30 PM"
     },
     {
-     "quote": "Ryan Family Amusements -- Buzzards Bay, Hyannis and Yarmouth",
-     "supports": "organizer"
+     "quote": "2 HOURS OF UNLIMITED GAMES • $24.95 per person",
+     "supports": "Games price"
+    },
+    {
+     "quote": "Be There for Our Special Balloon Drop at 8:15 PM!",
+     "supports": "Balloon drop"
+    },
+    {
+     "quote": "Reservations are recommended.",
+     "supports": "Reservations; page lists Buzzards Bay, Hyannis and South Yarmouth among participating locations"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "url": "https://www.firstnightchatham.com/allactivities.html",
+   "publisher": "First Night Chatham",
+   "title": "All Entertainment & Activities, First Night Chatham 2026-27",
+   "checked": "2026-12-29",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "All Entertainment & Activities — First Night Chatham 2026-27 (12/31/2026) Preliminary Schedule subject to change",
+     "supports": "Year and status of the schedule"
+    },
+    {
+     "quote": "New location this year: Oyster Pond.",
+     "supports": "Fireworks location"
+    },
+    {
+     "quote": "6:30 PM (Button-free)",
+     "supports": "Fireworks time; no button"
+    },
+    {
+     "quote": "There will be no parking at Oyster Pond parking lot all day.",
+     "supports": "Parking"
+    },
+    {
+     "quote": "At 6 PM, Stage Harbor Road will be closed from Main Street to Cross Street. Pond Street will also be closed.",
+     "supports": "Road closures"
+    },
+    {
+     "quote": "Start at the corner of Cross and Main at 6 pm, walk to rotary, then continue on to Oyster Pond to see the fireworks!",
+     "supports": "Noise Parade route"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "url": "https://www.firstnightchatham.com/buybuttons.html",
+   "publisher": "First Night Chatham",
+   "title": "Buy First Night Chatham Buttons",
+   "checked": "2026-12-29",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "Adult buttons (age 17 and up) are $35.00",
+     "supports": "Adult price"
+    },
+    {
+     "quote": "Children's buttons (ages 3-16) are $5.00",
+     "supports": "Child price"
+    },
+    {
+     "quote": "Children 2 and under: Free",
+     "supports": "Under 3 free"
+    },
+    {
+     "quote": "Merchant and Online Sales have ended.",
+     "supports": "Sales status"
+    },
+    {
+     "quote": "Buttons at First Night Chatham Headquarters only.",
+     "supports": "Where to buy"
+    },
+    {
+     "quote": "Admission is not guaranteed, due to capacity limits.",
+     "supports": "Capacity"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "url": "https://blt.org/news/first-day-hikes-cape-cod-celebrates-6th-anniversary",
+   "publisher": "Barnstable Land Trust",
+   "title": "First Day Hikes Cape Cod Celebrates 6th Anniversary",
+   "checked": "2026-12-29",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "this year's celebration will feature 16 special events throughout the day.",
+     "supports": "16 events"
+    },
+    {
+     "quote": "COST: FREE",
+     "supports": "Free"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "url": "https://mbpcpolarplunge.org/",
+   "publisher": "Monument Beach Polar Club",
+   "title": "Monument Beach Polar Plunge",
+   "checked": "2026-12-29",
+   "via": "live page",
+   "archived": null,
+   "excerpts": [
+    {
+     "quote": "It's time to register for the 2027 Monument Beach Polar Plunge!",
+     "supports": "2027 plunge, registration open"
+    },
+    {
+     "quote": "Monument Beach on January 1st at noon!",
+     "supports": "Date and time"
+    },
+    {
+     "quote": "Monument Beach Polar Club to benefit the Bourne Food Pantry",
+     "supports": "Beneficiary"
     }
    ]
   }

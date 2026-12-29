@@ -5,7 +5,7 @@ slug: things-to-do-in-chatham-ma
 kicker: "Town guide"
 description: "Things to do in Chatham, MA: Chatham Light, the Fish Pier seals, Monomoy refuge, beaches, museums and Main Street, with what's open in winter and 2026 dates."
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-29
 author: versel-johnson
 cluster: towns
 keywords:
@@ -25,7 +25,7 @@ faq:
   - q: "How much does it cost to park at Chatham beaches?"
     a: "The 2027 rates weren't posted when we checked. For 2026, the Chamber of Commerce listed nonresident beach rates of $30 a day, $90 a week and $190 for the season [8]."
   - q: "What is there to do in Chatham on New Year's Eve?"
-    a: "First Night Chatham runs from noon to 10 PM on Thursday, December 31, 2026, its 36th edition [19]. Fireworks begin around 6:30 PM at Children's Beach [19]. Adult buttons, for ages 17 and up, are $35 once regular pricing begins, and online sales close by midnight on December 29 [19]."
+    a: "First Night Chatham runs from noon to 10 PM on Thursday, December 31, 2026, its 36th edition [19]. Fireworks are at 6:30 PM at Oyster Pond, a new location this year [23]. Adult buttons, for ages 17 and up, are $35 and are now sold only at First Night Chatham Headquarters [24]."
 sources:
   - id: 1
     title: "Chatham Lighthouse Tours - 2026"
@@ -137,6 +137,16 @@ sources:
     publisher: "Chatham Anglers (Cape Cod Baseball League)"
     url: "https://www.chathamanglers.com/chatham-angler-news/2025/2342/Chatham-Reveals-2026-Schedule,-Home-Opener-Set-For-June-14"
     accessed: 2026-12-18
+  - id: 23
+    title: "All Entertainment & Activities, First Night Chatham 2026-27"
+    publisher: "First Night Chatham"
+    url: "https://www.firstnightchatham.com/allactivities.html"
+    accessed: 2026-12-29
+  - id: 24
+    title: "Buy First Night Chatham Buttons"
+    publisher: "First Night Chatham"
+    url: "https://www.firstnightchatham.com/buybuttons.html"
+    accessed: 2026-12-29
 ---
 
 Chatham has a working commercial fish pier [4], a lighthouse at 37 Main Street [1] and a national wildlife refuge whose visitor center is also on Main Street [5]. Here's what there is to do, what's open in winter, and the dates organizers have posted so far. <!-- nocite -->
@@ -203,7 +213,7 @@ Water temperatures and conditions are on our [water temperature](/cape-cod-water
 
 **Chatham Orpheum Theater, 637 Main Street:** a nonprofit community movie theater with a full-service restaurant, open year-round [15].
 
-**Chatham Chorale.** The chorale has been singing for Cape Cod for over 50 years [18]. Its Candlelight Christmas concerts at the First Congregational Church of Chatham are Saturday, December 19, and Sunday, December 20, 2026. Check the chorale's box office for remaining tickets [18]. Spring 2027 programs include *Beethoven Spectacular!* on Sunday, April 25, 2027, at Monomoy Regional High School [18].
+**Chatham Chorale.** The chorale has been singing for Cape Cod for over 50 years [18]. Its 2026 Candlelight Christmas concerts were listed for December 19 and 20 at the First Congregational Church of Chatham [18]. Spring 2027 programs include *Beethoven Spectacular!* on Sunday, April 25, 2027, at Monomoy Regional High School [18].
 
 **Band concerts.** In 2026, the Chatham Band played Friday evenings from July 3 to September 4, 8 to 9:30 PM, at the Whit Tileston Band Stand in Kate Gould Park on Main Street [14]. The 2027 schedule wasn't posted when we checked. <!-- nocite -->
 
@@ -211,7 +221,9 @@ Water temperatures and conditions are on our [water temperature](/cape-cod-water
 
 ## First Night Chatham (December 31, 2026)
 
-First Night Chatham runs from noon to 10 PM on New Year's Eve; the 2026–27 celebration falls on a Thursday and is the 36th edition [19]. At 6 PM the free Noise Parade forms at the corner of Cross Street and Main Street, with no button required, and ends at Children's Beach, where fireworks begin around 6:30 PM [19]. Adult buttons, for ages 17 and up, were $30 at the early bird price and $35 at regular price [19], and online sales close by midnight on December 29 [19].
+First Night Chatham runs from noon to 10 PM on New Year's Eve; the 2026–27 celebration falls on a Thursday and is the 36th edition [19]. At 6 PM the Noise Parade starts at the corner of Cross and Main streets and continues to Oyster Pond, a new location this year, for fireworks at 6:30 PM [23]. The Oyster Pond parking lot has no parking all day [23]. At 6 PM, Stage Harbor Road closes from Main Street to Cross Street, and Pond Street will also be closed [23]. An earlier chamber guide names Children's Beach [19]; the organizer's own schedule says Oyster Pond [23].
+
+Adult buttons, for ages 17 and up, are $35 [24]. Online and merchant sales have ended, so they're sold only at First Night Chatham Headquarters, 584 Main Street [24].
 
 Our [New Year's Eve guide](/guides/cape-cod-new-years-eve-2026/) covers other Cape events that night. <!-- nocite -->
 
