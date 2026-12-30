@@ -1,21 +1,21 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-29T20:25:00Z",
+  "updated_at": "2026-12-30T07:10:32Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
-      "id": "inat-422454377",
+      "id": "inat-422472949",
       "species": "dolphin",
       "count": 1,
-      "lat": 41.9377,
-      "lng": -70.0271,
-      "location": "E Commercial St, Wellfleet, MA, US",
+      "lat": 41.9201,
+      "lng": -70.0294,
+      "location": "Nauset Rd, Wellfleet, MA, US",
       "reported_by": "iNaturalist \u00b7 pjmiller",
-      "reported_at": "2026-12-29T15:06:17Z",
-      "time_ago": "5 h ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779152431/medium.jpg",
-      "notes": "Atlantic White-sided Dolphin",
-      "source_url": "https://www.inaturalist.org/observations/422454377"
+      "reported_at": "2026-12-29T17:18:13Z",
+      "time_ago": "13 h ago",
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779185949/medium.jpg",
+      "notes": "Common Dolphin",
+      "source_url": "https://www.inaturalist.org/observations/422472949"
     },
     {
       "id": "inat-422126835",
@@ -96,24 +96,10 @@
       "location": "Bay View Dr, Eastham, MA, US",
       "reported_by": "iNaturalist \u00b7 inobili1",
       "reported_at": "2026-12-26T20:50:06Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778244348/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/422011089"
-    },
-    {
-      "id": "inat-420338898",
-      "species": "humpback",
-      "count": 1,
-      "lat": 42.0596,
-      "lng": -70.2339,
-      "location": "Provincetown",
-      "reported_by": "iNaturalist \u00b7 e0r1",
-      "reported_at": "2026-12-15T16:30:35Z",
-      "time_ago": "14 days ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774828423/medium.jpg",
-      "notes": "Humpback Whale",
-      "source_url": "https://www.inaturalist.org/observations/420338898"
     }
   ]
 }
