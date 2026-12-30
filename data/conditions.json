@@ -2,11 +2,11 @@
   "today": {
     "date": "2026-12-30",
     "weather": {
-      "temp_high": 38,
+      "temp_high": 37,
       "temp_low": 28,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
-      "wind_mph": 8,
+      "wind_mph": 14,
       "wind_dir": "NW"
     },
     "sun": {
@@ -46,7 +46,7 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
-      "temp_high": 38,
+      "temp_high": 37,
       "condition": "Rain",
       "icon": "\ud83c\udf27\ufe0f",
       "temp_low": 28,
@@ -129,5 +129,5 @@
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-30T12:44:32Z"
+  "updated_at": "2026-12-30T14:52:33Z"
 }
