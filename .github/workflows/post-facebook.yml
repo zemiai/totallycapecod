@@ -4,7 +4,8 @@ name: "post to Facebook"
 # the variety engine in scripts/post_facebook.py:
 #   11:30 UTC (7:30 AM ET) — morning format (rotates by weekday)
 #   21:00 UTC (5:00 PM ET) — "Tonight on Cape" evening post
-# The script picks the slot from the clock (ET hour >= 15 → evening); each slot
+# (plus backup start times below). The script picks the slot from the clock
+# (ET hour >= 15 → evening, before 6 AM → skip); each slot
 # is idempotent via data/.fb_state.json. Images are the curated photos already
 # in img/social/ — no per-day image generation or commit needed anymore.
 #
@@ -12,8 +13,17 @@ name: "post to Facebook"
 
 on:
   schedule:
-    - cron: "30 11 * * *"
-    - cron: "0 21 * * *"
+    # GitHub often starts scheduled runs hours late (Dec 2026: 3-9h), which
+    # pushed some morning runs past 3 PM ET so the morning post was skipped.
+    # Extra start times are backups: each slot posts at most once a day
+    # (data/.fb_state.json), so whichever run lands first posts and the rest
+    # skip. Runs that land before 6 AM ET skip too.
+    - cron: "30 11 * * *"   # 7:30 AM ET  morning (primary)
+    - cron: "30 12 * * *"   # 8:30 AM ET  morning backup
+    - cron: "30 13 * * *"   # 9:30 AM ET  morning backup
+    - cron: "30 14 * * *"   # 10:30 AM ET morning backup
+    - cron: "0 21 * * *"    # 5:00 PM ET  evening (primary)
+    - cron: "0 22 * * *"    # 6:00 PM ET  evening backup
   workflow_dispatch:
     inputs:
       dry_run:

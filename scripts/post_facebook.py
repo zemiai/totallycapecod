@@ -696,7 +696,15 @@ def post_instagram(caption: str, image: str) -> str:
     return ""
 
 def main() -> None:
-    mode = os.environ.get("MODE", "").strip() or ("evening" if now_et().hour >= 15 else "morning")
+    mode = os.environ.get("MODE", "").strip()
+    if not mode:
+        hour = now_et().hour
+        if hour < 6:
+            # Backup cron runs can land overnight; never post the morning slot
+            # in the middle of the night. A later run that morning will post it.
+            print(f"[fb] {hour}:xx ET is before 6 AM — no slot to post, skipping")
+            return
+        mode = "evening" if hour >= 15 else "morning"
     state = {}
     if STATE.exists():
         try:
