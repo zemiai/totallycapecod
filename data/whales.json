@@ -1,8 +1,22 @@
 {
   "version": "1.0",
-  "updated_at": "2027-01-01T07:34:16Z",
+  "updated_at": "2027-01-01T20:25:13Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
+    {
+      "id": "inat-423031388",
+      "species": "fin",
+      "count": 1,
+      "lat": 41.8188,
+      "lng": -70.0414,
+      "location": "United States",
+      "reported_by": "iNaturalist \u00b7 s_f7",
+      "reported_at": "2027-01-01T19:44:32Z",
+      "time_ago": "40 min ago",
+      "photo_url": "https://static.inaturalist.org/photos/780282680/medium.jpg",
+      "notes": "Fin Whale",
+      "source_url": "https://www.inaturalist.org/observations/423031388"
+    },
     {
       "id": "inat-422872622",
       "species": "seal",
@@ -12,7 +26,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-31T15:55:00Z",
-      "time_ago": "15 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779982982/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422872622"
@@ -26,7 +40,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-31T15:52:00Z",
-      "time_ago": "15 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779982948/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422872620"
@@ -40,7 +54,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-31T15:49:00Z",
-      "time_ago": "15 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779982915/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422872616"
@@ -54,7 +68,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-31T15:45:00Z",
-      "time_ago": "15 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779982914/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422872615"
@@ -68,7 +82,7 @@
       "location": "Plymouth, MA, USA",
       "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
       "reported_at": "2026-12-31T15:37:00Z",
-      "time_ago": "15 h ago",
+      "time_ago": "1 day ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779982912/medium.jpg",
       "notes": "Harbor Seal",
       "source_url": "https://www.inaturalist.org/observations/422872614"
@@ -82,7 +96,7 @@
       "location": "Nauset Rd, Wellfleet, MA, US",
       "reported_by": "iNaturalist \u00b7 pjmiller",
       "reported_at": "2026-12-29T17:18:13Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779185949/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/422472949"
@@ -96,7 +110,7 @@
       "location": "E Commercial St, Wellfleet, MA, US",
       "reported_by": "iNaturalist \u00b7 pjmiller",
       "reported_at": "2026-12-29T15:06:17Z",
-      "time_ago": "2 days ago",
+      "time_ago": "3 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779152431/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/422454377"
