@@ -5,7 +5,7 @@ slug: cape-cod-in-december
 kicker: "Seasons"
 description: "Cape Cod weather in December: average high 45.2°F, low 29.3°F (NOAA normals, Hyannis), plus 4 PM sunsets, what's open and confirmed holiday events."
 date: 2026-11-17
-updated: 2026-12-22
+updated: 2027-01-01
 author: versel-johnson
 cluster: seasons
 keywords:
@@ -17,7 +17,7 @@ faq:
   - q: "What is the weather like on Cape Cod in December?"
     a: "NOAA's 1991–2020 climate normals for Hyannis (Barnstable Municipal Airport) give December an average high of 45.2°F, an average low of 29.3°F, a mean temperature of 37.2°F and 4.68 inches of precipitation [1]."
   - q: "What time does it get dark on Cape Cod in December?"
-    a: "Around 4:15 PM. U.S. Naval Observatory data for Hyannis puts sunset at 4:12 PM on December 1 and December 15, 4:14 PM on December 21 and 4:21 PM on December 31, 2026 [2][3][4][5]. The winter solstice is December 21, 2026, at 3:50 PM Eastern time [6]."
+    a: "Around 4:15 PM. U.S. Naval Observatory data for Hyannis puts sunset at 4:12 PM on December 1 and December 15, 4:14 PM on December 21 and 4:21 PM on December 31, 2026 [2][3][4][5]. The 2026 winter solstice was on December 21 at 3:50 PM Eastern time [6]."
   - q: "Are Cape Cod National Seashore beaches open in December?"
     a: "Yes. The Seashore is open year-round [9]. As of November 17, 2026, the Park Service listed its beaches as open, with restrooms and showers closed and beach entrance fee collection ended for the season; vault toilets in the Head of the Meadow and Herring Cove parking lots are open year-round [8]. Salt Pond Visitor Center in Eastham [10] was listed as open from 9 AM to 4:30 PM [8]."
   - q: "Do the ferries to Nantucket and Martha's Vineyard run in December?"
@@ -269,7 +269,7 @@ sources:
     accessed: 2026-12-22
 ---
 
-December on Cape Cod is short days, cold air and a full calendar of holiday strolls, concerts and shows. Here's what the weather typically does, what's still running, how Christmas week changes things, and the December 2026 events organizers have confirmed beyond the strolls. <!-- nocite -->
+December on Cape Cod is short days, cold air and a full calendar of holiday strolls, concerts and shows. Here's what the weather typically does, what's still running, how Christmas week changed things, and the December 2026 events organizers scheduled beyond the strolls. December 2026 is over, so dated hours and events below are a record of that month; we haven't checked for December 2027 dates yet. For what's on now, see [Cape Cod in January](/guides/cape-cod-in-january/). <!-- nocite -->
 
 For village strolls, tree lightings, parades and Gardens Aglow, see our [Cape Cod holiday events 2026 guide](/guides/cape-cod-holiday-events-2026/), which has every date and time organizers have posted. <!-- nocite -->
 
@@ -291,7 +291,7 @@ December's normal mean temperature at Hyannis is 37.2°F, down from 45.4°F in N
 
 ## Daylight: the shortest days of the year
 
-The winter solstice is Monday, December 21, 2026, at 3:50 PM Eastern time [6]. U.S. Naval Observatory data for Hyannis (Eastern Standard Time):
+The 2026 winter solstice was Monday, December 21, at 3:50 PM Eastern time [6]. U.S. Naval Observatory data for Hyannis (Eastern Standard Time):
 
 | Date (2026) | Sunrise | Sunset | Civil twilight ends |
 |---|---|---|---|
@@ -306,8 +306,8 @@ Cape Cod National Seashore is open year-round, though from November through Apri
 
 - **Beaches:** Coast Guard, Nauset Light, Marconi, Head of the Meadow, Race Point and Herring Cove beaches are listed as open, with restrooms and showers closed and beach entrance fee collection and annual pass sales ended for the season [8]. The vault toilets in the Head of the Meadow and Herring Cove parking lots are open year-round [8].
 - **Lifeguards:** they're typically on duty at the six Seashore beaches only from late June through Labor Day [9].
-- **Visitor centers:** Salt Pond Visitor Center in Eastham, the Seashore's year-round visitor center [10], is listed as open from 9 AM to 4:30 PM [8]. Its satellite restroom building in the parking lot is closing for work beginning December 1, with portable toilets available [8]. The Province Lands Visitor Center in Provincetown has closed for the season, though restrooms in its parking area are open year-round [8], and its outdoor decks are open all year, weather permitting [10].
-- **Trails:** all eleven walking trails are listed as open [8]. Beginning November 30, a small stretch of the Nauset Marsh Trail around the bridge will be closed for about a month while park staff replace the wooden planks [8]. Leashed pets are allowed on the Nauset and Province Lands bike trails from November 1 through April 30 [8].
+- **Visitor centers:** Salt Pond Visitor Center in Eastham, the Seashore's year-round visitor center [10], is listed as open from 9 AM to 4:30 PM [8]. Its satellite restroom building in the parking lot was due to close for work beginning December 1, with portable toilets available [8]. The Province Lands Visitor Center in Provincetown has closed for the season, though restrooms in its parking area are open year-round [8], and its outdoor decks are open all year, weather permitting [10].
+- **Trails:** all eleven walking trails are listed as open [8]. A small stretch of the Nauset Marsh Trail around the bridge was due to close for about a month from November 30 while park staff replaced the wooden planks [8]. Leashed pets are allowed on the Nauset and Province Lands bike trails from November 1 through April 30 [8].
 - **Oversand driving:** the ORV corridor is in its limited-access offseason and reopens in April 2027 [8].
 
 **Hunting season.** Hunting is permitted in the Seashore according to state hunting regulations, except as further restricted by federal rules [11]; all hunting is prohibited from March 1 through August 31, except for the spring turkey hunt [11]. Hunting or carrying a loaded weapon is prohibited on or within 500 feet of established bike and official nature trails [11].
@@ -324,7 +324,7 @@ Routes, terminals and parking for each operator are in our [island ferries guide
 
 **Buses.** CCRTA's FLEX (Harwich–Provincetown), H2O (Hyannis–Orleans) and Sealine (Hyannis–Falmouth–Woods Hole) routes run Monday through Saturday on the schedule for September 8, 2026, to January 22, 2027 [15][16][17]. None of the three runs on Christmas or New Year's Day [15][16][17]. CCRTA advertises free fares on all fixed routes [15].
 
-**Right whales.** NOAA Fisheries listed a voluntary right whale Slow Zone in Cape Cod Bay effective November 14–29, 2026 [18]. Slow Zones are based on visual and acoustic detections of right whales, and mariners are asked to avoid the area or slow to 10 knots or less [18]. Each Slow Zone lasts 15 days after a whale is detected [18], so check NOAA's current list. The federal Cape Cod Bay Seasonal Management Area, where most vessels 65 feet or longer must go 10 knots or less, doesn't begin until January 1 and runs to May 15 [18].
+**Right whales.** NOAA Fisheries listed a voluntary right whale Slow Zone in Cape Cod Bay effective November 14–29, 2026 [18]. Slow Zones are based on visual and acoustic detections of right whales, and mariners are asked to avoid the area or slow to 10 knots or less [18]. Each Slow Zone lasts 15 days after a whale is detected [18], so check NOAA's current list. The federal Cape Cod Bay Seasonal Management Area, where most vessels 65 feet or longer must go 10 knots or less, runs from January 1 to May 15 [18].
 
 Our [winter whales and seals guide](/guides/whales-and-seals-cape-cod-winter/) covers where to look from shore and how close you can legally get. <!-- nocite -->
 
@@ -334,32 +334,31 @@ Our [winter whales and seals guide](/guides/whales-and-seals-cape-cod-winter/) c
 
 ## Museums and markets open in December
 
-- **Cape Cod Museum of Natural History, Brewster:** fall 2026 hours are Wednesday through Sunday, 10 AM to 3 PM, with last admission at 2:30 PM, and it's closed for the winter holidays from Monday, December 21, through Saturday, December 26 [21], and on New Year's Eve and New Year's Day [21].
-- **Sandwich Glass Museum:** open seven days a week, 9:30 AM to 5 PM, with live glassblowing demonstrations hourly through December 30 [23]. It's closed Christmas Eve and Christmas Day, then closed December 31 through January 31 [23]. Adult admission is $15 [23].
-- **JFK Hyannis Museum:** open December 22–23 from 10 AM to 4 PM, and December 28–30 from 10 AM to 4 PM; closed December 24, 25, 26 and 31 [24].
+- **Cape Cod Museum of Natural History, Brewster:** fall 2026 hours were Wednesday through Sunday, 10 AM to 3 PM, with last admission at 2:30 PM, and it closed for the winter holidays from Monday, December 21, through Saturday, December 26 [21], and for New Year's Eve and New Year's Day [21].
+- **Sandwich Glass Museum:** through December 30, 2026, it was open seven days a week, 9:30 AM to 5 PM, with hourly live glassblowing demonstrations, except Christmas Eve and Christmas Day [23]. It's closed December 31 through January 31 [23]. Adult admission is $15 [23].
+- **JFK Hyannis Museum:** its posted December 2026 hours included December 22–23 and 28–30, 10 AM to 4 PM, with closures on December 24, 25, 26 and 31 [24].
 - **Cahoon Museum of American Art, Cotuit:** its 2026 season ended on December 20, 2026 [25].
 - **Cape Cod Museum of Art, Dennis:** open year-round, Tuesday through Saturday 10 AM to 4 PM and Sunday noon to 4 PM [26]. Its *Wrap It Up!* show of small works runs from November 12, 2026, through January 3, 2027, free of admission [26].
 - **Cultural Center of Cape Cod, South Yarmouth:** *Small Wonders*, its 2026 small works holiday exhibit, a juried show of art no more than 12 inches on any side, ran through Saturday, December 19 [27].
 - **Provincetown Art Association and Museum:** open Wednesday through Sunday, noon to 5 PM; general admission is $15, free for members and children 17 and under [28].
-- **Heritage Museums & Gardens, Sandwich:** Gardens Aglow runs 4:30 to 8:30 PM on set nights through December 27, with no dates on December 24 or 25 [22]. Full details are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
+- **Heritage Museums & Gardens, Sandwich:** Gardens Aglow was scheduled for 4:30 to 8:30 PM on set nights through December 27, 2026, with no dates on December 24 or 25 [22]. Full details are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 - **Orleans Farmers' Market:** from December through April it's indoors at 5 Namskaket Road, Orleans, from 10 AM to noon [20]. The market runs 50 weeks a year, taking a break the week after Thanksgiving and Christmas [20].
 
 ## December 2026 concerts, shows and outings
 
-Dates below were checked on organizers' and venues' own pages between November 17 and December 22, 2026; events held December 3–20 are listed under "Already past" below. Holiday strolls and lightings are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
+Dates below were checked on organizers' and venues' own pages between November 17 and December 22, 2026. One show runs into January; the rest were scheduled for dates now past and are listed under "Already past." Holiday strolls and lightings are in our [holiday events guide](/guides/cape-cod-holiday-events-2026/). <!-- nocite -->
 
 | Date (2026) | Event | Where |
 |---|---|---|
 | Through Sun, Jan 3, 2027 | Disney's *Frozen* [30] | Cape Cod Theatre Company, West Harwich [30] |
-| Sat, Dec 26, 5:30–8 PM | A Taste of Jazz [39][48] | twenty-eight Atlantic, Wequassett Resort & Golf Club [48] |
 
 **Details:**
 
-- ***Frozen*** plays Fridays at 7 PM and Saturdays and Sundays at 2 PM, plus vacation-week shows on Monday through Wednesday, December 28–30, at 2 PM, at the theater at 105 Division Street, West Harwich [30].
+- ***Frozen*** plays Fridays at 7 PM and Saturdays and Sundays at 2 PM through January 3, 2027, at the theater at 105 Division Street, West Harwich [30].
 
 ### Already past
 
-These were held December 3–20, 2026: <!-- nocite -->
+These were scheduled for December 2026: <!-- nocite -->
 
 - *The Search for Signs of Intelligent Life in the Universe* closed at Provincetown Theater, 238 Bradford Street, on December 6 [33][34].
 - History on Tap: Sea Monsters was Thursday, December 3, at the Cape Cod Maritime Museum [41].
@@ -373,21 +372,17 @@ These were held December 3–20, 2026: <!-- nocite -->
 - The Owl Prowl, a guided dusk walk, was Friday, December 18, at Wellfleet Bay Wildlife Sanctuary [44][45].
 - *Small Wonders 2026* closed Saturday, December 19, at the Cultural Center of Cape Cod in South Yarmouth [27].
 - Exploring Coastal Cape Cod: Bound Brook Island was Saturday, December 19, in Wellfleet [47].
-- A Taste of Jazz played Fridays and Saturdays through December 19 at twenty-eight Atlantic, Wequassett Resort & Golf Club [39][48].
+- A Taste of Jazz was scheduled for Fridays and Saturdays through December 19, and Saturday, December 26, at twenty-eight Atlantic, Wequassett Resort & Golf Club [39][48].
 - The Chatham Chorale's A Candlelight Christmas was December 19 and 20 at the First Congregational Church of Chatham, 650 Main Street [36][37].
 
 More listings, updated daily from organizers' calendars, are on our [events page](/events) and [live music tonight](/cape-cod-live-music-tonight.html). <!-- nocite -->
 
-{{events from="2026-12-22" to="2026-12-31" limit="25" group="day"}}
+## Christmas week 2026: what changed
 
-## Christmas week: what changes
-
-- **Buses:** no CCRTA FLEX, H2O or Sealine service on Christmas Day, Friday, December 25 [15][16][17]. Trips marked with an asterisk on those schedules don't run on Saturdays or during school vacations [15][16][17].
-- **Museums:** the Cape Cod Museum of Natural History is closed December 21–26 and on New Year's Eve [21], the Sandwich Glass Museum is closed Christmas Eve and Christmas Day [23], and the JFK Hyannis Museum is closed December 24–26 [24].
-- **Gardens Aglow:** it isn't open December 24 or 25, but it is open Saturday and Sunday, December 26–27 [22].
-- **Still on after Christmas:** A Taste of Jazz on Saturday, December 26 [48], and *Frozen* through January 3, 2027 [30].
-
-Call restaurants, shops and inns before you go; holiday-week hours vary. <!-- nocite -->
+- **Buses:** there was no CCRTA FLEX, H2O or Sealine service on Christmas Day, Friday, December 25 [15][16][17]. Trips marked with an asterisk on those schedules don't run on Saturdays or during school vacations [15][16][17].
+- **Museums:** the Cape Cod Museum of Natural History closed December 21–26 and on New Year's Eve [21], the Sandwich Glass Museum closed Christmas Eve and Christmas Day [23], and the JFK Hyannis Museum closed December 24–26 [24].
+- **Gardens Aglow:** it had no dates on December 24 or 25, and was scheduled for Saturday and Sunday, December 26–27 [22].
+- **On after Christmas:** A Taste of Jazz on Saturday, December 26 [48], and *Frozen* through January 3, 2027 [30].
 
 ## Planning tips
 
