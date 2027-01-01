@@ -1,62 +1,55 @@
 {
   "today": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "weather": {
-      "temp_high": 39,
+      "temp_high": 42,
       "temp_low": 29,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "wind_mph": 7,
+      "wind_mph": 5,
       "wind_dir": "NW"
     },
     "sun": {
       "sunrise": "7:07 AM",
       "sunset": "4:19 PM",
-      "civil_twilight_end": "4:50 PM",
+      "civil_twilight_end": "4:51 PM",
       "source": "sunrise-sunset.org"
     },
     "tides": [
       {
-        "time": "5:52 AM",
-        "type": "high",
-        "height_ft": 5.2
-      },
-      {
-        "time": "12:32 PM",
+        "time": "12:44 AM",
         "type": "low",
-        "height_ft": -0.0
+        "height_ft": -0.1
       },
       {
-        "time": "6:20 PM",
+        "time": "6:46 AM",
         "type": "high",
-        "height_ft": 4.6
+        "height_ft": 5.3
+      },
+      {
+        "time": "1:31 PM",
+        "type": "low",
+        "height_ft": -0.2
+      },
+      {
+        "time": "7:19 PM",
+        "type": "high",
+        "height_ft": 4.5
       }
     ],
     "tides_source": "NOAA Tides & Currents, Chatham station 8447435",
-    "water_temp_f": 48,
+    "water_temp_f": 47,
     "water_temp_source": "Cape Cod Bay buoy (NDBC 44090)",
     "weather_source": "National Weather Service (api.weather.gov)"
   },
   "forecast_7day": [
     {
-      "date": "2026-12-31",
-      "day": "Thu",
-      "temp_high": 39,
-      "condition": "Sunny",
-      "icon": "\u2600\ufe0f",
-      "temp_low": 29,
-      "sunrise": "7:07 AM",
-      "sunset": "4:19 PM",
-      "low_tide": "12:32 PM",
-      "high_tide": "5:52 AM"
-    },
-    {
       "date": "2027-01-01",
       "day": "Fri",
+      "temp_low": 34,
       "temp_high": 42,
       "condition": "Sunny",
       "icon": "\u2600\ufe0f",
-      "temp_low": 34,
       "sunrise": "7:07 AM",
       "sunset": "4:19 PM",
       "low_tide": "12:44 AM",
@@ -121,8 +114,19 @@
       "sunset": "4:24 PM",
       "low_tide": "4:54 AM",
       "high_tide": "10:55 AM"
+    },
+    {
+      "date": "2027-01-07",
+      "day": "Thu",
+      "temp_high": 49,
+      "condition": "Rain",
+      "icon": "\ud83c\udf27\ufe0f",
+      "sunrise": "7:07 AM",
+      "sunset": "4:25 PM",
+      "low_tide": "5:37 AM",
+      "high_tide": "11:35 AM"
     }
   ],
   "version": "1.0",
-  "updated_at": "2026-12-31T20:53:03Z"
+  "updated_at": "2027-01-01T05:52:29Z"
 }
