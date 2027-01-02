@@ -1,86 +1,10 @@
 {
   "version": "1.0",
-  "updated_at": "2027-01-02T02:11:35Z",
+  "updated_at": "2027-01-02T09:26:42Z",
   "window_days": 45,
-  "count": 194,
+  "count": 193,
   "_hermes_note": "Real Cape Cod events scraped from chambers + venues. update_events.py",
   "events": [
-    {
-      "id": "wrap-it-up-20270101",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Fri Jan 1 \u00b7 10:00 AM",
-      "title": "Wrap it Up!",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Dennis",
-      "info": "",
-      "price": "",
-      "lat": 41.7353,
-      "lng": -70.1936,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/wrap-it-up/",
-      "start": "2027-01-01T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
-    },
-    {
-      "id": "both-an-exhibit-by-mixed-media-artist-lauren-wolk-and-poet-b",
-      "tag": "\ud83c\udfa8 ART",
-      "category": "art",
-      "time": "Fri Jan 1 \u00b7 10:00 AM",
-      "title": "\"Both&\" : An Exhibit by Mixed Media Artist Lauren Wolk and Poet Brett Warren",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "Dennis",
-      "info": "",
-      "price": "",
-      "lat": 41.7353,
-      "lng": -70.1936,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/both-an-exhibit-by-mixed-media-artist-lauren-wolk-and-poet-brett-warren/",
-      "start": "2027-01-01T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
-    },
-    {
-      "id": "new-year-yoga-vision-boards-20270101",
-      "tag": "\ud83d\udcc5 EVENT",
-      "category": "event",
-      "time": "Fri Jan 1 \u00b7 11:00 AM",
-      "title": "New Year Yoga & Vision Boards",
-      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "town": "West Dennis",
-      "info": "",
-      "price": "",
-      "lat": 41.662,
-      "lng": -70.17,
-      "img": null,
-      "source": "Arts Foundation",
-      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
-      "source_url": "https://artscapecod.org/event/new-year-yoga-vision-boards/",
-      "start": "2027-01-01T11:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
-    },
-    {
-      "id": "live-music-with-cylde-mitchell-leaman-20270101",
-      "tag": "\ud83c\udfb5 LIVE MUSIC",
-      "category": "music",
-      "time": "Fri Jan 1 \u00b7 4:00 PM",
-      "title": "Live Music with Cylde Mitchell Leaman",
-      "venue": "Cape Cod Winery",
-      "town": "Falmouth",
-      "info": "",
-      "price": "",
-      "lat": 41.5515,
-      "lng": -70.6148,
-      "img": null,
-      "source": "Cape Cod Winery",
-      "credit": "Cape Cod Winery",
-      "source_url": "https://www.capecodwinery.com/events/live-music-with-cylde-mitchell-leaman",
-      "start": "2027-01-01T16:00:00.537000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
-    },
     {
       "id": "ultimate-death-bingo-20270101",
       "tag": "\ud83d\udcc5 EVENT",
@@ -98,7 +22,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-alzbp",
       "start": "2027-01-01T17:00:00.535000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "resolution-wreaths-20270102",
@@ -117,7 +41,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342437",
       "start": "2027-01-02T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "wrap-it-up-20270102",
@@ -136,7 +60,26 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/wrap-it-up/",
       "start": "2027-01-02T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
+    },
+    {
+      "id": "both-an-exhibit-by-mixed-media-artist-lauren-wolk-and-poet-b",
+      "tag": "\ud83c\udfa8 ART",
+      "category": "art",
+      "time": "Sat Jan 2 \u00b7 10:00 AM",
+      "title": "\"Both&\" : An Exhibit by Mixed Media Artist Lauren Wolk and Poet Brett Warren",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "Dennis",
+      "info": "",
+      "price": "",
+      "lat": 41.7353,
+      "lng": -70.1936,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/both-an-exhibit-by-mixed-media-artist-lauren-wolk-and-poet-brett-warren/",
+      "start": "2027-01-02T10:00:00-05:00",
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "glass-beads-flameworking-workshop-20270102",
@@ -155,7 +98,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/glass-beads-flameworking-workshop-2/",
       "start": "2027-01-02T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "market-orleans-2027-01-02",
@@ -192,7 +135,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/pokemon-club/2027-01-02/",
       "start": "2027-01-02T11:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "vision-board-workshop-with-saramaria-20270102",
@@ -211,7 +154,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/vision-board-workshop-with-saramaria/",
       "start": "2027-01-02T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "winter-family-movie-afternoon-20270102",
@@ -230,7 +173,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/winter-family-movie-afternoon-4/",
       "start": "2027-01-02T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "clouds-in-paper-noticing-as-a-foundation-for-creative-practi",
@@ -249,7 +192,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/clouds-in-paper-noticing-as-a-foundation-for-creative-practice/",
       "start": "2027-01-02T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "saturday-music-bingo-3-pm-20270102",
@@ -268,7 +211,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/saturday-music-bingo-3-pm/",
       "start": "2027-01-02T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "last-day-of-the-season-20270102",
@@ -287,7 +230,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/last-day-of-the-season",
       "start": "2027-01-02T15:00:00.945000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "live-music-with-liam-jonny-20270102",
@@ -306,7 +249,7 @@
       "credit": "Cape Cod Winery",
       "source_url": "https://www.capecodwinery.com/events/jkyf2kzgifcrkyp71wskiuluni3285",
       "start": "2027-01-02T16:00:00.662000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "parton-and-presley-dolly-parton-tribute-elvis-presley-tribut",
@@ -325,7 +268,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/parton-and-presley-dolly-parton-tribute-elvis-presley-tribute/",
       "start": "2027-01-02T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "wrap-it-up-20270103",
@@ -344,7 +287,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/wrap-it-up/",
       "start": "2027-01-03T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "vinyl-sundays-20270103",
@@ -363,7 +306,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd-w8zra",
       "start": "2027-01-03T12:00:00.224000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "sundays-are-dead-live-grateful-dead-music-20270103",
@@ -382,7 +325,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/sundays-are-dead-live-grateful-dead-music-11/",
       "start": "2027-01-03T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "pok-mon-club-20270103",
@@ -401,7 +344,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342363",
       "start": "2027-01-03T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "two-rivers-rising-20270103",
@@ -420,7 +363,7 @@
       "credit": "Payomet Performing Arts Center",
       "source_url": "https://payomet.org/calendar/two-rivers-rising/",
       "start": "2027-01-03T16:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:23Z"
+      "seen_at": "2027-01-02T09:26:29Z"
     },
     {
       "id": "morning-wheel-with-mary-learning-to-throw-for-beginners-of-a",
@@ -439,7 +382,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/morning-wheel-with-mary-learning-to-throw-for-beginners-of-all-levels-6/",
       "start": "2027-01-04T09:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "yoga-with-lindsay-20270104",
@@ -458,7 +401,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17879692",
       "start": "2027-01-04T10:15:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "learn-how-to-sculpt-in-clay-with-neil-grant-monday-afternoon",
@@ -477,7 +420,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/learn-how-to-sculpt-in-clay-with-neil-grant-monday-afternoon/",
       "start": "2027-01-04T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "teen-winter-book-bag-registration-20270105",
@@ -496,7 +439,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/teen-winter-book-bag-registration/",
       "start": "2027-01-05T00:00:00+00:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "falmouth-art-center-call-for-art-this-land-is-our-land-20270",
@@ -515,7 +458,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/falmouth-art-center-call-for-art-this-land-is-our-land/",
       "start": "2027-01-05T09:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "storytime-adventures-20270105",
@@ -534,7 +477,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342389",
       "start": "2027-01-05T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "scrabble-open-play-20270105",
@@ -553,7 +496,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-14/",
       "start": "2027-01-05T16:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "girls-who-code-20270105",
@@ -572,7 +515,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/girls-who-code/2027-01-05/",
       "start": "2027-01-05T16:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "west-yarmouth-knitting-group-20270105",
@@ -591,7 +534,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17899743",
       "start": "2027-01-05T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "knit-lits-knitting-group-20270105",
@@ -610,7 +553,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-140/",
       "start": "2027-01-05T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "handbuilding-for-home-all-levels-with-holly-heaslip-20270106",
@@ -629,7 +572,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/handbuilding-for-home-all-levels-with-holly-heaslip/",
       "start": "2027-01-06T09:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "lap-babies-20270106",
@@ -648,7 +591,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-90/",
       "start": "2027-01-06T09:45:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "cookbook-club-potluck-20270106",
@@ -667,7 +610,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17903609",
       "start": "2027-01-06T16:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "handmade-with-helaine-10-round-nantucket-lightship-basket-20",
@@ -686,7 +629,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/handmade-with-helaine-10-round-nantucket-lightship-basket/",
       "start": "2027-01-07T09:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "the-expressive-figure-loose-intuitive-life-painting-oil-acry",
@@ -705,7 +648,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/the-expressive-figure-loose-intuitive-life-painting-oil-acrylic-with-joy-george/",
       "start": "2027-01-07T09:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270107",
@@ -724,7 +667,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-130/",
       "start": "2027-01-07T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "weekly-mahjong-open-play-20270107",
@@ -743,7 +686,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-78/",
       "start": "2027-01-07T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "play-storytime-and-craft-20270107",
@@ -762,7 +705,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/play-storytime-and-craft-2/2027-01-07/",
       "start": "2027-01-07T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "beaded-jewelry-with-lotus-beads-boutique-20270107",
@@ -781,7 +724,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17733552",
       "start": "2027-01-07T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "fused-glass-pick-your-own-class-hyannis-20270107",
@@ -800,7 +743,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/fused-glass-pick-your-own-class-hyannis/",
       "start": "2027-01-07T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "storytime-adventures-at-west-yarmouth-20270107",
@@ -819,7 +762,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342398",
       "start": "2027-01-07T15:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "2027-members-exhibit-opening-reception-20270107",
@@ -838,7 +781,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/2027-members-exhibit-opening-reception/",
       "start": "2027-01-07T16:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "whale-biology-conservation-and-migration-a-naturalist-s-pers",
@@ -857,7 +800,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/whale-biology-conservation-and-migration-a-naturalists-perspective/",
       "start": "2027-01-07T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "thursday-night-wheel-with-amy-20270107",
@@ -876,7 +819,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/thursday-night-wheel-with-amy-9/",
       "start": "2027-01-07T17:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "poetry-from-my-brain-parts-a-journey-to-becoming-20270107",
@@ -895,7 +838,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/poetry-from-my-brain-parts-a-journey-to-becoming/",
       "start": "2027-01-07T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20270108",
@@ -914,7 +857,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053282",
       "start": "2027-01-08T09:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "yarmouth-select-board-member-mark-forest-20270108",
@@ -933,7 +876,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053251",
       "start": "2027-01-08T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "knitting-with-kirsten-beginner-2-20270108",
@@ -952,7 +895,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/knitting-with-kirsten-beginner-2-4/",
       "start": "2027-01-08T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "the-trial-of-susan-b-anthony-20270108",
@@ -971,7 +914,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/the-trial-of-susan-b-anthony/",
       "start": "2027-01-08T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "knitting-with-kirsten-beginner-3-20270108",
@@ -990,7 +933,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/knitting-with-kirsten-beginner-3/",
       "start": "2027-01-08T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "fused-glass-pick-your-own-class-hyannis-20270108",
@@ -1009,7 +952,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/fused-glass-pick-your-own-class-hyannis/",
       "start": "2027-01-08T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "death-bingo-20270108",
@@ -1028,7 +971,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t-2p4et-w4ctl",
       "start": "2027-01-08T17:00:00.616000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "sold-out-line-dancing-with-mo-20270108",
@@ -1047,7 +990,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/line-dancing-with-mo-2/",
       "start": "2027-01-08T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "irish-session-live-6pm-20270108",
@@ -1066,7 +1009,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/irish-session-live-6pm/",
       "start": "2027-01-08T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "musical-discoveries-20270109",
@@ -1085,7 +1028,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/16968613",
       "start": "2027-01-09T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "saturday-storytime-20270109",
@@ -1104,7 +1047,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/saturday-storytime/",
       "start": "2027-01-09T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "glass-beads-flameworking-workshop-20270109",
@@ -1123,7 +1066,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/glass-beads-flameworking-workshop-2/",
       "start": "2027-01-09T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "in-the-studio-with-dylan-drawing-for-beginners-20270109",
@@ -1142,7 +1085,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/in-the-studio-with-dylan-drawing-for-beginners-4/",
       "start": "2027-01-09T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "knitting-with-kirsten-beginner-1-saturday-morning-20270109",
@@ -1161,7 +1104,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/knitting-with-kirsten-beginner-1-saturday-morning/",
       "start": "2027-01-09T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "market-orleans-2027-01-09",
@@ -1198,7 +1141,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/knitting-with-kirsten-beginner-1-saturday-afternoon/",
       "start": "2027-01-09T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "chess-club-20270109",
@@ -1217,7 +1160,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342428",
       "start": "2027-01-09T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "korean-for-beginners-class-20270109",
@@ -1236,7 +1179,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342420",
       "start": "2027-01-09T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "art-as-poetry-poetry-as-art-20270109",
@@ -1255,7 +1198,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/art-as-poetry-poetry-as-art/",
       "start": "2027-01-09T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "art-as-poetry-poetry-as-art-a-craft-talk-by-lauren-wolk-and-",
@@ -1274,7 +1217,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/art-as-poetry-poetry-as-art-a-craft-talk-by-lauren-wolk-and-brett-warren/",
       "start": "2027-01-09T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "saturday-music-bingo-3-pm-20270109",
@@ -1293,7 +1236,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/saturday-music-bingo-3-pm-4/",
       "start": "2027-01-09T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "snl-we-are-hydrogen-phish-tribute-20270109",
@@ -1312,7 +1255,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/snl-we-are-hydrogen-phish-tribute-2/",
       "start": "2027-01-09T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "james-montgomery-live-at-the-cultural-center-20270109",
@@ -1331,7 +1274,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/james-montgomery-live-at-the-cultural-center/",
       "start": "2027-01-09T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "vinyl-sundays-20270110",
@@ -1350,7 +1293,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd-w8zra-zaz6x",
       "start": "2027-01-10T12:00:00.455000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "resin-sun-catcher-workshop-with-hammer-stain-at-the-ovl-2027",
@@ -1369,7 +1312,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/resin-sun-catcher-workshop-with-hammer-stain-at-the-ovl/",
       "start": "2027-01-10T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "poetry-from-my-brain-parts-performed-by-tamora-israel-202701",
@@ -1388,7 +1331,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17542116",
       "start": "2027-01-10T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "winter-lecture-series-long-before-titanic-20270110",
@@ -1407,7 +1350,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/winter-lecture-series-long-before-titanic/",
       "start": "2027-01-10T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "yoga-with-lindsay-20270111",
@@ -1426,7 +1369,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17879693",
       "start": "2027-01-11T10:15:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "easy-meals-for-for-one-or-two-20270111",
@@ -1445,7 +1388,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18011781",
       "start": "2027-01-11T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "storytime-adventures-20270112",
@@ -1464,7 +1407,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342390",
       "start": "2027-01-12T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "sketching-cape-cod-buildings-streetscapes-with-richard-tichn",
@@ -1483,7 +1426,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/sketching-cape-cod-buildings-streetscapes-with-richard-tichnor/",
       "start": "2027-01-12T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "toddler-storytime-20270112",
@@ -1502,7 +1445,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-83/",
       "start": "2027-01-12T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "crusader-tech-fair-20270112",
@@ -1521,7 +1464,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/crusader-tech-fair/2027-01-12/",
       "start": "2027-01-12T12:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "writing-group-led-by-judith-partelow-20270112",
@@ -1540,7 +1483,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17711602",
       "start": "2027-01-12T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "martha-s-daughter-cooks-the-menu-winter-soul-food-supper-ser",
@@ -1559,7 +1502,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/marthas-daughter-cooks-the-menu-winter-soul-food-supper-series/",
       "start": "2027-01-12T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "girls-who-code-20270112",
@@ -1578,7 +1521,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/girls-who-code/2027-01-12/",
       "start": "2027-01-12T16:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "west-yarmouth-knitting-group-20270112",
@@ -1597,7 +1540,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17899744",
       "start": "2027-01-12T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "tuesday-talks-cranberries-new-england-s-bounty-20270112",
@@ -1616,7 +1559,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/tuesday-talks-cranberries-new-englands-bounty/",
       "start": "2027-01-12T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "knit-lits-knitting-group-20270112",
@@ -1635,7 +1578,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-141/",
       "start": "2027-01-12T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "lap-babies-20270113",
@@ -1654,7 +1597,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-91/",
       "start": "2027-01-13T09:45:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "watercolor-with-tracy-20270113",
@@ -1673,7 +1616,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17956240",
       "start": "2027-01-13T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "no-erasers-the-art-of-the-quick-sketch-with-richard-tichnor-",
@@ -1692,7 +1635,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/no-erasers-the-art-of-the-quick-sketch-with-richard-tichnor/",
       "start": "2027-01-13T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "5th-and-6th-grade-mcba-book-discussion-20270113",
@@ -1711,7 +1654,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/5th-and-6th-grade-mcba-book-discussion-5/",
       "start": "2027-01-13T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "create-with-sarah-animal-spirit-cards-20270113",
@@ -1730,7 +1673,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/create-with-sarah-animal-spirit-cards/",
       "start": "2027-01-13T17:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "clay-with-kat-the-sink-whale-20270113",
@@ -1749,7 +1692,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/clay-with-kat-the-sink-whale/",
       "start": "2027-01-13T17:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "teen-book-club-20270113",
@@ -1768,7 +1711,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/teen-book-club-19/",
       "start": "2027-01-13T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270114",
@@ -1787,7 +1730,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-131/",
       "start": "2027-01-14T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "weekly-mahjong-open-play-20270114",
@@ -1806,7 +1749,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-79/",
       "start": "2027-01-14T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "yarmouth-town-libraries-book-group-harlem-shuffle-20270114",
@@ -1825,7 +1768,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17522600",
       "start": "2027-01-14T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "play-storytime-and-craft-20270114",
@@ -1844,7 +1787,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/play-storytime-and-craft-2/2027-01-14/",
       "start": "2027-01-14T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "martha-s-daughter-ramen-dumplings-workshop-20270114",
@@ -1863,7 +1806,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/marthas-daughter-ramen-dumplings-workshop-2/",
       "start": "2027-01-14T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "wfl-book-club-anxious-people-by-fredrik-backman-20270114",
@@ -1882,7 +1825,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/wfl-book-club-anxious-people-by-fredrik-backman/",
       "start": "2027-01-14T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "thursdays-at-the-movies-dirty-rotten-scoundrels-20270114",
@@ -1901,7 +1844,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18144792",
       "start": "2027-01-14T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "storytime-adventures-at-west-yarmouth-20270114",
@@ -1920,7 +1863,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342400",
       "start": "2027-01-14T15:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "bits-and-bobs-theater-company-presents-tea-and-sympathy-2027",
@@ -1939,7 +1882,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/bits-and-bobs-theater-company-presents-tea-and-sympathy/",
       "start": "2027-01-14T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "gary-bolles-friends-at-naukabout-20270114",
@@ -1958,7 +1901,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/gary-bolles-friends-at-naukabout/",
       "start": "2027-01-14T20:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20270115",
@@ -1977,7 +1920,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053283",
       "start": "2027-01-15T09:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "library-play-group-20270115",
@@ -1996,7 +1939,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-16/",
       "start": "2027-01-15T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "modern-calligraphy-20270115",
@@ -2015,7 +1958,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18129243",
       "start": "2027-01-15T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "death-bingo-20270115",
@@ -2034,7 +1977,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t-2p4et-w4ctl-md9dx",
       "start": "2027-01-15T17:00:00.094000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "irish-session-live-6pm-20270115",
@@ -2053,7 +1996,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/irish-session-live-6pm/",
       "start": "2027-01-15T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "select-board-drop-in-office-hours-20270116",
@@ -2072,7 +2015,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/select-board-drop-in-office-hours-5/",
       "start": "2027-01-16T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "market-orleans-2027-01-16",
@@ -2109,7 +2052,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/the-art-of-living-well-with-dr-kara-huston-lecture-1-the-foundations-of-living-well/",
       "start": "2027-01-16T12:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "painting-the-cape-with-scott-winter-light-on-cape-cod-waterc",
@@ -2128,7 +2071,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/painting-the-cape-with-scott-winter-light-on-cape-cod-watercolor-with-scott-henderson/",
       "start": "2027-01-16T12:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "appreciate-a-dragon-day-20270116",
@@ -2147,7 +2090,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342355",
       "start": "2027-01-16T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "author-talk-featuring-local-poet-tamora-israel-poetry-from-m",
@@ -2166,7 +2109,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/author-talk-featuring-local-poet-tamora-israel-poetry-from-my-brain-parts-a-journey-from-beginning-to-becoming/",
       "start": "2027-01-16T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "mosaic-wellness-coaster-workshop-20270116",
@@ -2185,7 +2128,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/mosaic-wellness-coaster-workshop/",
       "start": "2027-01-16T13:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "free-staged-reading-wilder-stein-a-deep-knit-collaboration-b",
@@ -2204,7 +2147,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/free-staged-reading-wilder-stein-a-deep-knit-collaboration-by-john-dennis-anderson/",
       "start": "2027-01-16T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "saturday-music-bingo-3-pm-20270116",
@@ -2223,7 +2166,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/saturday-music-bingo-3-pm-4/",
       "start": "2027-01-16T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "create-with-sarah-a-book-of-possibility-20270116",
@@ -2242,7 +2185,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/create-with-sarah-a-book-of-possibility/",
       "start": "2027-01-16T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "snl-the-brothers-project-allman-brothers-tribute-20270116",
@@ -2261,7 +2204,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/snl-the-brothers-project-allman-brothers-tribute/",
       "start": "2027-01-16T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "january-jazz-jam-cape-cod-hosted-by-bart-weisman-20270117",
@@ -2280,7 +2223,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/january-jazz-jam-cape-cod-hosted-by-bart-weisman-2/",
       "start": "2027-01-17T12:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "vinyl-sundays-20270117",
@@ -2299,7 +2242,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/8/vinyl-sundays-n969z-jex7y-ryy75-z36sd-w8zra-zaz6x-k2a2h",
       "start": "2027-01-17T12:00:00.660000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "sundays-are-dead-live-grateful-dead-music-20270117",
@@ -2318,7 +2261,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/sundays-are-dead-live-grateful-dead-music-10/",
       "start": "2027-01-17T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "25th-annual-walking-celebration-and-artpeacemakers-tribute-2",
@@ -2337,7 +2280,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/25th-annual-walking-celebration-and-artpeacemakers-tribute/",
       "start": "2027-01-18T11:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "storytime-adventures-20270119",
@@ -2356,7 +2299,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342391",
       "start": "2027-01-19T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "toddler-storytime-20270119",
@@ -2375,7 +2318,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-84/",
       "start": "2027-01-19T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "scrabble-open-play-20270119",
@@ -2394,7 +2337,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-15/",
       "start": "2027-01-19T16:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "girls-who-code-20270119",
@@ -2413,7 +2356,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/girls-who-code/2027-01-19/",
       "start": "2027-01-19T16:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "west-yarmouth-knitting-group-20270119",
@@ -2432,7 +2375,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17899745",
       "start": "2027-01-19T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "knit-lits-knitting-group-20270119",
@@ -2451,7 +2394,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/knit-lits-knitting-group-142/",
       "start": "2027-01-19T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "lap-babies-20270120",
@@ -2470,7 +2413,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/lap-babies-92/",
       "start": "2027-01-20T09:45:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "blood-pressure-and-wellness-checks-20270120",
@@ -2489,7 +2432,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/blood-pressure-and-wellness-checks/2027-01-20/",
       "start": "2027-01-20T11:15:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "preschool-picnic-storytime-20270120",
@@ -2508,7 +2451,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/preschool-picnic-storytime-10/",
       "start": "2027-01-20T12:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "third-wednesday-book-club-20270120",
@@ -2527,7 +2470,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/third-wednesday-book-club-15/",
       "start": "2027-01-20T13:15:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "bookworms-20270120",
@@ -2546,7 +2489,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/bookworms-42/",
       "start": "2027-01-20T16:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "sound-journey-20270120",
@@ -2565,7 +2508,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18059900",
       "start": "2027-01-20T17:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "music-wiggles-and-giggles-20270121",
@@ -2584,7 +2527,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/music-wiggles-and-giggles-132/",
       "start": "2027-01-21T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "weekly-mahjong-open-play-20270121",
@@ -2603,7 +2546,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/weekly-mahjong-open-play-80/",
       "start": "2027-01-21T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "play-storytime-and-craft-20270121",
@@ -2622,7 +2565,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/play-storytime-and-craft-2/2027-01-21/",
       "start": "2027-01-21T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "storytime-adventures-at-west-yarmouth-20270121",
@@ -2641,7 +2584,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342401",
       "start": "2027-01-21T15:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "bookteasers-20270121",
@@ -2660,7 +2603,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17812114",
       "start": "2027-01-21T15:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "meet-the-author-jenn-bouchard-20270121",
@@ -2679,7 +2622,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/meet-the-author-jenn-bouchard/",
       "start": "2027-01-21T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "time-at-sea-the-story-of-marine-chronometers-20270121",
@@ -2698,7 +2641,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/time-at-sea-the-story-of-marine-chronometers/",
       "start": "2027-01-21T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "a-delicate-balance-by-edward-albee-20270121",
@@ -2717,7 +2660,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/a-delicate-balance-by-edward-albee-2/",
       "start": "2027-01-21T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "south-yarmouth-knitting-group-20270122",
@@ -2736,7 +2679,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18053284",
       "start": "2027-01-22T09:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "library-play-group-20270122",
@@ -2755,7 +2698,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-17/",
       "start": "2027-01-22T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "death-bingo-20270122",
@@ -2774,7 +2717,7 @@
       "credit": "Devil's Purse",
       "source_url": "https://www.devilspurse.com/events/2026/11/6/death-bingo-6mn83-38jzj-6jbf8-34x2t-2p4et-w4ctl-md9dx-d8gmt",
       "start": "2027-01-22T17:00:00.869000-05:00",
-      "seen_at": "2027-01-02T02:11:25Z"
+      "seen_at": "2027-01-02T09:26:32Z"
     },
     {
       "id": "irish-session-live-6pm-20270122",
@@ -2793,7 +2736,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/irish-session-live-6pm/",
       "start": "2027-01-22T18:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "a-delicate-balance-by-edward-albee-20270122",
@@ -2812,7 +2755,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/a-delicate-balance-by-edward-albee/",
       "start": "2027-01-22T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "musical-discoveries-20270123",
@@ -2831,7 +2774,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/16968614",
       "start": "2027-01-23T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "astrology-in-a-day-an-exploration-of-the-basics-with-amy-ebe",
@@ -2850,7 +2793,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/astrology-in-a-day-an-exploration-of-the-basics-with-amy-eberhardt-2/",
       "start": "2027-01-23T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "mixed-media-with-jacqui-hawk-flower-workshop-20270123",
@@ -2869,7 +2812,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/mixed-media-with-jacqui-hawk-flower-workshop/",
       "start": "2027-01-23T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "jewelry-with-kim-crimp-your-style-20270123",
@@ -2888,7 +2831,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/jewelry-with-kim-crimp-your-style/",
       "start": "2027-01-23T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "market-orleans-2027-01-23",
@@ -2925,7 +2868,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/country-line-dancing-the-library-9/",
       "start": "2027-01-23T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "chess-club-20270123",
@@ -2944,7 +2887,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342429",
       "start": "2027-01-23T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "korean-for-beginners-class-20270123",
@@ -2963,7 +2906,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342421",
       "start": "2027-01-23T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "glenn-miller-arts-speak-lecture-20270123",
@@ -2982,7 +2925,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/glenn-miller-arts-speak-lecture/",
       "start": "2027-01-23T15:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "the-11th-annual-robert-burns-supper-20270123",
@@ -3001,7 +2944,7 @@
       "credit": "Highfield Hall & Gardens",
       "source_url": "https://highfieldhallandgardens.org/event/robert-burns-2027/",
       "start": "2027-01-23T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:24Z"
+      "seen_at": "2027-01-02T09:26:30Z"
     },
     {
       "id": "snl-whiskey-princess-live-music-20270123",
@@ -3020,7 +2963,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/snl-whiskey-princess-live-music/",
       "start": "2027-01-23T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "a-delicate-balance-by-edward-albee-20270123",
@@ -3039,7 +2982,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/a-delicate-balance-by-edward-albee/",
       "start": "2027-01-23T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "swing-440-toe-tapping-hot-gypsy-jazz-20270123",
@@ -3058,7 +3001,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/swing-440-toe-tapping-hot-gypsy-jazz/",
       "start": "2027-01-23T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "pok-mon-club-20270124",
@@ -3077,7 +3020,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342364",
       "start": "2027-01-24T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "yoga-with-lindsay-20270125",
@@ -3096,7 +3039,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17879695",
       "start": "2027-01-25T10:15:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "crochet-class-crochet-basics-20270125",
@@ -3115,7 +3058,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/18342379",
       "start": "2027-01-25T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "toddler-storytime-20270126",
@@ -3134,7 +3077,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/toddler-storytime-85/",
       "start": "2027-01-26T10:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "senior-center-book-group-the-briar-club-20270126",
@@ -3153,7 +3096,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17522665",
       "start": "2027-01-26T14:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "eager-readers-book-club-20270126",
@@ -3172,7 +3115,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/eager-readers-book-club-51/",
       "start": "2027-01-26T16:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "preschool-picnic-storytime-20270127",
@@ -3191,7 +3134,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/preschool-picnic-storytime-11/",
       "start": "2027-01-27T12:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "watercolor-with-tracy-20270127",
@@ -3210,7 +3153,7 @@
       "credit": "Yarmouth Town Libraries",
       "source_url": "https://yarmouthlibraries.libcal.com/event/17984895",
       "start": "2027-01-27T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:40Z"
     },
     {
       "id": "sew-much-fun-20270127",
@@ -3229,7 +3172,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/sew-much-fun-41/",
       "start": "2027-01-27T15:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "author-event-with-mike-mccartney-a-subtler-magic-20270127",
@@ -3248,7 +3191,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/author-event-with-mike-mccartney-a-subtler-magic/",
       "start": "2027-01-27T18:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "lenny-clarke-friends-20270128",
@@ -3267,7 +3210,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/lenny-clarke-friends/",
       "start": "2027-01-28T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "library-play-group-20270129",
@@ -3286,7 +3229,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/library-play-group-18/",
       "start": "2027-01-29T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "painting-the-cape-with-scott-invisible-places-and-painting-a",
@@ -3305,7 +3248,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/painting-the-cape-with-scott-invisible-places-and-painting-a-place-from-memory/",
       "start": "2027-01-29T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "book-swap-20270129",
@@ -3324,7 +3267,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/book-swap/",
       "start": "2027-01-29T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "james-rosenblum-returns-solo-classical-piano-recital-2027012",
@@ -3343,7 +3286,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/james-rosenblum-returns-solo-classical-piano-recital/",
       "start": "2027-01-29T19:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "market-orleans-2027-01-30",
@@ -3380,7 +3323,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/winter-family-movie-afternoon-5/",
       "start": "2027-01-30T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "fair-warning-love-bites-van-halen-def-leppard-tribute-202701",
@@ -3399,7 +3342,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/fair-warning-love-bites-van-halen-def-leppard-tribute/",
       "start": "2027-01-30T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "the-invincible-casuals-concert-20270130",
@@ -3418,7 +3361,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/the-invincible-casuals-concert/",
       "start": "2027-01-30T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "sundays-are-dead-live-grateful-dead-music-20270131",
@@ -3437,7 +3380,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/sundays-are-dead-live-grateful-dead-music-9/",
       "start": "2027-01-31T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "crusader-tech-fair-20270202",
@@ -3456,7 +3399,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/crusader-tech-fair/2027-02-02/",
       "start": "2027-02-02T12:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "scrabble-open-play-20270202",
@@ -3475,7 +3418,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/scrabble-open-play-16/",
       "start": "2027-02-02T16:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "preschool-picnic-storytime-20270203",
@@ -3494,7 +3437,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/preschool-picnic-storytime-12/",
       "start": "2027-02-03T12:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "clay-with-kat-the-picture-frame-20270203",
@@ -3513,7 +3456,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/clay-with-kat-the-picture-frame/",
       "start": "2027-02-03T17:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "teen-book-club-20270203",
@@ -3532,7 +3475,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/teen-book-club-20/",
       "start": "2027-02-03T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "saving-a-surfboat-bringing-a-1944-coast-guard-boat-to-best-i",
@@ -3551,7 +3494,7 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/saving-a-surfboat-bringing-a-1944-coast-guard-boat-to-best-in-show/",
       "start": "2027-02-04T17:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "the-cape-cod-antique-dealers-association-meeting-20270205",
@@ -3570,7 +3513,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/the-cape-cod-antique-dealers-association-meeting-9/",
       "start": "2027-02-05T10:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "take-your-child-to-the-library-day-20270206",
@@ -3589,7 +3532,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/take-your-child-to-the-library-day-6/",
       "start": "2027-02-06T00:00:00+00:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "market-orleans-2027-02-06",
@@ -3626,7 +3569,7 @@
       "credit": "Dennis Public Library",
       "source_url": "https://dennispubliclibrary.org/event/pokemon-club/2027-02-06/",
       "start": "2027-02-06T11:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:33Z"
+      "seen_at": "2027-01-02T09:26:41Z"
     },
     {
       "id": "designing-with-annuals-for-spectacular-color-in-your-garden-",
@@ -3645,7 +3588,7 @@
       "credit": "Sandwich Public Library",
       "source_url": "https://sandwichpubliclibrary.assabetinteractive.com/calendar/a-discussion-about-annuals-with-landscape-gardener-laura-trowbridge/",
       "start": "2027-02-06T13:30:00-05:00",
-      "seen_at": "2027-01-02T02:11:34Z"
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "snl-the-day-the-music-died-nathan-hintz-the-answers-20270206",
@@ -3664,7 +3607,45 @@
       "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
       "source_url": "https://artscapecod.org/event/snl-the-day-the-music-died-nathan-hintz-the-answers/",
       "start": "2027-02-06T19:00:00-05:00",
-      "seen_at": "2027-01-02T02:11:35Z"
+      "seen_at": "2027-01-02T09:26:42Z"
+    },
+    {
+      "id": "greg-abate-in-concert-20270206",
+      "tag": "\ud83c\udfb5 LIVE MUSIC",
+      "category": "music",
+      "time": "Sat Feb 6 \u00b7 7:30 PM",
+      "title": "Greg Abate in Concert",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/greg-abate-in-concert-2/",
+      "start": "2027-02-06T19:30:00-05:00",
+      "seen_at": "2027-01-02T09:26:42Z"
+    },
+    {
+      "id": "handmade-with-helaine-6-sailor-s-valentine-workshop-20270207",
+      "tag": "\ud83c\udf99\ufe0f TALK",
+      "category": "talk",
+      "time": "Sun Feb 7 \u00b7 1:00 PM",
+      "title": "Handmade with Helaine: 6\" Sailor's Valentine Workshop",
+      "venue": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "town": "South Yarmouth",
+      "info": "",
+      "price": "",
+      "lat": 41.668,
+      "lng": -70.177,
+      "img": null,
+      "source": "Arts Foundation",
+      "credit": "Arts Foundation of Cape Cod (ArtsCapeCod.org)",
+      "source_url": "https://artscapecod.org/event/handmade-with-helaine-6-sailors-valentine-workshop/",
+      "start": "2027-02-07T13:00:00-05:00",
+      "seen_at": "2027-01-02T09:26:42Z"
     },
     {
       "id": "market-orleans-2027-02-13",
