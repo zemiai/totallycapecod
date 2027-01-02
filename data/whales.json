@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2027-01-01T20:25:13Z",
+  "updated_at": "2027-01-02T07:00:41Z",
   "_hermes_note": "Auto-fed from the iNaturalist API: recent whale + white-shark sightings in a Cape Cod bounding box (Cape Cod Bay, Stellwagen, Outer Cape, Monomoy, Nantucket Sound), last 14 days. User/operator submissions are preserved and merged. No API key required.",
   "recent_sightings": [
     {
@@ -12,10 +12,24 @@
       "location": "United States",
       "reported_by": "iNaturalist \u00b7 s_f7",
       "reported_at": "2027-01-01T19:44:32Z",
-      "time_ago": "40 min ago",
+      "time_ago": "11 h ago",
       "photo_url": "https://static.inaturalist.org/photos/780282680/medium.jpg",
       "notes": "Fin Whale",
       "source_url": "https://www.inaturalist.org/observations/423031388"
+    },
+    {
+      "id": "inat-423083608",
+      "species": "seal",
+      "count": 1,
+      "lat": 41.7739,
+      "lng": -70.5015,
+      "location": "Cape Cod Canal ",
+      "reported_by": "iNaturalist \u00b7 sherylbj",
+      "reported_at": "2027-01-01T15:38:00Z",
+      "time_ago": "15 h ago",
+      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/780389951/medium.jpg",
+      "notes": "Harbor Seal",
+      "source_url": "https://www.inaturalist.org/observations/423083608"
     },
     {
       "id": "inat-422872622",
@@ -74,20 +88,6 @@
       "source_url": "https://www.inaturalist.org/observations/422872615"
     },
     {
-      "id": "inat-422872614",
-      "species": "seal",
-      "count": 1,
-      "lat": 41.8447,
-      "lng": -70.5306,
-      "location": "Plymouth, MA, USA",
-      "reported_by": "iNaturalist \u00b7 mycapecodadventurepictures",
-      "reported_at": "2026-12-31T15:37:00Z",
-      "time_ago": "1 day ago",
-      "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779982912/medium.jpg",
-      "notes": "Harbor Seal",
-      "source_url": "https://www.inaturalist.org/observations/422872614"
-    },
-    {
       "id": "inat-422472949",
       "species": "dolphin",
       "count": 1,
@@ -124,7 +124,7 @@
       "location": "Bay View Dr, Eastham, MA, US",
       "reported_by": "iNaturalist \u00b7 inobili1",
       "reported_at": "2026-12-26T20:50:06Z",
-      "time_ago": "5 days ago",
+      "time_ago": "6 days ago",
       "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778244348/medium.jpg",
       "notes": "Common Dolphin",
       "source_url": "https://www.inaturalist.org/observations/422011089"
